@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""Finalise the site for deployment and emit robots.txt / sitemap.xml.
+
+Usage:
+    python scripts/build-sitemap.py            # needs config/site.json host; absolutises
+                                              # canonical/og:url, writes robots.txt +
+                                              # sitemap.xml at site root
+    python scripts/build-sitemap.py --check    # validate config and page inventory only
+
+Canonical links and Open Graph URLs start life as root-relative paths so the tree can
+be previewed before a domain exists. Once the host is configured, this script rewrites
+them to absolute https URLs (idempotently), then generates the sitemap.
+"""
+import json
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG = os.path.join(ROOT, "config", "site.json")
+EXCLUDE = {"404.html"}
+
+
+def load_config():
+    with open(CONFIG, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def discover_pages():
+    pages = []
+    for dirpath, _dirnames, filenames in os.walk(ROOT):
+        rel_dir = os.path.relpath(dirpath, ROOT).replace("\\", "/")
+        if rel_dir.startswith(("scripts", "config")):
+            continue
+        for name in sorted(filenames):
+            if name != "index.html" or name in EXCLUDE:
+                continue
+            rel = name if rel_dir == "." else rel_dir + "/" + name
+            rel = rel.replace("index.html", "")
+            pages.append("/" + rel.strip("/"))
+    pages.append("/")
+    # de-duplicate while keeping order
+    seen = set()
+    ordered = []
+    for p in pages:
+        if p not in seen:
+            seen.add(p)
+            ordered.append(p)
+    return sorted(ordered)
+
+
+def build(host, lastmod):
+    urls = []
+    for path in discover_pages():
+        loc = "https://" + host.rstrip("/") + path
+        urls.append((loc, lastmod))
+    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for loc, mod in urls:
+        sitemap.append("  <url>")
+        sitemap.append("    <loc>%s</loc>" % loc)
+        sitemap.append("    <lastmod>%s</lastmod>" % mod)
+        sitemap.append("  </url>")
+    sitemap.append("</urlset>")
+    robots = ["User-agent: *", "Allow: /",
+              "", "Sitemap: https://%s/sitemap.xml" % host.rstrip("/")]
+    return "\n".join(sitemap) + "\n", "\n".join(robots) + "\n"
+
+
+def absolutize(root, host):
+    """Rewrite canonical hrefs and og:url contents to absolute URLs. Idempotent."""
+    base = "https://" + host.rstrip("/")
+    canonical_re = re.compile(r'(<link rel="canonical" href=")(/[^"]*)(">)')
+    og_re = re.compile(r'(<meta property="og:url" content=")(/[^"]*)(">)')
+    ld_key_re = re.compile(r'("(?:url|item|@id|mainEntityOfPage)":\s*")(/[^"]*)(")')
+    changed = 0
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in ("scripts", "config")]
+        for name in sorted(filenames):
+            if not name.endswith(".html"):
+                continue
+            path = os.path.join(dirpath, name)
+            src = open(path, encoding="utf-8").read()
+            orig = src
+            src = canonical_re.sub(lambda m: m.group(1) + base + m.group(2) + m.group(3), src)
+            src = og_re.sub(lambda m: m.group(1) + base + m.group(2) + m.group(3), src)
+            src = ld_key_re.sub(lambda m: m.group(1) + base + m.group(2) + m.group(3), src)
+            if src != orig:
+                open(path, "w", encoding="utf-8").write(src)
+                changed += 1
+    return changed
+
+
+def main():
+    cfg = load_config()
+    host = (cfg.get("host") or "").strip()
+    check_only = "--check" in sys.argv
+    pages = discover_pages()
+    print("pages discovered: %d" % len(pages))
+    for p in pages:
+        print("  " + p)
+    if check_only:
+        if not host:
+            print("config host is EMPTY - fill config/site.json before generating.")
+        return 0
+    if not host:
+        print("ERROR: config/site.json has no host. Fill it first.")
+        return 1
+    changed = absolutize(ROOT, host)
+    print("absolutised canonical/og:url on %d pages" % changed)
+    sitemap_xml, robots_txt = build(host, cfg.get("lastmod", "2026-11-26"))
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
+        fh.write(sitemap_xml)
+    with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as fh:
+        fh.write(robots_txt)
+    ET.fromstring(sitemap_xml)
+    print("wrote sitemap.xml (%d urls) and robots.txt" % len(discover_pages()))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

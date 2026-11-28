@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "schemaVersion": "0.1.0",
+    "lastVerified": "2026-11-26",
+    "scope": "Ordinary foreign passports only. Hong Kong SAR, Macao SAR and Taiwan travel documents follow different rules.",
+    "disclaimer": "This dataset is an independent editorial compilation of publicly announced Chinese government policies. It is not legal advice and not an official government service. Rules change frequently; always confirm with official sources before travel.",
+    "officialSources": [
+      {
+        "name": "National Immigration Administration (NIA) - Unilateral visa-free country list",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html",
+        "published": "2026-02-17"
+      },
+      {
+        "name": "NIA - 24-hour and 240-hour visa-free transit policy",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html",
+        "published": "2026-08-20"
+      },
+      {
+        "name": "NIA - Regional entry visa-free policies (Hainan 30-day, cruise, ASEAN tour groups)",
+        "url": "https://www.nia.gov.cn/n741440/n741577/c1699641/content.html",
+        "published": "2026-08-20"
+      },
+      {
+        "name": "NIA - Announcement adding Kyrgyzstan and Vietnam to 240-hour transit and Hainan 30-day policies",
+        "url": "https://www.nia.gov.cn/n794014/n1050181/n1050489/c1796294/content.html",
+        "published": "2026-08-20"
+      },
+      {
+        "name": "Ministry of Foreign Affairs - FAQ on unilateral visa-free policy",
+        "url": "https://www.gov.cn/zhengce/202505/content_7024754.htm",
+        "published": "2025-05-22"
+      }
+    ]
+  },
+
+  "unilateralVisaFree": {
+    "id": "unilateral-30",
+    "title": "Unilateral visa-free entry (up to 30 days)",
+    "maxDays": 30,
+    "countryCount": 50,
+    "allowedPurposes": ["tourism", "business", "family visit", "exchange visits", "transit"],
+    "notAllowed": ["work", "study", "journalism"],
+    "condition": "Ordinary passport. Stay counted from 00:00 on the day after entry.",
+    "source": "https://www.nia.gov.cn/n741440/n741577/c1731154/content.html",
+    "countries": [
+      { "en": "France", "zh": "法国", "region": "Europe" },
+      { "en": "Germany", "zh": "德国", "region": "Europe" },
+      { "en": "Italy", "zh": "意大利", "region": "Europe" },
+      { "en": "Netherlands", "zh": "荷兰", "region": "Europe" },
+      { "en": "Spain", "zh": "西班牙", "region": "Europe" },
+      { "en": "Switzerland", "zh": "瑞士", "region": "Europe" },
+      { "en": "Ireland", "zh": "爱尔兰", "region": "Europe" },
+      { "en": "Hungary", "zh": "匈牙利", "region": "Europe" },
+      { "en": "Austria", "zh": "奥地利", "region": "Europe" },
+      { "en": "Belgium", "zh": "比利时", "region": "Europe" },
+      { "en": "Luxembourg", "zh": "卢森堡", "region": "Europe" },
+      { "en": "Poland", "zh": "波兰", "region": "Europe" },
+      { "en": "Slovenia", "zh": "斯洛文尼亚", "region": "Europe" },
+      { "en": "Portugal", "zh": "葡萄牙", "region": "Europe" },
+      { "en": "Greece", "zh": "希腊", "region": "Europe" },
+      { "en": "Cyprus", "zh": "塞浦路斯", "region": "Europe" },
+      { "en": "Slovakia", "zh": "斯洛伐克", "region": "Europe" },
+      { "en": "Norway", "zh": "挪威", "region": "Europe" },
+      { "en": "Finland", "zh": "芬兰", "region": "Europe" },
+      { "en": "Denmark", "zh": "丹麦", "region": "Europe" },
+      { "en": "Iceland", "zh": "冰岛", "region": "Europe" },
+      { "en": "Andorra", "zh": "安道尔", "region": "Europe" },
+      { "en": "Monaco", "zh": "摩纳哥", "region": "Europe" },
+      { "en": "Liechtenstein", "zh": "列支敦士登", "region": "Europe" },
+      { "en": "Bulgaria", "zh": "保加利亚", "region": "Europe" },
+      { "en": "Romania", "zh": "罗马尼亚", "region": "Europe" },
+      { "en": "Croatia", "zh": "克罗地亚", "region": "Europe" },
+      { "en": "Montenegro", "zh": "黑山", "region": "Europe" },
+      { "en": "North Macedonia", "zh": "北马其顿", "region": "Europe" },
+      { "en": "Malta", "zh": "马耳他", "region": "Europe" },
+      { "en": "Estonia", "zh": "爱沙尼亚", "region": "Europe" },
+      { "en": "Latvia", "zh": "拉脱维亚", "region": "Europe" },
+      { "en": "Russia", "zh": "俄罗斯", "region": "Europe" },
+      { "en": "Sweden", "zh": "瑞典", "region": "Europe" },
+      { "en": "United Kingdom", "zh": "英国", "region": "Europe" },
+      { "en": "Australia", "zh": "澳大利亚", "region": "Oceania" },
+      { "en": "New Zealand", "zh": "新西兰", "region": "Oceania" },
+      { "en": "Brunei", "zh": "文莱", "region": "Asia" },
+      { "en": "South Korea", "zh": "韩国", "region": "Asia" },
+      { "en": "Japan", "zh": "日本", "region": "Asia" },
+      { "en": "Saudi Arabia", "zh": "沙特阿拉伯", "region": "Asia" },
+      { "en": "Oman", "zh": "阿曼", "region": "Asia" },
+      { "en": "Kuwait", "zh": "科威特", "region": "Asia" },
+      { "en": "Bahrain", "zh": "巴林", "region": "Asia" },
+      { "en": "Brazil", "zh": "巴西", "region": "Americas" },
+      { "en": "Argentina", "zh": "阿根廷", "region": "Americas" },
+      { "en": "Chile", "zh": "智利", "region": "Americas" },
+      { "en": "Peru", "zh": "秘鲁", "region": "Americas" },
+      { "en": "Uruguay", "zh": "乌拉圭", "region": "Americas" },
+      { "en": "Canada", "zh": "加拿大", "region": "Americas" }
+    ]
+  },
+
+  "transit240": {
+    "id": "transit-240",
+    "title": "240-hour visa-free transit (up to 10 days)",
+    "maxHours": 240,
+    "maxDays": 10,
+    "countryCount": 57,
+    "openPorts": 65,
+    "provinces": 24,
+    "requires": [
+      "Ordinary passport",
+      "Confirmed onward ticket to a third country or region",
+      "Entry through one of the 65 designated open ports"
+    ],
+    "condition": "Applies only when transiting China en route to a third country/region. Stay counted from 00:00 on the day after entry.",
+    "source": "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html",
+    "countries": [
+      { "en": "Austria", "zh": "奥地利", "region": "Europe" },
+      { "en": "Belgium", "zh": "比利时", "region": "Europe" },
+      { "en": "Czechia", "zh": "捷克", "region": "Europe" },
+      { "en": "Denmark", "zh": "丹麦", "region": "Europe" },
+      { "en": "Estonia", "zh": "爱沙尼亚", "region": "Europe" },
+      { "en": "Finland", "zh": "芬兰", "region": "Europe" },
+      { "en": "France", "zh": "法国", "region": "Europe" },
+      { "en": "Germany", "zh": "德国", "region": "Europe" },
+      { "en": "Greece", "zh": "希腊", "region": "Europe" },
+      { "en": "Hungary", "zh": "匈牙利", "region": "Europe" },
+      { "en": "Iceland", "zh": "冰岛", "region": "Europe" },
+      { "en": "Italy", "zh": "意大利", "region": "Europe" },
+      { "en": "Latvia", "zh": "拉脱维亚", "region": "Europe" },
+      { "en": "Lithuania", "zh": "立陶宛", "region": "Europe" },
+      { "en": "Luxembourg", "zh": "卢森堡", "region": "Europe" },
+      { "en": "Malta", "zh": "马耳他", "region": "Europe" },
+      { "en": "Netherlands", "zh": "荷兰", "region": "Europe" },
+      { "en": "Poland", "zh": "波兰", "region": "Europe" },
+      { "en": "Portugal", "zh": "葡萄牙", "region": "Europe" },
+      { "en": "Slovakia", "zh": "斯洛伐克", "region": "Europe" },
+      { "en": "Slovenia", "zh": "斯洛文尼亚", "region": "Europe" },
+      { "en": "Spain", "zh": "西班牙", "region": "Europe" },
+      { "en": "Sweden", "zh": "瑞典", "region": "Europe" },
+      { "en": "Switzerland", "zh": "瑞士", "region": "Europe" },
+      { "en": "Monaco", "zh": "摩纳哥", "region": "Europe" },
+      { "en": "Russia", "zh": "俄罗斯", "region": "Europe" },
+      { "en": "United Kingdom", "zh": "英国", "region": "Europe" },
+      { "en": "Ireland", "zh": "爱尔兰", "region": "Europe" },
+      { "en": "Cyprus", "zh": "塞浦路斯", "region": "Europe" },
+      { "en": "Bulgaria", "zh": "保加利亚", "region": "Europe" },
+      { "en": "Romania", "zh": "罗马尼亚", "region": "Europe" },
+      { "en": "Ukraine", "zh": "乌克兰", "region": "Europe" },
+      { "en": "Serbia", "zh": "塞尔维亚", "region": "Europe" },
+      { "en": "Croatia", "zh": "克罗地亚", "region": "Europe" },
+      { "en": "Bosnia and Herzegovina", "zh": "波黑", "region": "Europe" },
+      { "en": "Montenegro", "zh": "黑山", "region": "Europe" },
+      { "en": "North Macedonia", "zh": "北马其顿", "region": "Europe" },
+      { "en": "Albania", "zh": "阿尔巴尼亚", "region": "Europe" },
+      { "en": "Belarus", "zh": "白俄罗斯", "region": "Europe" },
+      { "en": "Norway", "zh": "挪威", "region": "Europe" },
+      { "en": "United States", "zh": "美国", "region": "Americas" },
+      { "en": "Canada", "zh": "加拿大", "region": "Americas" },
+      { "en": "Brazil", "zh": "巴西", "region": "Americas" },
+      { "en": "Mexico", "zh": "墨西哥", "region": "Americas" },
+      { "en": "Argentina", "zh": "阿根廷", "region": "Americas" },
+      { "en": "Chile", "zh": "智利", "region": "Americas" },
+      { "en": "Australia", "zh": "澳大利亚", "region": "Oceania" },
+      { "en": "New Zealand", "zh": "新西兰", "region": "Oceania" },
+      { "en": "South Korea", "zh": "韩国", "region": "Asia" },
+      { "en": "Japan", "zh": "日本", "region": "Asia" },
+      { "en": "Singapore", "zh": "新加坡", "region": "Asia" },
+      { "en": "Brunei", "zh": "文莱", "region": "Asia" },
+      { "en": "United Arab Emirates", "zh": "阿联酋", "region": "Asia" },
+      { "en": "Qatar", "zh": "卡塔尔", "region": "Asia" },
+      { "en": "Indonesia", "zh": "印度尼西亚", "region": "Asia" },
+      { "en": "Vietnam", "zh": "越南", "region": "Asia" },
+      { "en": "Kyrgyzstan", "zh": "吉尔吉斯斯坦", "region": "Asia" }
+    ]
+  },
+
+  "regional": [
+    {
+      "id": "hainan-30",
+      "title": "Hainan 30-day visa-free entry",
+      "maxDays": 30,
+      "countryCount": 61,
+      "condition": "Entry and exit at open ports of Hainan Province; travel restricted to Hainan Province; ordinary passport; short-term purposes such as tourism, business, family visit, medical, expo, sports (work and study excluded).",
+      "source": "https://www.nia.gov.cn/n741440/n741577/c1699641/content.html",
+      "countries": [
+        "Russia", "United Kingdom", "France", "Germany", "Norway", "Ukraine", "Italy", "Austria", "Finland", "Netherlands",
+        "Denmark", "Switzerland", "Sweden", "Spain", "Belgium", "Czechia", "Estonia", "Greece", "Hungary", "Iceland",
+        "Latvia", "Lithuania", "Luxembourg", "Malta", "Poland", "Portugal", "Slovakia", "Slovenia", "Ireland", "Cyprus",
+        "Bulgaria", "Romania", "Serbia", "Croatia", "Bosnia and Herzegovina", "Montenegro", "North Macedonia", "Albania", "Monaco", "Belarus",
+        "United States", "Canada", "Brazil", "Mexico", "Argentina", "Chile", "Australia", "New Zealand", "South Korea", "Japan",
+        "Singapore", "Malaysia", "Thailand", "Kazakhstan", "United Arab Emirates", "Brunei", "Qatar", "Philippines", "Indonesia", "Vietnam",
+        "Kyrgyzstan"
+      ]
+    },
+    {
+      "id": "cruise-15",
+      "title": "Foreign cruise tour group visa-free entry (up to 15 days)",
+      "maxDays": 15,
+      "condition": "Group of 2+ organised by a Chinese travel agency; same cruise in and out; 13 cruise ports; activity area limited to 11 coastal provinces/municipalities plus Beijing.",
+      "source": "https://www.nia.gov.cn/n741440/n741577/c1699641/content.html",
+      "countries": []
+    },
+    {
+      "id": "asean-xishuangbanna-6",
+      "title": "ASEAN tour group visa-free entry via Xishuangbanna (up to 6 days)",
+      "maxDays": 6,
+      "condition": "ASEAN nationals in a group of 2+ organised by a Chinese travel agency, group in / group out; restricted to Xishuangbanna Prefecture, Yunnan.",
+      "source": "https://www.nia.gov.cn/n741440/n741577/c1699641/content.html",
+      "countries": ["Malaysia", "Indonesia", "Thailand", "Philippines", "Singapore", "Brunei", "Vietnam", "Laos", "Myanmar", "Cambodia"]
+    },
+    {
+      "id": "asean-guilin-6",
+      "title": "ASEAN tour group visa-free entry via Guilin (up to 6 days)",
+      "maxDays": 6,
+      "condition": "ASEAN nationals in a group of 2+ organised by a Chinese travel agency, group in / group out; restricted to Guilin, Guangxi.",
+      "source": "https://www.nia.gov.cn/n741440/n741577/c1699641/content.html",
+      "countries": ["Malaysia", "Indonesia", "Thailand", "Philippines", "Singapore", "Brunei", "Vietnam", "Laos", "Myanmar", "Cambodia"]
+    },
+    {
+      "id": "gb-guangdong-6",
+      "title": "Hong Kong / Macao tour group entry to Guangdong (up to 6 days)",
+      "maxDays": 6,
+      "condition": "Nationals of countries with diplomatic relations with China, arriving in Hong Kong or Macao, grouped by a Hong Kong/Macao registered travel agency, group in / group out; restricted to the nine mainland Greater Bay Area cities plus Shantou.",
+      "source": "https://www.nia.gov.cn/n741440/n741577/c1699641/content.html",
+      "countries": []
+    },
+    {
+      "id": "gm-hainan-6",
+      "title": "Hong Kong / Macao tour group entry to Hainan (up to 6 days)",
+      "maxDays": 6,
+      "condition": "Nationals of countries with diplomatic relations with China, arriving in Hong Kong or Macao, grouped by a Hong Kong/Macao registered travel agency, group in / group out; restricted to Hainan Province.",
+      "source": "https://www.nia.gov.cn/n741440/n741577/c1699641/content.html",
+      "countries": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "base": "CNY",
+  "date": "2026-11-26",
+  "source": "Frankfurter (European Central Bank reference rates)",
+  "publisher": "Frankfurter · frankfurter.app",
+  "note": "One CNY buys the amount shown. Reference rates only — not live market or merchant rates.",
+  "rates": {
+    "AUD": 0.22628,
+    "CAD": 0.21365,
+    "EUR": 0.13681,
+    "GBP": 0.11458,
+    "HKD": 1.1767,
+    "JPY": 23.912,
+    "KRW": 201.89,
+    "SGD": 0.19376,
+    "USD": 0.15015
+  }
+}

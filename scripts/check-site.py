@@ -1,0 +1,526 @@
+#!/usr/bin/env python3
+"""Structural self-check for the static site.
+
+Validates, with no network access:
+  * every *.html file has parseable <script type="application/ld+json"> blocks,
+    and every FAQPage block carries exactly 3 Q&A pairs (site standard);
+  * every FAQPage page renders the same number of visible .faq-item elements
+    as its mainEntity entries (structured data must match on-page content);
+  * every page below the home and 404 pages carries a breadcrumb whose last
+    item is the current page (no link) and whose earlier items are all links,
+    mirrored by a BreadcrumbList structured-data block of the same length;
+  * the home page carries Organization and WebSite entities whose url matches
+    its canonical link;
+  * every page declares the color-scheme meta, and Open Graph title/description
+    plus og:url, with og:url matching that page's canonical link;
+  * every page loads the scroll-reveal script and every local href/src (plus
+    every srcset candidate) resolves to an existing file (external links skipped);
+  * accessibility/structure invariants: exactly one <h1>, no heading-level skips,
+    non-empty img alt + explicit dimensions, no empty link text, exactly one
+    <main> landmark whose skip-link target exists, and a non-empty html lang;
+  * data parity: currency.js FALLBACK == rates.json, and every hand-copied
+    policy figure (Hainan / transit guides, policy log, llms.txt, Chengdu)
+    == policy.json;
+  * inventory coverage: guide / city hubs list every page of their directory,
+    llms.txt lists every guide / tool / city with resolving links and correct
+    figures, and every page's main nav exposes the full section set.
+
+Exit code 0 = clean, 1 = problems found. Usage: python scripts/check-site.py [-v]
+"""
+import html
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SKIP_DIRS = {"scripts", "config"}
+LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+LINK_RE = re.compile(r'(?:href|src)="([^"]+)"')
+EXTERNAL = ("http://", "https://", "#", "mailto:", "tel:", "data:")
+
+
+def check_currency_fallback(problems):
+    """The converter's embedded FALLBACK must match assets/data/rates.json,
+    otherwise the offline path silently serves stale reference rates."""
+    js_path = os.path.join(ROOT, "assets", "js", "currency.js")
+    json_path = os.path.join(ROOT, "assets", "data", "rates.json")
+    if not (os.path.exists(js_path) and os.path.exists(json_path)):
+        return
+    src = open(js_path, encoding="utf-8").read()
+    m = re.search(r"var FALLBACK = \{(.*?)\};\s*$", src, re.S | re.M)
+    block = m.group(1) if m else ""
+    date_m = re.search(r'date:\s*"([^"]+)"', block)
+    pairs = re.findall(r'([A-Z]{3}):\s*([0-9]+(?:\.[0-9]+)?)', block)
+    try:
+        data = json.load(open(json_path, encoding="utf-8"))
+    except Exception as exc:
+        problems.append(f"rates.json: unreadable ({str(exc)[:60]})")
+        return
+    if not date_m:
+        problems.append("currency.js: FALLBACK date not found")
+    elif date_m.group(1) != data.get("date"):
+        problems.append(
+            f"currency.js: FALLBACK date={date_m.group(1)} != rates.json date={data.get('date')}")
+    fb = {k: float(v) for k, v in pairs}
+    live = {k: float(v) for k, v in (data.get("rates") or {}).items()}
+    if fb != live:
+        diff = {k: (fb.get(k), live.get(k)) for k in set(fb) | set(live) if fb.get(k) != live.get(k)}
+        problems.append(f"currency.js: FALLBACK rates differ from rates.json: {diff}")
+
+
+# Sections every page's main navigation must expose (pure-increment hub rule).
+NAV_LINKS = ["/", "/tools/visa-checker/", "/tools/currency-converter/",
+             "/tools/packing-checklist/", "/guides/", "/destinations/",
+             "/methodology/", "/policy-log/"]
+
+
+def policy_field(data, scheme_id, field):
+    """Read one field from assets/data/policy.json's scheme layout."""
+    if scheme_id == "unilateral-30":
+        return data.get("unilateralVisaFree", {}).get(field)
+    if scheme_id == "transit-240":
+        return data.get("transit240", {}).get(field)
+    if scheme_id == "hainan-30":
+        for r in data.get("regional", []):
+            if r.get("id") == "hainan-30":
+                return r.get(field)
+    return None
+
+
+# Static numbers on the two scheme pages that must track assets/data/policy.json.
+# id -> (scheme id, field); span values of "—" are filled by JS at runtime and skipped.
+POLICY_SPANS = {
+    "hv-countries": ("hainan-30", "countryCount"),
+    "hv-days": ("hainan-30", "maxDays"),
+    "hv-countries-2": ("hainan-30", "countryCount"),
+    "hv-days-2": ("hainan-30", "maxDays"),
+    "lv-countries": ("transit-240", "countryCount"),
+    "lv-hours": ("transit-240", "maxHours"),
+    "lv-days": ("transit-240", "maxDays"),
+    "lv-ports": ("transit-240", "openPorts"),
+    "lv-provinces": ("transit-240", "provinces"),
+    "lv-countries-2": ("transit-240", "countryCount"),
+    "lv-days-2": ("transit-240", "maxDays"),
+    "lv-provinces-2": ("transit-240", "provinces"),
+}
+
+
+def check_policy_parity(problems):
+    """Numbers rendered on the Hainan / 240-hour transit pages (pill spans and
+    comparison tables) must equal assets/data/policy.json, so a dataset update
+    cannot silently leave stale figures in the editorial pages."""
+    json_path = os.path.join(ROOT, "assets", "data", "policy.json")
+    try:
+        data = json.load(open(json_path, encoding="utf-8"))
+    except Exception as exc:
+        problems.append(f"policy.json: unreadable ({str(exc)[:60]})")
+        return
+    get = lambda scheme_id, field: policy_field(data, scheme_id, field)
+
+    # Policy change log: the baseline entry repeats the headline figures in prose.
+    log_rel = "/policy-log/index.html"
+    log_path = os.path.join(ROOT, log_rel.lstrip("/"))
+    if os.path.exists(log_path):
+        log_src = open(log_path, encoding="utf-8").read()
+        if "baseline published" in log_src.lower():
+            checks = [
+                (r"unilateral visa-free list \((\d+) countries\)", "unilateral-30", "countryCount"),
+                (r"240-hour transit \((\d+) countries, (\d+) ports, (\d+) provinces\)", None, None),
+                (r"Hainan 30-day waiver \((\d+) countries\)", "hainan-30", "countryCount"),
+            ]
+            for pattern, scheme_id, field in checks:
+                m = re.search(pattern, log_src)
+                if not m:
+                    problems.append(f"{log_rel}: baseline entry missing figure '{pattern}'")
+                    continue
+                groups = [int(g) for g in m.groups()]
+                if scheme_id:
+                    expected = [get(scheme_id, field)]
+                else:
+                    expected = [get("transit-240", "countryCount"),
+                                get("transit-240", "openPorts"),
+                                get("transit-240", "provinces")]
+                if groups != expected:
+                    problems.append(
+                        f"{log_rel}: baseline entry {groups} != policy.json {expected}")
+
+    # Chengdu page: two inline policy figures in prose.
+    cd_rel = "/destinations/chengdu/index.html"
+    cd_path = os.path.join(ROOT, cd_rel.lstrip("/"))
+    if os.path.exists(cd_path):
+        cd_src = open(cd_path, encoding="utf-8").read()
+        for pattern, scheme_id, field in [
+            (r"\(up to (\d+) days\)", "unilateral-30", "maxDays"),
+            (r"(\d+)-day allowance", "transit-240", "maxDays"),
+        ]:
+            m = re.search(pattern, cd_src)
+            if m and int(m.group(1)) != get(scheme_id, field):
+                problems.append(
+                    f"{cd_rel}: '{m.group(0)}' but policy.json {scheme_id}.{field}={get(scheme_id, field)}")
+
+    pages = {
+        "/guides/hainan-visa-free/index.html": "hainan-30",
+        "/guides/transit-visa/index.html": "transit-240",
+    }
+    for rel, own_scheme in pages.items():
+        path = os.path.join(ROOT, rel.lstrip("/"))
+        if not os.path.exists(path):
+            continue
+        src = open(path, encoding="utf-8").read()
+        for el_id, (scheme_id, field) in POLICY_SPANS.items():
+            m = re.search(r'id="' + el_id + r'"[^>]*>\s*([0-9]+)\s*<', src)
+            if not m:
+                continue
+            shown = int(m.group(1))
+            expected = get(scheme_id, field)
+            if expected is None:
+                continue
+            if shown != expected:
+                problems.append(
+                    f"{rel}: #{el_id} shows {shown} but policy.json {scheme_id}.{field}={expected}")
+        # Comparison table "Countries" row: column order differs per page.
+        for row in re.findall(r"<tr><td>Countries</td>(.*?)</tr>", src, re.S):
+            shown = [int(x) for x in re.findall(r">([0-9]+)<", row)]
+            if not shown:
+                continue
+            if own_scheme == "hainan-30":
+                expected = [get("hainan-30", "countryCount"),
+                            get("unilateral-30", "countryCount"),
+                            get("transit-240", "countryCount")]
+            else:
+                expected = [get("transit-240", "countryCount"),
+                            get("unilateral-30", "countryCount")]
+            if shown != expected:
+                problems.append(
+                    f"{rel}: comparison Countries row {shown} != policy.json {expected}")
+
+
+def check_inventories(problems, html_files):
+    """Every content page must be reachable from its hub and listed in llms.txt,
+    and llms.txt's own figures (transit numbers, checklist size) must match the
+    dataset / the rendered checklist."""
+    def dir_slugs(kind):
+        base = os.path.join(ROOT, kind)
+        return {n for n in os.listdir(base)
+                if os.path.isdir(os.path.join(base, n))} if os.path.isdir(base) else set()
+
+    hubs = [("/guides/index.html", "guides", r'href="/guides/([a-z-]+)/"'),
+            ("/destinations/index.html", "destinations", r'href="/destinations/([a-z-]+)/"')]
+    for hub_rel, kind, pattern in hubs:
+        path = os.path.join(ROOT, hub_rel.lstrip("/"))
+        if not os.path.exists(path):
+            continue
+        linked = set(re.findall(pattern, open(path, encoding="utf-8").read()))
+        actual = dir_slugs(kind)
+        missing, extra = actual - linked, linked - actual
+        if missing:
+            problems.append(f"{hub_rel}: hub is missing entries for {sorted(missing)}")
+        if extra:
+            problems.append(f"{hub_rel}: hub links to unknown slugs {sorted(extra)}")
+
+    llms_path = os.path.join(ROOT, "llms.txt")
+    if os.path.exists(llms_path):
+        src = open(llms_path, encoding="utf-8").read()
+        # every internal link in llms.txt must resolve
+        for url in re.findall(r"\((/[^)]+)\)", src):
+            target = resolve(ROOT, url.split("#")[0])
+            if target is None or not os.path.exists(target):
+                problems.append(f"llms.txt: broken internal link {url}")
+        # coverage: every guide / tool / city appears in llms.txt
+        for kind, pattern in [("guides", r"\(/guides/([a-z-]+)/\)?"),
+                              ("tools", r"\(/tools/([a-z-]+)/\)?"),
+                              ("destinations", r"\(/destinations/([a-z-]+)/\)?")]:
+            listed = set(re.findall(pattern, src))
+            actual = dir_slugs(kind)
+            if actual - listed:
+                problems.append(f"llms.txt: missing {kind} {sorted(actual - listed)}")
+            if listed - actual:
+                problems.append(f"llms.txt: unknown {kind} {sorted(listed - actual)}")
+        # figures quoted in llms.txt must match policy.json
+        try:
+            data = json.load(open(os.path.join(ROOT, "assets", "data", "policy.json"),
+                                  encoding="utf-8"))
+            m = re.search(r"(\d+)-country list, (\d+) open ports and the (\d+)-province scope", src)
+            expected = [policy_field(data, "transit-240", f)
+                        for f in ("countryCount", "openPorts", "provinces")]
+            if m and [int(g) for g in m.groups()] != expected:
+                problems.append(
+                    f"llms.txt: transit figures {[int(g) for g in m.groups()]} != policy.json {expected}")
+        except Exception as exc:
+            problems.append(f"llms.txt: policy.json unreadable ({str(exc)[:60]})")
+        # checklist size quoted in llms.txt must match the rendered tool
+        pack = os.path.join(ROOT, "tools", "packing-checklist", "index.html")
+        if os.path.exists(pack):
+            boxes = len(re.findall(r'<input type="checkbox"', open(pack, encoding="utf-8").read()))
+            m = re.search(r"(\d+)-item pre-flight list", src)
+            if m and int(m.group(1)) != boxes:
+                problems.append(
+                    f"llms.txt: '{m.group(0)}' but packing-checklist renders {boxes} items")
+
+
+def norm_text(s):
+    """Normalise markup/entity differences so JSON-LD text can be compared
+    with the rendered FAQ copy."""
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s).replace("\u2019", "'").replace("\u2018", "'")
+    s = s.replace("\u201c", '"').replace("\u201d", '"')
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def resolve(base_dir, target):
+    path = target.split("#")[0].split("?")[0]
+    if not path:
+        return None
+    if path.startswith("/"):
+        return os.path.join(ROOT, path.lstrip("/"))
+    return os.path.normpath(os.path.join(base_dir, path))
+
+
+def main():
+    verbose = "-v" in sys.argv
+    problems = []
+    html_files = []
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
+        for name in filenames:
+            if name.endswith(".html"):
+                html_files.append(os.path.join(dirpath, name))
+
+    total_blocks = 0
+    total_faq = 0
+    total_visible_faq = 0
+    total_breadcrumbs = 0
+    total_breadcrumb_ld = 0
+    total_entities = 0
+    total_articles = 0
+    total_links = 0
+    total_imgs = 0
+
+    for path in sorted(html_files):
+        rel = "/" + os.path.relpath(path, ROOT).replace("\\", "/")
+        src = open(path, encoding="utf-8").read()
+        bc = []
+        items = []
+
+        blocks = LD_RE.findall(src)
+        total_blocks += len(blocks)
+        faq_ld_count = 0
+        parsed = []
+        for block in blocks:
+            try:
+                data = json.loads(block)
+            except Exception as exc:
+                problems.append(f"{rel}: JSON-LD parse failed ({str(exc)[:60]})")
+                continue
+            parsed.append(data)
+            if isinstance(data, dict) and data.get("@type") == "FAQPage":
+                n = len(data.get("mainEntity", []))
+                total_faq += n
+                faq_ld_count += n
+                if n != 3:
+                    problems.append(f"{rel}: FAQPage has {n} questions (expected 3)")
+
+        visible_faq = len(re.findall(r'class="faq-item"', src))
+        total_visible_faq += visible_faq
+        if faq_ld_count != visible_faq:
+            problems.append(
+                f"{rel}: visible .faq-item={visible_faq} but FAQPage mainEntity={faq_ld_count}")
+
+        # structured data must match the visible questions and answers word for word
+        vis_items = re.findall(r'<details class="faq-item">(.*?)</details>', src, re.S)
+        idx = 0
+        for d in parsed:
+            if not (isinstance(d, dict) and d.get("@type") == "FAQPage"):
+                continue
+            for q in d.get("mainEntity", []):
+                if idx >= len(vis_items):
+                    break
+                v = vis_items[idx]
+                idx += 1
+                sum_m = re.search(r"<summary>(.*?)</summary>", v, re.S)
+                q_name = norm_text(q.get("name", ""))
+                if sum_m and q_name != norm_text(sum_m.group(1)):
+                    problems.append(
+                        f"{rel}: FAQ summary != JSON-LD name: {sum_m.group(1)[:40]!r}")
+                ans = norm_text((q.get("acceptedAnswer") or {}).get("text", ""))
+                body = norm_text(re.sub(r"<summary>.*?</summary>", " ", v, flags=re.S))
+                if ans and ans not in body:
+                    problems.append(
+                        f"{rel}: FAQ answer text missing from visible item: {ans[:50]!r}")
+
+        og_title = re.search(r'<meta property="og:title" content="(.*?)">', src)
+        og_desc = re.search(r'<meta property="og:description" content="(.*?)">', src)
+        title_m = re.search(r"<title>(.*?)</title>", src, re.S)
+        desc_m = re.search(r'<meta name="description" content="(.*?)">', src, re.S)
+        if title_m:
+            tl = len(title_m.group(1))
+            if not 10 <= tl <= 72:
+                problems.append(f"{rel}: title length {tl} outside 10..72")
+        if desc_m:
+            dl = len(desc_m.group(1))
+            if not 70 <= dl <= 165:
+                problems.append(f"{rel}: description length {dl} outside 70..165")
+        if title_m and og_title and html.unescape(title_m.group(1)) != html.unescape(og_title.group(1)):
+            problems.append(f"{rel}: og:title != <title>")
+        if desc_m and og_desc and html.unescape(desc_m.group(1)) != html.unescape(og_desc.group(1)):
+            problems.append(f"{rel}: og:description != meta description")
+        og_url = re.search(r'<meta property="og:url" content="(.*?)">', src)
+        if 'name="color-scheme"' not in src:
+            problems.append(f"{rel}: missing color-scheme meta")
+        if not og_title or not og_title.group(1).strip():
+            problems.append(f"{rel}: missing og:title")
+        if not og_desc or not og_desc.group(1).strip():
+            problems.append(f"{rel}: missing og:description")
+        canon_m = re.search(r'<link rel="canonical" href="(.*?)">', src)
+        if not og_url:
+            problems.append(f"{rel}: missing og:url")
+        elif canon_m and og_url.group(1) != canon_m.group(1):
+            problems.append(
+                f"{rel}: og:url={og_url.group(1)} != canonical={canon_m.group(1)}")
+        if 'name="twitter:card"' not in src:
+            problems.append(f"{rel}: missing twitter:card")
+
+        if rel not in ("/", "/index.html", "/404.html"):
+            bc = re.findall(r'<nav class="breadcrumbs[^"]*".*?</nav>', src, re.S)
+            if len(bc) != 1:
+                problems.append(f"{rel}: expected exactly 1 breadcrumb nav, found {len(bc)}")
+            else:
+                total_breadcrumbs += 1
+                items = re.findall(r"<li[^>]*>.*?</li>", bc[0], re.S)
+                links = re.findall(r"<a [^>]*>", bc[0])
+                if len(items) < 2 or len(links) != len(items) - 1:
+                    problems.append(
+                        f"{rel}: breadcrumb items={len(items)} links={len(links)} (need one unlinked current page)")
+                if 'aria-current="page"' not in items[-1]:
+                    problems.append(f"{rel}: breadcrumb last item is not the current page")
+
+        types = [d.get("@type") for d in parsed if isinstance(d, dict)]
+        m = re.match(r"^/(guides|destinations)/[^/]+/index\.html$", rel)
+        if m:
+            arts = [d for d in parsed if isinstance(d, dict) and d.get("@type") == "Article"]
+            if len(arts) != 1:
+                problems.append(f"{rel}: expected exactly 1 Article block, found {len(arts)}")
+            else:
+                total_articles += 1
+                art = arts[0]
+                if canon_m and art.get("mainEntityOfPage") != canon_m.group(1):
+                    problems.append(f"{rel}: Article mainEntityOfPage != canonical")
+                meta_m = re.search(
+                    r'<script type="application/json" id="page-meta">(.*?)</script>', src, re.S)
+                lv = json.loads(meta_m.group(1))["lastVerified"] if meta_m else None
+                if not lv or art.get("dateModified") != lv:
+                    problems.append(
+                        f"{rel}: Article dateModified={art.get('dateModified')} != page lastVerified={lv}")
+                if not (art.get("headline") or "").strip():
+                    problems.append(f"{rel}: Article headline is empty")
+        if rel in ("/", "/index.html"):
+            missing = [t for t in ("Organization", "WebSite") if t not in types]
+            if missing:
+                problems.append(f"{rel}: missing site entities {missing}")
+            else:
+                total_entities += 1
+                ws = next(d for d in parsed if isinstance(d, dict) and d.get("@type") == "WebSite")
+                if canon_m and ws.get("url") != canon_m.group(1):
+                    problems.append(f"{rel}: WebSite url != canonical")
+        if bc:
+            if "BreadcrumbList" not in types:
+                problems.append(f"{rel}: breadcrumb nav has no BreadcrumbList block")
+            else:
+                total_breadcrumb_ld += 1
+                bl = next(d for d in parsed if isinstance(d, dict) and d.get("@type") == "BreadcrumbList")
+                elems = bl.get("itemListElement", [])
+                if len(elems) != len(items):
+                    problems.append(
+                        f"{rel}: BreadcrumbList items={len(elems)} but visible breadcrumb items={len(items)}")
+                elif canon_m and elems[-1].get("item") != canon_m.group(1):
+                    problems.append(f"{rel}: BreadcrumbList last item != canonical")
+
+        if '/assets/js/reveal.js' not in src:
+            problems.append(f"{rel}: missing scroll-reveal script")
+
+        # main navigation must expose the full section set on every page
+        nav = re.search(r'<nav class="site-nav"[^>]*>(.*?)</nav>', src, re.S)
+        if not nav:
+            problems.append(f"{rel}: missing main site-nav")
+        else:
+            hrefs = set(re.findall(r'href="([^"]+)"', nav.group(1)))
+            for needed in NAV_LINKS:
+                if needed not in hrefs:
+                    problems.append(f"{rel}: main nav missing link {needed}")
+
+        # accessibility / structure invariants
+        h1_count = len(re.findall(r"<h1[\s>]", src))
+        if h1_count != 1:
+            problems.append(f"{rel}: {h1_count} <h1> elements (expected 1)")
+        mains = re.findall(r"<main\b[^>]*>", src)
+        if len(mains) != 1:
+            problems.append(f"{rel}: {len(mains)} <main> landmarks (expected 1)")
+        for skip in re.findall(r'<a class="skip-link"[^>]*href="#([^"]+)"', src):
+            if f'id="{skip}"' not in src:
+                problems.append(f"{rel}: skip-link target #{skip} has no matching id")
+        html_tag = re.search(r"<html\b[^>]*>", src)
+        if not html_tag or not re.search(r'lang="[A-Za-z]{2,3}(?:-[A-Za-z0-9]+)*"', html_tag.group(0)):
+            problems.append(f"{rel}: <html> missing a non-empty lang attribute")
+        main_m = re.search(r"<main[^>]*>(.*?)</main>", src, re.S)
+        if main_m:
+            levels = [int(x) for x in re.findall(r"<h([1-6])[\s>]", main_m.group(1))]
+            if not levels or levels[0] != 1:
+                problems.append(f"{rel}: content does not start with an <h1>")
+            else:
+                for a, b in zip(levels, levels[1:]):
+                    if b > a + 1:
+                        problems.append(
+                            f"{rel}: heading level skips h{a} -> h{b}")
+                        break
+        for tag in re.findall(r"<img\b[^>]*>", src):
+            total_imgs += 1
+            if not re.search(r'alt="[^"]+"', tag):
+                problems.append(f"{rel}: <img> without a non-empty alt")
+            if 'width="' not in tag or 'height="' not in tag:
+                problems.append(f"{rel}: <img> without explicit width/height")
+        for m in re.finditer(r"<a\b[^>]*href=\"[^\"]*\"[^>]*>\s*</a>", src):
+            problems.append(f"{rel}: empty link text")
+
+        for match in LINK_RE.findall(src):
+            url = match
+            if url.startswith(EXTERNAL):
+                continue
+            total_links += 1
+            target = resolve(os.path.dirname(path), url)
+            if target is None:
+                continue
+            if not os.path.exists(target):
+                problems.append(f"{rel}: broken local link -> {url}")
+
+        # responsive image candidates must resolve too (LINK_RE only sees src/href)
+        for ss in re.findall(r'srcset="([^"]+)"', src):
+            for part in ss.split(","):
+                url = part.strip().split(" ")[0]
+                if not url or url.startswith(EXTERNAL) or url.startswith("data:"):
+                    continue
+                target = resolve(os.path.dirname(path), url)
+                if target is None:
+                    continue
+                if not os.path.exists(target):
+                    problems.append(f"{rel}: broken srcset image -> {url}")
+
+        if verbose:
+            print(f"{rel}  ld={len(blocks)}")
+
+    check_currency_fallback(problems)
+    check_policy_parity(problems)
+    check_inventories(problems, html_files)
+
+    print(f"pages={len(html_files)} ld_blocks={total_blocks} faq_questions={total_faq} "
+          f"visible_faq_items={total_visible_faq} breadcrumb_pages={total_breadcrumbs} "
+          f"breadcrumb_ld_pages={total_breadcrumb_ld} entity_pages={total_entities} "
+          f"article_pages={total_articles} local_links={total_links} images={total_imgs} "
+          f"problems={len(problems)}")
+    for item in problems:
+        print("  ! " + item)
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

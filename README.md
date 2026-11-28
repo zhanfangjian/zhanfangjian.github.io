@@ -12,6 +12,7 @@ Pure static site — hand-written HTML/CSS/JS, no framework, no build step, no e
 
 ```
 index.html                  home
+llms.txt, llms-full.txt     AI-crawler reading guide (short) + whole site as plain text
 guides/<slug>/              12 practical guides (visa, transit, Hainan, money, ...)
 destinations/<city>/        9 city starter guides
 tools/                      visa checker, currency converter, packing checklist
@@ -33,6 +34,12 @@ To regenerate `robots.txt` / `sitemap.xml` and absolute-ise canonical, og:url an
 
 ```
 python scripts/build-sitemap.py
+```
+
+After any content change, regenerate `llms-full.txt` (the whole site as one plain-text file, linked from `llms.txt`):
+
+```
+python scripts/build-llms-full.py
 ```
 
 ## Deployment

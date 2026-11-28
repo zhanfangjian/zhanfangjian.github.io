@@ -23,7 +23,9 @@ Validates, with no network access:
     == policy.json;
   * inventory coverage: guide / city hubs list every page of their directory,
     llms.txt lists every guide / tool / city with resolving links and correct
-    figures, and every page's main nav exposes the full section set.
+    figures, every page's main nav exposes the full section set, and
+    llms-full.txt exists, is linked from llms.txt and carries every content
+    page's canonical URL.
 
 Exit code 0 = clean, 1 = problems found. Usage: python scripts/check-site.py [-v]
 """
@@ -257,6 +259,36 @@ def check_inventories(problems, html_files):
             if m and int(m.group(1)) != boxes:
                 problems.append(
                     f"llms.txt: '{m.group(0)}' but packing-checklist renders {boxes} items")
+
+    # llms-full.txt: the whole site as one plain-text file. It must exist, be
+    # reachable from llms.txt, and carry every content page's canonical URL.
+    full_path = os.path.join(ROOT, "llms-full.txt")
+    host = ""
+    cfg_path = os.path.join(ROOT, "config", "site.json")
+    if os.path.exists(cfg_path):
+        try:
+            host = str(json.load(open(cfg_path, encoding="utf-8")).get("host") or "")
+        except Exception:
+            host = ""
+    if os.path.exists(llms_path) and "/llms-full.txt" not in src:
+        problems.append("llms.txt: no pointer to llms-full.txt")
+    if not os.path.exists(full_path):
+        problems.append("llms-full.txt: missing (run scripts/build-llms-full.py)")
+    elif host:
+        fsrc = open(full_path, encoding="utf-8").read()
+        base = "https://" + host.rstrip("/")
+        for p in html_files:
+            if os.path.basename(p) == "404.html":
+                continue
+            rel = "/" + os.path.relpath(p, ROOT).replace("\\", "/")
+            rel = ("/" + rel.replace("index.html", "").strip("/"))
+            url = base + rel
+            if url not in fsrc:
+                problems.append(f"llms-full.txt: missing page {url}")
+        for url in re.findall(r"\]\((/[^)]+)\)", fsrc):
+            target = resolve(ROOT, url.split("#")[0])
+            if target is None or not os.path.exists(target):
+                problems.append(f"llms-full.txt: broken internal link {url}")
 
 
 def norm_text(s):

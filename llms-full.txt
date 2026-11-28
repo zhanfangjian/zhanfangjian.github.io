@@ -1,0 +1,2351 @@
+# China Arrival Guide — full text
+
+> Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
+
+This file is the plain-text edition of all 29 pages of https://zhanfangjian.github.io, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://zhanfangjian.github.io/llms.txt` is the shorter reading guide.
+
+## Contents
+
+- [China Arrival Guide — Practical entry information for foreign visitors](https://zhanfangjian.github.io/)
+- [City Guides for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/)
+- [Beijing Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/beijing/)
+- [Chengdu Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/chengdu/)
+- [Chongqing Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/chongqing/)
+- [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/guangzhou/)
+- [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/guilin/)
+- [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/hangzhou/)
+- [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/shanghai/)
+- [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/suzhou/)
+- [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://zhanfangjian.github.io/destinations/xian/)
+- [Guides for Foreign Visitors to China | China Arrival Guide](https://zhanfangjian.github.io/guides/)
+- [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://zhanfangjian.github.io/guides/accommodation-registration/)
+- [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://zhanfangjian.github.io/guides/arriving-at-airports/)
+- [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://zhanfangjian.github.io/guides/best-time-to-visit/)
+- [Getting Connected in China: SIM, eSIM and Data | China Arrival Guide](https://zhanfangjian.github.io/guides/esim-and-connectivity/)
+- [Getting Around China: Trains, Metro, Taxis | China Arrival Guide](https://zhanfangjian.github.io/guides/getting-around/)
+- [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://zhanfangjian.github.io/guides/great-wall/)
+- [Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide](https://zhanfangjian.github.io/guides/hainan-visa-free/)
+- [Language and Translation in China: Apps & VPN | China Arrival Guide](https://zhanfangjian.github.io/guides/language-and-translation/)
+- [Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide](https://zhanfangjian.github.io/guides/pay-in-china/)
+- [China Departure Tax Refund: Rules and Rates | China Arrival Guide](https://zhanfangjian.github.io/guides/tax-refund/)
+- [Tipping and Everyday Etiquette in China | China Arrival Guide](https://zhanfangjian.github.io/guides/tipping-and-etiquette/)
+- [China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide](https://zhanfangjian.github.io/guides/transit-visa/)
+- [Methodology, sources and change log | China Arrival Guide](https://zhanfangjian.github.io/methodology/)
+- [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://zhanfangjian.github.io/policy-log/)
+- [China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide](https://zhanfangjian.github.io/tools/currency-converter/)
+- [China Packing Checklist: Documents and Apps | China Arrival Guide](https://zhanfangjian.github.io/tools/packing-checklist/)
+- [China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide](https://zhanfangjian.github.io/tools/visa-checker/)
+
+## China Arrival Guide — Practical entry information for foreign visitors
+
+URL: https://zhanfangjian.github.io/
+
+An independent field guide to entry, stay and movement
+
+# Come to China knowing exactly how it works.
+
+The attractions are well documented. The parts that trip people up — entry rules, payments, connectivity, transport, registration — are scattered across agency notices and expat forums. We compile them into plain English, with every claim sourced and dated.
+
+[Check your entry eligibility →](https://zhanfangjian.github.io/tools/visa-checker/)[Browse the guides](https://zhanfangjian.github.io/guides/)
+
+- Source-linked
+- Dated on every page
+- Independent — not a government site
+
+22.91M
+
+Inbound trips by foreigners, first half of 2026
+
++20.4%
+
+Year-on-year growth in those arrivals
+
+77.7%
+
+Entered visa-free — the majority, not the exception
+
+Context figures: National Immigration Administration via Xinhua, July 2026.
+
+Before you fly
+
+## Start here
+
+Five things to settle before departure. The first one takes thirty seconds.
+
+- 1
+Check your entry eligibility[Use the visa checker](https://zhanfangjian.github.io/tools/visa-checker/) — 50 countries qualify for unilateral visa-free entry, 57 for 240-hour transit, 61 for Hainan.
+
+- 2
+Sort out money before you landForeign bank cards can now be linked to Alipay and WeChat Pay, and more merchants accept overseas cards. [Payment guide](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+- 3
+Plan connectivityLocal SIM with a passport, travel eSIM or roaming — plus the SMS verification trap. [Connectivity guide](https://zhanfangjian.github.io/guides/esim-and-connectivity/).
+
+- 4
+Know how to move aroundRail identity verification, metro tap-in with foreign cards in more cities, taxis and ride-hailing. [Transport guide](https://zhanfangjian.github.io/guides/getting-around/).
+
+- 5
+Handle accommodation registrationNon-hotel stays need registration within 24 hours, now doable online nationwide. [Registration guide](https://zhanfangjian.github.io/guides/accommodation-registration/).
+
+Interactive
+
+## Tools
+
+[
+- Two questions
+
+### Visa & entry eligibility checker
+
+Instant read on unilateral visa-free, 240-hour transit, Hainan and group-entry waivers for your passport.
+](https://zhanfangjian.github.io/tools/visa-checker/)[
+- Estimate
+
+### Departure tax refund estimator
+
+Enter an invoice amount and category band for an indicative refund figure, then read the full rules and airport process.
+](https://zhanfangjian.github.io/guides/tax-refund/#calculator)
+
+Featured
+
+## Guides
+
+Practical, current and explicit about what is fact and what is judgement. [All 13 guides →](https://zhanfangjian.github.io/guides/)
+
+[
+- Money
+
+### Paying in China
+
+Card linking caps, direct acceptance, cash, e-CNY and the merchants that still resist foreign cards.
+](https://zhanfangjian.github.io/guides/pay-in-china/)[
+- Data
+
+### SIM cards and connectivity
+
+Operator halls, travel eSIMs, device requirements and why SMS reception decides your setup.
+](https://zhanfangjian.github.io/guides/esim-and-connectivity/)[
+- Transport
+
+### Getting around
+
+12306 verification, metro tap-in rollout, taxis and ride-hailing, plus offline habits.
+](https://zhanfangjian.github.io/guides/getting-around/)[
+- Rules
+
+### Accommodation registration
+
+The 24-hour rule, who files, the official online channels and the exceptions.
+](https://zhanfangjian.github.io/guides/accommodation-registration/)[
+- Entry rules
+
+### 240-hour visa-free transit
+
+Who qualifies, the 57-country list, onward-ticket rules and how it differs from unilateral visa-free entry.
+](https://zhanfangjian.github.io/guides/transit-visa/)[
+- Entry rules
+
+### Hainan 30-day visa-free
+
+The island's own waiver: 61 countries, entry and exit through Hainan only, and how it compares.
+](https://zhanfangjian.github.io/guides/hainan-visa-free/)[
+- Shopping
+
+### Departure tax refund
+
+Eligibility, the 200-yuan threshold, refund bands, instant refund and the airport process.
+](https://zhanfangjian.github.io/guides/tax-refund/)[
+- Day trip
+
+### Visiting the Great Wall
+
+Which section suits you, official ticket channels, bus and rail routes, and the tour scams to avoid.
+](https://zhanfangjian.github.io/guides/great-wall/)
+
+Where to go
+
+## City starter guides
+
+What to see, how to arrive, realistic day counts — with policy notes kept separate from opinion. [All nine cities →](https://zhanfangjian.github.io/destinations/)
+
+[
+- Capital
+
+### Beijing
+
+The Forbidden City, temple calendars, hutong life and the Wall within reach.
+](https://zhanfangjian.github.io/destinations/beijing/)[
+- Gateway
+
+### Shanghai
+
+The Bund, French Concession lanes, museums and the fastest rail network in the country.
+](https://zhanfangjian.github.io/destinations/shanghai/)[
+- West
+
+### Chengdu
+
+Giant pandas, teahouses and Sichuan food, with Dujiangyan and Qingchengshan nearby.
+](https://zhanfangjian.github.io/destinations/chengdu/)[
+- Northwest
+
+### Xi'an
+
+The Terracotta Army, the intact Ming wall, Muslim Quarter food streets.
+](https://zhanfangjian.github.io/destinations/xian/)[
+- East
+
+### Hangzhou
+
+West Lake causeways, Longjing tea villages, temples and the Grand Canal.
+](https://zhanfangjian.github.io/destinations/hangzhou/)[
+- South
+
+### Guangzhou
+
+Dim sum and old trading quarters, Pearl River skyline, rail links to Hong Kong.
+](https://zhanfangjian.github.io/destinations/guangzhou/)[
+- Southwest
+
+### Guilin & Yangshuo
+
+Karst towers along the Li River, caves and countryside cycling.
+](https://zhanfangjian.github.io/destinations/guilin/)[
+- West
+
+### Chongqing
+
+Hotpot, cliffside streets, riverside neon and Three Gorges cruises.
+](https://zhanfangjian.github.io/destinations/chongqing/)[
+- East
+
+### Suzhou
+
+Classical gardens, canal lanes, silk heritage and water towns.
+](https://zhanfangjian.github.io/destinations/suzhou/)
+
+How we work: every policy page carries a visible last-verified date and links back to primary sources — mainly the National Immigration Administration and the Ministry of Foreign Affairs. See the [full methodology](https://zhanfangjian.github.io/methodology/) and the [change log](https://zhanfangjian.github.io/methodology/#changelog), including how to report an error.
+
+Common questions
+
+## Questions visitors ask
+
+**Is this an official Chinese government website?**
+
+No. This is an independent editorial project that compiles publicly announced Chinese entry and practical travel information for foreign visitors. Every policy claim links to its original source, and every page shows the date it was last verified.
+
+**How do you keep the rules current?**
+
+Policy figures live in a single dataset (assets/data/policy.json) rather than being typed into individual pages. When an official source changes, the dataset is updated, the pages that render from it are republished, and the change is recorded in the policy log with its triggering source.
+
+**What can I check here before booking a trip?**
+
+Your entry eligibility by nationality in the visa checker, the 240-hour transit rules and regional waivers, paying with foreign cards, connectivity, getting around, accommodation registration and the departure tax refund.
+
+## City Guides for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/
+
+Where to go
+
+# City starter guides
+
+Short, honest introductions: what draws people in, how to arrive, how many days are realistic. Attraction notes are editorial; entry and money rules are sourced and dated.
+
+All city pages verified 2026-11-26
+
+## City guides
+
+[
+- North
+
+### Beijing
+
+The Forbidden City and the Great Wall, hutongs and imperial parks, two airports and the country's rail hub.
+](https://zhanfangjian.github.io/destinations/beijing/)[
+- East
+
+### Shanghai
+
+The Bund and the old city, world-class museums, two airports, and high-speed rail links along the coast.
+](https://zhanfangjian.github.io/destinations/shanghai/)[
+- West
+
+### Chengdu
+
+Giant pandas, teahouses and Sichuan food, with Dujiangyan and Mount Qingcheng an hour away.
+](https://zhanfangjian.github.io/destinations/chengdu/)[
+- Northwest
+
+### Xi'an
+
+The Terracotta Army, the intact Ming city wall, Muslim Quarter food streets and the start of overland routes west.
+](https://zhanfangjian.github.io/destinations/xian/)[
+- East
+
+### Hangzhou
+
+West Lake's causeways and gardens, Longjing tea villages, temples and the Grand Canal, an easy rail hop from Shanghai.
+](https://zhanfangjian.github.io/destinations/hangzhou/)[
+- South
+
+### Guangzhou
+
+Canton's dim sum and old trading quarters, a modern skyline on the Pearl River, and high-speed rail links that reach Hong Kong.
+](https://zhanfangjian.github.io/destinations/guangzhou/)[
+- Southwest
+
+### Guilin & Yangshuo
+
+Karst towers along the Li River, cave systems and cycling through rice-field country in Guangxi.
+](https://zhanfangjian.github.io/destinations/guilin/)[
+- West
+
+### Chongqing
+
+A mountain megacity on two rivers: hotpot, cliffside streets, night skyline and the classic Three Gorges cruise start.
+](https://zhanfangjian.github.io/destinations/chongqing/)[
+- East
+
+### Suzhou
+
+Classical gardens, canal lanes and silk heritage at the edge of Shanghai's high-speed rail network.
+](https://zhanfangjian.github.io/destinations/suzhou/)
+
+## The nine at a glance
+
+Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://zhanfangjian.github.io/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
+
+| City | Days | Arriving | Known for | Season note | Pairs with
+
+| [Beijing](https://zhanfangjian.github.io/destinations/beijing/) | 3 days
+4–5 with extras | Airports PEK & PKX; national high-speed rail hub | Forbidden City, Great Wall, hutongs, imperial parks | Autumn clearest; winter cold, summer hot | Xi’an · Shanghai · Inner Mongolia
+
+| [Shanghai](https://zhanfangjian.github.io/destinations/shanghai/) | 2 full days
+3–4 for extras | Pudong (PVG) & Hongqiao (SHA); Hongqiao is a top HSR hub | The Bund, old city, museums, food-and-architecture walks | Delta spring rain; coastal summer typhoons | Beijing · Suzhou · Hangzhou
+
+| [Chengdu](https://zhanfangjian.github.io/destinations/chengdu/) | 3–4 days | Shuangliu (CTU) & Tianfu (TFU); HSR to Chongqing and Xi’an | Pandas, teahouses, Sichuan food; day trips to Dujiangyan or Qingcheng | Summer hot and humid; autumn kinder | Chongqing · Xi’an
+
+| [Xi’an](https://zhanfangjian.github.io/destinations/xian/) | 2 days
+3 with Huashan | Xianyang International (XIY); major high-speed junction | Terracotta Army, Ming city wall, Muslim Quarter food streets | Autumn clearest; winter cold, summer hot | Beijing · Chengdu · Silk Road corridor
+
+| [Hangzhou](https://zhanfangjian.github.io/destinations/hangzhou/) | 2 days
+3 with tea country | Xiaoshan International (HGH); fast HSR from Shanghai | West Lake, Longjing tea villages, temples, Grand Canal | Delta spring rain; coastal summer typhoons | Shanghai · Suzhou
+
+| [Guangzhou](https://zhanfangjian.github.io/destinations/guangzhou/) | 2 days
+3 with a day trip | Baiyun International (CAN); HSR links reach Hong Kong | Dim sum, old trading quarters, Pearl River skyline | Mild damp winters; hot humid summers | Hong Kong* · Macao* · Foshan day trip
+
+| [Guilin & Yangshuo](https://zhanfangjian.github.io/destinations/guilin/) | 3 comfortable
+2 if skipping the city | Liangjiang International (KWL); many route via Guangzhou, Shenzhen or Chongqing | Li River karst, caves, countryside cycling in Guangxi | Mild damp winters; hot humid summers | Via Guangzhou, Shenzhen or Chongqing
+
+| [Chongqing](https://zhanfangjian.github.io/destinations/chongqing/) | 2 days
+3 with a day trip | Jiangbei International (CKG); HSR to Chengdu, Guiyang, Xi’an | Cliffside streets, hotpot, night skyline, Three Gorges cruise start | Summer hot and humid; autumn kinder | Chengdu · Yangtze cruise nights
+
+| [Suzhou](https://zhanfangjian.github.io/destinations/suzhou/) | 2 days
+3 with a water town | No airport of its own — fly via Shanghai or Wuxi, then high-speed rail | Classical gardens, canal lanes, silk heritage beside Shanghai | Delta spring rain; coastal summer typhoons | Shanghai
+
+* Hong Kong and Macao are special administrative regions with their own entry documents — check the rules for your passport separately.
+
+## Before you pick a city
+
+Entry permission is national policy with local details: some schemes restrict movement geographically. Check your own passport first with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/), then read [payments](https://zhanfangjian.github.io/guides/pay-in-china/), [connectivity](https://zhanfangjian.github.io/guides/esim-and-connectivity/), [transport](https://zhanfangjian.github.io/guides/getting-around/) and [accommodation registration](https://zhanfangjian.github.io/guides/accommodation-registration/).
+
+Common questions
+
+## Questions visitors ask
+
+**Which cities do you cover?**
+
+Nine starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin and Yangshuo, Chongqing and Suzhou. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+
+**Are the city recommendations official advice?**
+
+No. Attraction notes, food suggestions and day counts are editorial judgement, and they are labelled as such. Entry rules, money and transport notes on those pages come from sourced guides instead of opinion.
+
+**Where do I check whether I can enter China?**
+
+Use the visa checker for your nationality, then read the 240-hour transit guide or the Hainan 30-day waiver guide if either applies to your route.
+
+## Beijing Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/beijing/
+
+# Beijing: a starter guide
+
+Two thousand years of imperial planning in one grid: palace complexes, sacrificial altars, hutong lanes, and the Great Wall within reach of a day trip.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why people come
+
+- The Forbidden City (Palace Museum). The imperial palace of the Ming and Qing dynasties at the centre of the old city. Entry is by timed reservation in peak seasons — book ahead rather than queuing.
+
+- The Great Wall. Restored sections such as Badaling and Mutianyu are reachable on a day trip; wilder stretches like Jinshanling reward hikers. Each section is a separate excursion.
+
+- Imperial parks and altars. Temple of Heaven, Summer Palace and Beihai Park show the ceremonial and leisure sides of court life, all inscribed as part of Beijing's World Heritage collection.
+
+- Hutongs and courtyard life. The old lane neighbourhoods north of the Forbidden City are best explored on foot or by bicycle, with cafés and small museums tucked into siheyuan courtyards.
+
+## Arriving
+
+- Air: Beijing Capital International (PEK) and Beijing Daxing International (PKX). Both connect to the city by express rail and metro; they are far apart, so confirm which airport your ticket uses.
+
+- Rail: Beijing is the hub of the national high-speed network, with major terminals including Beijing South. Foreign passports require identity verification before ticket purchase — see [getting around](https://zhanfangjian.github.io/guides/getting-around/).
+
+- In the city: an extensive metro plus buses; payments as in our [payment guide](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+## How long to stay
+
+- 3 days: Forbidden City and Tiananmen, one Great Wall section, Temple of Heaven and a hutong evening.
+
+- 4–5 days: adds the Summer Palace, a museum such as the National Museum, or a second Wall section.
+
+- As a gateway: Beijing pairs naturally with Xi'an, Shanghai or Inner Mongolia on a multi-stop itinerary using high-speed rail.
+
+## Practical notes
+
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Accommodation rules apply as elsewhere ([registration guide](https://zhanfangjian.github.io/guides/accommodation-registration/)).
+
+- Winter air and summer heat both bite; plan indoor backups and carry water.
+
+Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Beijing?**
+
+Three full days cover the headline sights at a steady pace: the Forbidden City and Tiananmen area, one Great Wall section, and the Temple of Heaven plus a hutong walk. Four or five days allow a second Wall section or a museum day without rushing.
+
+**Which Great Wall section should a first-time visitor choose?**
+
+Badaling is the most famous and best connected by public transport; Mutianyu is restored and usually less crowded; Jinshanland and Simatai appeal to hikers. All are separate trips from the city, so pick one rather than trying to combine them.
+
+**Does Beijing have one airport?**
+
+No. Beijing Capital International (PEK) and Beijing Daxing International (PKX) both operate commercial flights and are linked to the city by express rail and metro. Check your ticket carefully, because transfers between the two take considerable time.
+
+## Chengdu Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/chengdu/
+
+# Chengdu: a starter guide
+
+The capital of Sichuan and the easiest "second China" after the eastern seaboard — giant pandas, teahouse culture, Sichuan cuisine, and UNESCO-listed waterworks and mountains an hour away.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why most visitors come
+
+- Giant pandas. The Chengdu Research Base of Giant Panda Breeding is the headline attraction; arrive early in the morning when animals are active, and expect crowds at peak season.
+
+- Old streets and teahouses. Kuanzhai Alley (Wide and Narrow Alleys), Jinli Street and the People's Park teahouse show the slower, tea-drinking side of the city.
+
+- Sichuan food. Hot pot, mapo tofu and street snacks are a draw in themselves; spice tolerance varies, so ask before ordering.
+
+- Nearby UNESCO sites. The Dujiangyan irrigation system and Mount Qingcheng were jointly inscribed as a World Heritage property, and sit roughly an hour from the city.
+
+## Arriving and moving on
+
+- Air: Chengdu Shuangliu (CTU) and Chengdu Tianfu (TFU). Both connect to the city by metro and airport bus; check which terminal your booking uses.
+
+- Rail: High-speed services link Chengdu with Chongqing, Xi'an and other hubs. Foreign passports need identity verification before ticket purchase — see [getting around](https://zhanfangjian.github.io/guides/getting-around/).
+
+- In the city: Metro, ride-hailing and taxis; payments as in our [payment guide](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+## How long to stay
+
+- 3 days: panda base, historic core, one evening hot pot, one nearby day trip.
+
+- 4–5 days: adds a second day trip or a museum-and-food pace; useful if you want to slow down.
+
+- With 240-hour transit: five days fits comfortably within the 10-day allowance, leaving margin for a side trip if your route permits.
+
+## Practical notes
+
+- Entry permission is national, but some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Accommodation rules apply as elsewhere: hotels register guests; non-hotel stays need registration within 24 hours ([details](https://zhanfangjian.github.io/guides/accommodation-registration/)).
+
+- Airport refund counters exist for eligible purchases; see the [tax refund guide](https://zhanfangjian.github.io/guides/tax-refund/).
+
+Scope note: this page is a starter guide. Attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are the parts we verify against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**Do I need a visa to visit Chengdu?**
+
+Chengdu follows national entry rules. Depending on your passport, you may enter visa-free under the unilateral scheme (up to 30 days), the 240-hour visa-free transit, or a regional arrangement; otherwise a visa is required. Check the exact lists with our visa checker, and confirm that your entry port is covered by the policy you rely on.
+
+**How many days should I spend in Chengdu?**
+
+Three to four full days covers the panda base, the historic core and one nearby day trip such as Dujiangyan or Mount Qingcheng. Many visitors add a second base such as Chongqing or Xi'an, which are reachable by high-speed rail.
+
+**Which airport serves Chengdu?**
+
+Chengdu has two commercial airports: Shuangliu International (CTU), closer to the city, and Tianfu International (TFU), the larger newer hub. Confirm which airport your ticket uses, since transfers differ substantially.
+
+## Chongqing Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/chongqing/
+
+# Chongqing: a starter guide
+
+A mountain megacity built on two rivers: cliffside streets, neon across the water at night, and the country's most famous hotpot.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why people come
+
+- The confluence skyline. Where the Jialing meets the Yangtze, the peninsula's towers and stilted walkways light up in layers — best seen from the river or across it at night.
+
+- Hotpot culture. Chongqing-style hotpot is the city's signature meal; ordering a split pot lets you control the pepper heat.
+
+- Hills and tunnels. Streets climb between levels, a monorail passes through a residential tower, and the old lanes of Ciqikou sit beside modern malls.
+
+- The Yangtze. The city is the classic start of Three Gorges cruises, with carved rock sites such as Dazu within reach as a day trip.
+
+## Arriving
+
+- Air: Chongqing Jiangbei International (CKG) by metro and airport bus.
+
+- Rail: high-speed services connect with Chengdu, Guiyang and Xi'an; see [getting around](https://zhanfangjian.github.io/guides/getting-around/).
+
+- Onward: Yangtze cruises usually embark near the city centre — confirm the pier when booking.
+
+## How long to stay
+
+- 2 days: peninsula highlights, riverside walk, hotpot dinner, one museum.
+
+- 3+ days: adds Dazu or a gorge day trip, or a cruise departure.
+
+## Practical notes
+
+- Summer is hot, humid and hazy; winter is damp and mild. Dress in layers and expect stairs everywhere.
+
+- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Accommodation registration applies as elsewhere ([guide](https://zhanfangjian.github.io/guides/accommodation-registration/)).
+
+Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Chongqing?**
+
+Two full days cover the central peninsula's cliffs, caves and night views plus one hotpot evening; three days add a day trip such as the Dazu Rock Carvings or a Yangtze gorge excursion.
+
+**Is Chongqing a cruise departure point?**
+
+Chongqing is the standard upstream departure for Yangtze River cruises through the Three Gorges toward Yichang and downstream ports, so it is often paired with several nights on a ship.
+
+**Which airport serves Chongqing?**
+
+Chongqing Jiangbei International Airport (CKG), linked to the city by metro and airport bus, with high-speed rail connections to Chengdu, Guiyang and beyond.
+
+## Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/guangzhou/
+
+# Guangzhou: a starter guide
+
+Canton's food capital: morning dim sum, a riverfront skyline, old trading quarters, and a rail hub that puts Hong Kong within easy reach.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why people come
+
+- Cantonese food. Dim sum, roast meats and late-night dai pai dong street stalls make eating the main event.
+
+- Old and new side by side. The colonial-era Shamian Island and Chen Clan Ancestral Hall sit near the glass towers of Zhujiang New Town and the Canton Tower.
+
+- The Pearl River. Night cruises and the riverside promenade frame the skyline; the old commercial streets around Beijing Road hold excavated roadways under glass.
+
+- A transport hinge. Baiyun airport plus high-speed links north, west and south, including the line to Hong Kong's West Kowloon station.
+
+## Arriving
+
+- Air: Guangzhou Baiyun International (CAN) by metro and airport bus.
+
+- Rail: see [getting around](https://zhanfangjian.github.io/guides/getting-around/) for identity verification on Chinese trains.
+
+- Hong Kong connection: the high-speed line to West Kowloon makes a same-week pairing practical; check SAR document rules separately.
+
+## How long to stay
+
+- 2 days: old quarters, one proper dim sum lunch, riverfront at night.
+
+- 3+ days: adds museum time, Foshan day trip, or a Hong Kong/Macao pairing.
+
+## Practical notes
+
+- Canton's climate is hot and humid much of the year; carry water and expect sudden heavy rain in summer.
+
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Accommodation registration applies as elsewhere ([guide](https://zhanfangjian.github.io/guides/accommodation-registration/)).
+
+Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Guangzhou?**
+
+Two days cover the old quarters, a dim sum meal, the riverfront and the modern tower skyline. Three days add Shamian Island, the Canton Fair area or a day trip to Foshan's ceramics and kung fu heritage.
+
+**Can I use Guangzhou as a base for Hong Kong or Macao?**
+
+High-speed rail links Guangzhou with West Kowloon in Hong Kong, making the two cities a common pairing; Macao is reached via Zhuhai or through Hong Kong. Check document rules for Hong Kong SAR and Macao SAR separately, since they differ from the mainland entry policy.
+
+**Which airport serves Guangzhou?**
+
+Guangzhou Baiyun International Airport (CAN), connected to the city by metro and airport bus. The city is also one of southern China's high-speed rail hubs.
+
+## Guilin Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/guilin/
+
+# Guilin & Yangshuo: a starter guide
+
+Limestone towers rising from the Li River, water buffalo paths and cave systems — the postcard landscape of Guangxi, best seen slowly from a boat or a bicycle.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why people come
+
+- The Li River. The stretch between Guilin and Yangshuo is the classic karst panorama; a cruise or a riverside walk takes most of a day.
+
+- Yangshuo countryside. Cycling between villages and rice fields is the standard way to see the towers up close, with rock climbing as a growing draw.
+
+- Caves. Reed Flute Cave and Silver Cave offer large illuminated cavern systems near the city.
+
+- Riverside life. West Street in Yangshuo mixes backpacker bars with old lanes; quieter mornings belong to locals.
+
+## Arriving
+
+- Air: Guilin Liangjiang International (KWL); many itineraries route through Guangzhou, Shenzhen or Chongqing instead.
+
+- Rail: high-speed services connect Guilin with Guangzhou and Guiyang; see [getting around](https://zhanfangjian.github.io/guides/getting-around/) for passport verification.
+
+- River transfer: the cruise itself is the common way to reach Yangshuo, with road alternatives available.
+
+## How long to stay
+
+- 3 days: city and caves, Li River to Yangshuo, countryside cycling.
+
+- 2 days: skip the city sights; go straight downriver and cycle.
+
+- Add time: Longji rice terraces near Guilin need at least one more day and good weather.
+
+## Practical notes
+
+- River views depend on weather and season; winter mist is atmospheric, summer light is clearest.
+
+- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Accommodation registration applies as elsewhere ([guide](https://zhanfangjian.github.io/guides/accommodation-registration/)).
+
+Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**How long should I spend in Guilin and Yangshuo?**
+
+Three days is comfortable: one for the city and caves, one for the Li River cruise to Yangshuo, one for countryside cycling. Two days work if you skip the city sights and head straight downriver.
+
+**Does Guilin appear in the visa-free transit lists?**
+
+Guilin is among the open ports for China's 240-hour visa-free transit, so it can serve as an arrival point under that scheme provided the onward-ticket and third-country conditions are met. Confirm your own case with the visa checker.
+
+**Which airport serves Guilin?**
+
+Guilin Liangjiang International Airport (KWL), with high-speed rail connections through the region as well; flights arrive mostly from major Chinese hubs and some international points.
+
+## Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/hangzhou/
+
+# Hangzhou: a starter guide
+
+West Lake's gardens and causeways, tea villages in the hills, and the southern terminus of the Grand Canal — the classic soft introduction to Jiangnan scenery.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why people come
+
+- West Lake. A World Heritage-listed cultural landscape of causeways, islands, gardens and pagodas; walk or cycle the loop over a full day rather than rushing the highlights.
+
+- Tea country. Longjing (Dragon Well) tea grows in the hills around the lake; village teahouses and the tea museum explain the harvest.
+
+- Temples and gardens. Lingyin Temple is one of China's great Buddhist sites; smaller shrines and classical gardens fill quieter afternoons.
+
+- Water. Xixi National Wetland Park offers boat trips through reed beds, and the Grand Canal's Hangzhou section anchors the city's merchant history.
+
+## Arriving
+
+- Air: Hangzhou Xiaoshan International (HGH), linked to the city by metro and airport bus.
+
+- Rail: fast services connect Hangzhou with Shanghai, Nanjing and Suzhou; see [getting around](https://zhanfangjian.github.io/guides/getting-around/) for passport verification.
+
+- In the city: a clean metro plus buses; payments as in the [payment guide](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+## How long to stay
+
+- 2 days: West Lake loop, one temple, an evening food street.
+
+- 3 days: adds a tea village, Xixi Wetland or a water-town day trip such as Wuzhen.
+
+- Onward: Hangzhou sits comfortably between Shanghai and Huangshan on a Yangtze Delta itinerary.
+
+## Practical notes
+
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Accommodation registration applies as elsewhere ([guide](https://zhanfangjian.github.io/guides/accommodation-registration/)).
+
+- Spring and autumn are peak; holiday weeks crowd the lake shore badly — book accommodation early.
+
+Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Hangzhou?**
+
+Two full days cover West Lake's main loop, one temple, and an evening food street. Three days add a tea village, Xixi Wetland or a nearby water town such as Wuzhen.
+
+**Is Hangzhou realistic as a day trip from Shanghai?**
+
+High-speed rail makes it technically possible, but West Lake deserves a slower pace and most visitors regret rushing it. Treat Hangzhou as its own overnight stop when you can.
+
+**Which airport serves Hangzhou?**
+
+Hangzhou Xiaoshan International Airport (HGH), connected to the city by metro and airport bus. The high-speed rail station links Hangzhou with Shanghai, Nanjing and other Yangtze Delta cities.
+
+## Shanghai Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/shanghai/
+
+# Shanghai: a starter guide
+
+China's most international city: the riverfront skyline of the Bund, lanes of the old city, leafy concession-era streets, and rail links that make it an easy first or last stop.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why people come
+
+- The Bund and the river. The colonial-era waterfront facing the Lujiazui skyline across the Huangpu — at its best after dark.
+
+- The old city. Yu Garden and the City God Temple bazaar preserve the pre-colonial street pattern and are the centre of classic Shanghai snacks.
+
+- Museums and collections. The Shanghai Museum anchors a strong museum scene; smaller design and history museums fill the rest.
+
+- Concession-era streets. The former French Concession's plane-tree avenues are made for walking, cycling and café stops.
+
+- Day trips. Shanghai Disneyland for a full-day outing, and ancient water towns such as Zhujiajiao for canals and bridges.
+
+## Arriving
+
+- Air: Pudong International (PVG) and Hongqiao (SHA). PVG connects by metro and the maglev; Hongqiao shares a complex with the high-speed rail station.
+
+- Rail: Hongqiao is one of the country's busiest high-speed hubs, with fast links to Beijing, Hangzhou, Suzhou and Nanjing. See [getting around](https://zhanfangjian.github.io/guides/getting-around/) for foreign-passport verification.
+
+- Cruise: Shanghai has international cruise terminals; some tour-group entry schemes apply to cruise arrivals — check the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/) and the policy log.
+
+## How long to stay
+
+- 2 days: Bund, old city, one museum, an evening in the concession.
+
+- 3–4 days: adds Disneyland or a water-town trip, plus food-focused wandering.
+
+- As a base: high-speed rail makes Suzhou, Hangzhou and Nanjing realistic day trips if you have more time.
+
+## Practical notes
+
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Typhoon-season storms can disrupt flights in late summer; build slack into tight connections.
+
+- Accommodation registration applies as elsewhere ([guide](https://zhanfangjian.github.io/guides/accommodation-registration/)); payments see the [payment guide](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Shanghai?**
+
+Two full days cover the classic loop: the Bund and the old city, one major museum, and an evening walk in the former French Concession. Three or four days add Shanghai Disneyland, a water-town day trip, or a slower food-and-architecture pace.
+
+**Which airport should I fly into?**
+
+Pudong International (PVG) handles most long-haul flights and connects to the city by metro and the maglev train. Hongqiao (SHA) is smaller, closer to the city, and shares a complex with the Hongqiao high-speed rail station. Check your ticket and allow transfer time accordingly.
+
+**Is Shanghai good as a first stop in China?**
+
+For many visitors, yes: it has dense international flight connections, an extensive English-friendly metro, and a mix of historic and modern sights that needs no visa-side explanation. It also works well paired with Beijing, Suzhou or Hangzhou on one trip.
+
+## Suzhou Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/suzhou/
+
+# Suzhou: a starter guide
+
+Classical gardens, canal streets and silk at the heart of the Jiangnan water country — a compact contrast to Shanghai next door.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why people come
+
+- The gardens. Humble Administrator's Garden, Lingering Garden and others form a World Heritage group of designed landscapes; go early to avoid coach crowds.
+
+- Canal streets. Pingjiang Road keeps its old lane-and-water layout with teahouses, small galleries and kunqu opera performances.
+
+- Silk heritage. Suzhou's weaving tradition is visible in museums and workshops; quality varies, so buy from reputable shops.
+
+- Water towns nearby. Zhouzhuang, Tongli and Luzhi make easy day trips from the city.
+
+## Arriving
+
+- Rail: frequent high-speed services from Shanghai and Nanjing; see [getting around](https://zhanfangjian.github.io/guides/getting-around/) for passport verification.
+
+- Air: most visitors fly into Shanghai (SHA/PVG) or Wuxi (WUX) and continue by train.
+
+- In the city: metro plus buses and taxis; canal areas are best on foot or by boat.
+
+## How long to stay
+
+- 2 days: gardens, Pingjiang Road, an evening performance.
+
+- 3 days: adds a water town or the Suzhou Museum and Tiger Hill.
+
+## Practical notes
+
+- Garden routes can involve uneven stone paths — wear grippy shoes.
+
+- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Accommodation registration applies as elsewhere ([guide](https://zhanfangjian.github.io/guides/accommodation-registration/)).
+
+Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Suzhou?**
+
+Two days cover two or three major gardens, the Pingjiang Road canal street and an evening show. Three days add a water town such as Zhouzhuang or Tongli and museum time.
+
+**Can Suzhou be a day trip from Shanghai?**
+
+Yes — high-speed rail makes the trip short enough that many visitors base themselves in Shanghai. Staying overnight, however, gives you early mornings in the gardens before tour groups arrive.
+
+**Does Suzhou have an international airport?**
+
+Suzhou itself has no major international airport; visitors normally fly into Shanghai or Wuxi and continue by high-speed rail, which is often faster than flying once transfers are counted.
+
+## Xi'an Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/destinations/xian/
+
+# Xi'an: a starter guide
+
+Former imperial capital at the eastern end of the Silk Road, now famous for the Terracotta Army and one of China's best-preserved city walls.
+
+Policy notes verified 2026-11-26
+- Starter guide — recommendations are editorial
+
+## Why people come
+
+- The Terracotta Army. The funerary army of the First Qin Emperor, part of a World Heritage-listed mausoleum complex. Go early or late in the day to beat the peak crowds; the on-site museum explains the excavation.
+
+- The Ming city wall. The intact Ming-era wall rings the old city; cycling its top is the classic way to see the layout, with gates and towers along the route.
+
+- The Muslim Quarter. A dense food-and-street market area near the Bell and Drum Towers, reflecting Xi'an's historic position on trade routes from Central Asia.
+
+- Museums. The Shaanxi History Museum is consistently rated among the country's finest; the Beilin Museum and smaller sites fill a second day.
+
+## Arriving
+
+- Air: Xi'an Xianyang International (XIY), served by airport express services to the city.
+
+- Rail: a major high-speed junction with direct trains to Beijing, Chengdu, Luoyang and Zhengzhou; see [getting around](https://zhanfangjian.github.io/guides/getting-around/) for passport verification.
+
+- In the city: metro lines connect the wall gates, stations and the Lintong direction; payments as in the [payment guide](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+## How long to stay
+
+- 2 days: Terracotta Army, wall cycling, Muslim Quarter evening.
+
+- 3 days: adds a museum day and possibly Huashan, the dramatic mountain to the east (its own half-day-plus trip).
+
+- Onward: pairs naturally with Beijing, Chengdu or the Silk Road corridor depending on your route.
+
+## Practical notes
+
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+- Accommodation registration applies as elsewhere ([guide](https://zhanfangjian.github.io/guides/accommodation-registration/)).
+
+- The Terracotta Army site is large and mostly uncovered; bring water and sun or rain cover depending on season.
+
+Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Xi'an?**
+
+Two full days cover the essentials: the Terracotta Army on one day, then the city wall, the Muslim Quarter and a major museum on the other. Three days add a second museum or a trip to Huashan.
+
+**Is the Terracotta Army inside Xi'an city?**
+
+No. The mausoleum complex is on the city's northeastern outskirts in Lintong District, roughly an hour from the centre by public transport or taxi. Allow half a day including travel.
+
+**Which airport serves Xi'an?**
+
+Xi'an Xianyang International Airport (XIY) serves the city, connected to the urban area by airport express bus and intercity rail. The high-speed rail network also links Xi'an directly with Beijing, Chengdu, Luoyang and Zhengzhou.
+
+## Guides for Foreign Visitors to China | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/
+
+The practical library
+
+# Practical guides for your trip
+
+The topics that decide whether a China trip runs smoothly. Each guide is built from primary sources and carries a visible verification date.
+
+All guides verified 2026-11-26
+
+## All guides
+
+[
+- Entry rules
+
+### 240-hour visa-free transit
+
+The full country list, onward-ticket requirement, permitted provinces and how transit differs from the 30-day unilateral waiver.
+](https://zhanfangjian.github.io/guides/transit-visa/)[
+- Money
+
+### Paying in China
+
+Linking overseas cards to Alipay and WeChat Pay, direct card acceptance, cash withdrawal limits, e-CNY and the caps that matter.
+](https://zhanfangjian.github.io/guides/pay-in-china/)[
+- Data
+
+### SIM cards and connectivity
+
+Local SIM at operator halls, travel eSIMs, roaming, device requirements and the SMS verification trap.
+](https://zhanfangjian.github.io/guides/esim-and-connectivity/)[
+- Transport
+
+### Getting around
+
+Rail identity verification and tickets, metro tap-in with foreign cards, taxis, ride-hailing and offline planning.
+](https://zhanfangjian.github.io/guides/getting-around/)[
+- Rules
+
+### Accommodation registration
+
+The 24-hour rule for non-hotel stays, who must file, the official online channels and what happens if you skip it.
+](https://zhanfangjian.github.io/guides/accommodation-registration/)[
+- Shopping
+
+### Departure tax refund
+
+Eligibility, the 200-yuan threshold, the 11%/8% bands, instant refund, 2026 process changes and an estimator.
+](https://zhanfangjian.github.io/guides/tax-refund/)[
+- Entry rules
+
+### Hainan 30-day visa-free
+
+The island's own waiver: 61 countries, entry and exit through Hainan only, how it differs from the unilateral and transit schemes.
+](https://zhanfangjian.github.io/guides/hainan-visa-free/)[
+- Day trip
+
+### Visiting the Great Wall
+
+Which section to choose, official ticket channels, bus and rail routes, and the tour scams to avoid.
+](https://zhanfangjian.github.io/guides/great-wall/)[
+- Arrival
+
+### Arriving at a Chinese airport
+
+The landing sequence end to end: immigration queues, documents, customs channels and getting into the city.
+](https://zhanfangjian.github.io/guides/arriving-at-airports/)[
+- Language
+
+### Language and translation
+
+Camera and speech translation, whether you need a VPN, and why map apps disagree about your position.
+](https://zhanfangjian.github.io/guides/language-and-translation/)[
+- Culture
+
+### Tipping and etiquette
+
+Where tipping applies, table manners, chopstick basics and temple courtesy — custom, not law.
+](https://zhanfangjian.github.io/guides/tipping-and-etiquette/)[
+- Planning
+
+### Best time to visit
+
+Season by season: weather strengths, summer heat and typhoon exposure, winter budgets, and how holiday weeks hit crowds and prices.
+](https://zhanfangjian.github.io/guides/best-time-to-visit/)[
+- Destinations
+
+### City starter guides
+
+Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin, Chongqing and Suzhou — what to see, how to arrive and how long to stay, with policy notes kept separate from opinion.
+](https://zhanfangjian.github.io/destinations/)
+
+## Where we get our facts
+
+Each guide links back to the primary source it relies on — the National Immigration Administration, tax and customs authorities, local government portals — and states how recently it was checked. Read the [full methodology](https://zhanfangjian.github.io/methodology/) and the [policy change log](https://zhanfangjian.github.io/policy-log/).
+
+Common questions
+
+## Questions visitors ask
+
+**Which practical topics do the guides cover?**
+
+Payments, connectivity, transport, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, language and translation, tipping and etiquette, and seasonal planning. Each guide states what is official rule and what is practical guidance.
+
+**Are the guides updated when the rules change?**
+
+Yes. Each guide carries a visible verification date, and anything derived from policy figures is rendered from the shared policy dataset so a single update propagates everywhere. Material changes are listed in the policy log.
+
+**Do the guides also cover where to go?**
+
+They cover how to enter, pay, move and stay. For places, see the city starter pages, which separate attraction recommendations (editorial) from entry and money rules (sourced).
+
+## Accommodation Rules in China: 24-Hour Filing | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/accommodation-registration/
+
+# Accommodation registration in China
+
+A short administrative step that used to mean a trip to a police station. Since 2026 the non-hotel version can be completed on your phone — here is the rule, the exceptions and the exact channels.
+
+Last verified 2026-11-26
+- National Immigration Administration
+
+## The rule
+
+Under Article 39 of the Exit and Entry Administration Law:
+
+- Staying in a hotel: the hotel registers you under hotel-industry public-security rules and reports your details to the local police. You do not need to do anything, but ask the front desk for confirmation.
+
+- Staying anywhere else (private rental, friend's apartment, homestay, serviced apartment): registration with the local public security organ is required within 24 hours of moving in, filed by the guest or the host.
+
+Diagram is wider than your screen — swipe sideways to follow both routes.
+
+## How to file online
+
+- Open one of the official channels: the NIA government service website (s.nia.gov.cn), the "移民局12367" app, or the 12367 WeChat / Alipay mini-programs.
+
+- Register and verify your identity, then open the foreigners' services → accommodation registration module.
+
+- Follow the steps to submit the guest and address details. You can check the record afterwards under "registration record query".
+
+Online filing is stated by the NIA to carry the same effect as filing in person, and it applies nationwide.
+
+## Who should file, and the exceptions
+
+- Hosts usually file first. The NIA notes the host is most familiar with the property; a first registration is therefore normally assisted by the host. A guest may file alone if they previously registered at the same address through the platform, or if the stay is in their own home.
+
+- No re-registration needed when returning to your own mainland home or to your habitual residence (with a residence permit) after domestic or overseas travel within the document's validity.
+
+- Hosts may be Chinese citizens or foreigners.
+
+## If something goes wrong
+
+- Consult the online "guide to accommodation registration" inside the NIA platform.
+
+- Call the NIA hotline 12367.
+
+- Visit the local exit-entry administration service window or the community police station for help filing in person.
+
+Failing to register as required can result in a warning and possibly a fine under Article 76 of the same law. Hosts share the obligation, so agree with your host in advance about who files.
+
+Practical tip for renters: some short-term rental platforms and individual landlords are unaware of (or unwilling to handle) the filing. Ask before booking who handles registration, and keep the chat record. If nobody files, you can do it yourself online — see the steps above.
+
+## Sources
+
+- National Immigration Administration, ["网上办理外国人旅馆以外住宿登记政策解读"](https://www.nia.gov.cn/n741440/n741577/c1806139/content.html), 2026-09-21 — scope, channels, eligibility, exceptions, liability.
+
+- National Immigration Administration, ["网上办理外国人旅馆以外住宿登记的渠道"](https://www.nia.gov.cn/n741440/n741577/c1771613/content.html), 2026-03-20 — the three official channels.
+
+Common questions
+
+## Questions visitors ask
+
+**Do foreign visitors have to register their accommodation in China?**
+
+Yes. Under Article 39 of the Exit and Entry Administration Law, a hotel registers guests under hotel-public-security rules; a foreigner staying somewhere other than a hotel must be registered with the local public security organ within 24 hours of moving in, by the guest or the host.
+
+**Can I register accommodation online instead of visiting a police station?**
+
+Yes. The National Immigration Administration has rolled out online registration for non-hotel stays nationwide, through its government service platform (website, the 12367 app, or the 12367 WeChat and Alipay mini-programs) under the foreigners' services / accommodation registration module. Online filing has the same effect as filing in person.
+
+**Who can file the registration?**
+
+Either the guest or the host can file. Because the host knows the property details best, a first-time registration is normally assisted by the host; a guest may file alone if they previously registered at the same address or live in their own home. Failure to register can lead to a warning and a fine.
+
+## Arriving at a Chinese Airport: After Landing | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/arriving-at-airports/
+
+# Arriving at a Chinese airport
+
+Immigration, bags, customs, then the city. The sequence is consistent even when the signage is not.
+
+Policy notes verified 2026-11-26
+- Procedures change — confirm at your arrival port
+
+## The landing sequence
+
+- Disembark and follow signs to immigration. Foreign passport holders use the counters for foreigners; separate lanes serve Chinese citizens and registered programmes.
+
+- Present your passport and any entry permission. Officers may ask about your stay, accommodation and onward plans — answer plainly and keep booking confirmations accessible.
+
+- Baggage claim. Trolleys are usually free at major hubs; note your flight number on the carousel screens.
+
+- Customs. Choose nothing-to-declare (green) unless you carry goods that must be declared — cash limits, restricted items, commercial goods, large amounts of medication.
+
+- Into the city. Official taxi ranks, metro or airport express rail, or a booked car.
+
+Diagram is wider than your screen — swipe sideways to see all five steps.
+
+## Documents to keep handy
+
+- Passport (with valid entry permission where required — see the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/)).
+
+- Hotel booking confirmation, ideally with the property's Chinese name and address.
+
+- Return or onward ticket details if your scheme requires proof of onward travel.
+
+- A payment method that works locally — see [paying in China](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+## Getting in
+
+- Metro / airport rail: cheapest and fastest outside rush hour; cards and QR payments accepted in most systems.
+
+- Official taxis: use the ranked stand, not touts inside the hall; the meter should run.
+
+- Ride-hailing: apps work once you are connected — see [getting around](https://zhanfangjian.github.io/guides/getting-around/).
+
+- SIM and Wi-Fi: see [connectivity](https://zhanfangjian.github.io/guides/esim-and-connectivity/).
+
+Scope note: this is general visitor guidance, not a statement of legal procedure. Entry, customs and health formalities change with little notice; verify the current rules for your nationality and arrival airport on official channels before travel.
+
+## Sources
+
+- [National Immigration Administration](https://www.nia.gov.cn/) — entry and exit formalities.
+
+- Entry-permission figures elsewhere on this site come from the NIA publications listed in our [methodology](https://zhanfangjian.github.io/methodology/); check your own case with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+Common questions
+
+## Questions visitors ask
+
+**Which queue should I join at immigration?**
+
+Foreign passport holders normally use the counters designated for foreigners; separate channels exist for Chinese citizens and for registered fast-track users. Follow the signs at your airport, which vary by terminal and port.
+
+**Do I need to fill in an arrival card?**
+
+Paper arrival cards have largely been replaced by electronic declaration at many ports, but procedures differ between airports and nationalities. Have your hotel address and onward plans ready in writing, and check the current procedure for your arrival port before departure.
+
+**How do I get from the airport to the city?**
+
+Major airports connect by metro or airport express rail, official taxi ranks and ride-hailing apps. Metro is cheapest and immune to traffic; taxis are easiest with luggage late at night. Keep your hotel's Chinese name or booking confirmation handy for the driver.
+
+## Best Time to Visit China: Seasons & Crowds | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/best-time-to-visit/
+
+# Best time to visit
+
+A country this size has no single right answer — only trade-offs between weather, crowds and price.
+
+Policy notes verified 2026-11-26
+- Seasonal guidance — forecasts change
+
+## By season
+
+- Spring (April–May): pleasant in the north and central regions; rain arrives in the Yangtze Delta and south; blossom sites draw crowds.
+
+- Summer (June–August): hot and humid in the south and centre; typhoon exposure on the southeast coast; the best window for Tibet Plateau, Yunnan, Qinghai and the northeast.
+
+- Autumn (September–November): widely considered the sweet spot — clear northern skies, crisp air, good western scenery; early October holidays are the exception.
+
+- Winter (December–February): cold and dry in the north (Harbin's ice festival, skiing), mild but damp in the south; fewer foreign visitors and lower prices except during Lunar New Year.
+
+Diagram is wider than your screen — swipe sideways to compare all four seasons.
+
+## The holiday factor
+
+- National Day (early October): the single busiest domestic travel window; book rail and hotels well ahead or shift your trip by a week.
+
+- Lunar New Year (January or February): the largest annual migration; many shops close, transport fills, and some attractions shut for days.
+
+- Labour Day (early May) and Mid-Autumn: shorter surges, mostly around long weekends.
+
+- Holiday dates follow the lunar calendar, so check the current year's published schedule before booking.
+
+## Packing logic
+
+- Layering beats single heavy items: north-south swings across one trip can span 20°C or more.
+
+- Rain shell for the east and south at almost any season; sun protection for high altitude and the northwest.
+
+- Comfortable walking shoes matter more than fashion in almost every city and site.
+
+Scope note: seasonal patterns and holiday effects are general guidance compiled for trip planning; they are not policy claims. Check current weather forecasts and official holiday arrangements before finalising dates.
+
+## Sources
+
+- [China Meteorological Administration](https://www.cma.gov.cn/) — authoritative weather and climate reference.
+
+- Entry-permission and visa-free content elsewhere on this site is sourced separately; see our [methodology](https://zhanfangjian.github.io/methodology/) and [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+Common questions
+
+## Questions visitors ask
+
+**What is the best time of year to visit China?**
+
+For most first-time visitors, April–May and September–November offer the most comfortable balance of temperature and rainfall across the widest range of regions. Spring can be wet in the Yangtze Delta; autumn brings clearer skies in the north and west.
+
+**Should I avoid Chinese public holidays?**
+
+If you can, yes. National Day in early October and the Lunar New Year period produce the heaviest domestic travel surges, with full trains, crowded sights and higher hotel prices. Shoulder periods around them are often better value and calmer.
+
+**How hot is China in summer, and is it stormy?**
+
+Southern and central cities can be very hot and humid from June to August, while the southeast coast carries typhoon risk mainly from July to September. Summer is nevertheless the prime season for high-altitude regions such as Yunnan and Qinghai and for the far northeast.
+
+## Getting Connected in China: SIM, eSIM and Data | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/esim-and-connectivity/
+
+# Getting connected in China
+
+Data is the first thing you need on arrival — maps, translation, payments and tickets all run through it. Three realistic routes, plus the one detail most guides skip: receiving SMS verification codes.
+
+Last verified 2026-11-26
+- Government-published sources
+
+## Three routes, pick by trip length
+
+| Option | Best for | What to know
+
+| Home carrier roaming | Trips under about a week | Fastest to set up; usually the most expensive data. Confirm your plan covers mainland China, not just Hong Kong or Asia broadly.
+
+| Travel eSIM bought before departure | Trips under about a week | Activate before you fly. Check that the plan covers mainland China, that your phone is unlocked and eSIM-compatible, and whether it can receive mainland SMS (many cannot).
+
+| Local SIM at an operator hall | Longer stays, and anyone who needs mainland SMS | Passport or Foreign Permanent Resident ID Card required; tariffs per operator; bring the phone itself so staff can test fit and signal.
+
+Diagram is wider than your screen — swipe sideways to follow the whole decision.
+
+## Getting a local SIM card
+
+- Where: self-operated (directly owned) business halls of China Mobile, China Unicom and China Telecom. Partner/reseller shops may not handle foreign passports.
+
+- Documents: valid passport, or Foreign Permanent Resident ID Card. Registration is real-name, so the ID used at purchase is tied to the number.
+
+- Device: a phone supporting 5G or VoLTE is required. If the device and SIM are incompatible, operator halls can advise on replacement.
+
+- Cost: follows the operator's officially published tariff; ask for the English-language plan sheet or show this page on your phone.
+
+Some provinces have bundled SIM-card issuance into a "one-stop" government service for foreign nationals (for example Henan). Local rules differ, so treat the national position above as the baseline and check the province you land in.
+
+## The verification-code problem
+
+Many essential services — Alipay, WeChat registration, the 12306 rail app, ride-hailing, hotel bookings — verify identity by SMS to a mainland or reachable number. Two consequences:
+
+- A travel eSIM that is data-only, or that cannot receive mainland SMS, will block parts of your setup. Buy only if the provider confirms mainland SMS reception, or keep a home roaming SIM in a second slot / eSIM.
+
+- If you use a local number, keep the SIM active until you finish any pending registrations or refunds; closing it early can lock you out of an account.
+
+## Coverage expectations
+
+Urban 4G/5G coverage is dense on the eastern seaboard and in major inland cities; it thins in western highlands, deserts and remote rural areas regardless of operator. Do not promise yourself offline maps alone — download offline map packs and translated addresses before entering areas with patchy signal.
+
+Note on app availability: some services commonly used abroad may behave differently or be unavailable on the mainland. Test the apps you depend on (maps, messaging, email, banking) shortly after arrival rather than assuming they will work, and carry a printed copy of key bookings and addresses.
+
+## Sources
+
+- Tianjin Municipal Bureau of Industry and Information Technology, ["Guidelines for Foreign Nationals in China on Applying for Telephone SIM Card Services"](https://tjca.miit.gov.cn/bsfw/bszn/art/2026/art_4cdc69ee883e409990033d44b49e0fab.html) — eligibility, documents, device requirements.
+
+- Hebi Municipal Government, [report on the "one-stop" SIM-card service for foreign nationals](https://spzwxxj.hebi.gov.cn/ywdt/sjdt/art/2026/art_c7bf7c7c5b344c0d8b96ddf6dfc7ace5.html) — local implementation example.
+
+Common questions
+
+## Questions visitors ask
+
+**Can a foreign tourist get a Chinese SIM card?**
+
+Yes. Foreign nationals can apply at the self-operated business halls of China Mobile, China Unicom and China Telecom by presenting a valid passport or a Foreign Permanent Resident ID Card. Tariffs follow each operator's published rates, and your phone must support 5G or VoLTE.
+
+**Do I need a local number if I only stay a few days?**
+
+Not necessarily. Short visits can run on your home carrier's roaming plan or a travel eSIM bought before departure. A local number becomes valuable for longer stays because many apps send verification codes by SMS.
+
+**Why do verification codes matter?**
+
+Alipay, WeChat, rail ticketing and ride-hailing all typically verify accounts by SMS. If your travel eSIM cannot receive mainland SMS, keep a roaming home number active or get a local SIM.
+
+## Getting Around China: Trains, Metro, Taxis | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/getting-around/
+
+# Getting around China
+
+High-speed rail is the backbone, metros are cheap and fast, and both are slowly becoming foreign-card friendly. What follows is the current state of play and the one formality that catches first-timers out.
+
+Last verified 2026-11-26
+- Government & operator sources
+
+Diagram is wider than your screen — swipe sideways to see all three city modes.
+
+## Trains: pass identity verification before buying
+
+China Railway runs real-name ticketing, so a foreign passport must be verified before you can buy a ticket. Two ways:
+
+- Online: on the 12306 English website or app, enter your name, nationality and passport number as prompted. The system verifies automatically, or you can upload a photo of the passport information page for manual review.
+
+- In person: bring your valid passport to a station ticket counter.
+
+Once verified, buy online (domestic and overseas bank cards, plus mobile payment apps are accepted) or at the counter. At the station, use the automated gates with your passport where available, or the manual lane; keep the booking reference handy.
+
+## Metro: tap your card where it is enabled
+
+Shenzhen completed tap-entry with international bank cards across all fare gates of its 17 operating lines and 432 stations on 10 September 2026, covering UnionPay, Visa, Mastercard, American Express and JCB. The service is rolling out city by city, so confirm on the local metro operator's channels before assuming tap-in works — otherwise buy a token at the machine or use the city's transit app.
+
+## Taxis and ride-hailing
+
+- Ride-hailing apps are the easiest option in large cities once you have connectivity and a payment method; they show the fare up front and remove the language barrier.
+
+- Licensed street taxis are metered. Card acceptance is not guaranteed, especially outside major cities; carry cash and confirm the payment method before departing.
+
+- Airport transfers: airport rail links exist at many hub airports; otherwise use the official taxi queue or a booked car, and be wary of unlicensed touts inside arrivals.
+
+## Practical habits that save time
+
+- Save your hotel address in Chinese characters on your phone, and screenshot bookings — drivers and staff read Chinese faster than pinyin.
+
+- Download offline map packs before heading to areas with weaker coverage (see [connectivity guide](https://zhanfangjian.github.io/guides/esim-and-connectivity/)).
+
+- Long-distance trains sell out around public holidays; book as soon as your dates are firm.
+
+- If your itinerary crosses a port of entry, check whether your entry permission covers the whole route — see the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/) and each policy's geographic scope.
+
+Check the geographic scope of your entry permission. Some visa-free arrangements restrict movement to particular provinces or require you to enter and leave through designated ports. Rail travel is unrestricted once you are legally in the country, but the entry terms are not.
+
+## Sources
+
+- "外籍旅客如何乘火车出行?这份指南请收好" — China Railway passenger guidance for foreign travellers (identity verification and ticket purchase), [republished by Tencent News, 2026-11-20](https://news.qq.com/rain/a/20261120A07ASR00).
+
+- Shenzhen Daily, ["Payment services make foreign visitors feel at home"](https://mp.weixin.qq.com/s?__biz=MjM5MDc5NzY4MQ==&mid=2652538910&idx=2&sn=1975fc14b8ca980f7f5a975807bd8080) — citing the People's Bank of China Shenzhen Branch on metro tap-in coverage, 2026.
+
+- UnionPay, [Nihao China App overview](https://www.xhby.net/content/s6afe4d49e4b05bfe6eb695b1.html) — aggregated payment and transport entry point for overseas visitors.
+
+Common questions
+
+## Questions visitors ask
+
+**How does a foreign visitor buy a Chinese train ticket?**
+
+Rail ticketing is real-name, so foreign travellers must complete identity verification first: enter name, nationality and passport number on the 12306 English website or app for automatic verification, optionally upload a passport photo for manual review, or verify in person at a station ticket counter with a valid passport. After verification, tickets can be bought online with domestic or overseas bank cards and mobile payment apps.
+
+**Can I tap my foreign bank card to ride the metro?**
+
+In an increasing number of cities, yes. Shenzhen rolled out tap entry with international bank cards across all fare gates of its 17 operating lines and 432 stations on 10 September 2026, covering UnionPay, Visa, Mastercard, American Express and JCB. Check each city metro's own announcements before relying on it.
+
+**Are taxis and ride-hailing easy for foreigners?**
+
+Ride-hailing apps work once you have connectivity and a working payment method, and usually accept Alipay or a linked overseas card. Licensed taxis are metered, but card acceptance is inconsistent even in big cities, so carry some cash and agree on payment before you get in.
+
+## Visiting the Great Wall: Sections and Transport | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/great-wall/
+
+# Visiting the Great Wall
+
+One monument, several very different experiences. Picking the right section matters more than picking the right day.
+
+Policy notes verified 2026-11-26
+- Visitor logistics — details change seasonally
+
+## Choose your section
+
+| Section | Character | Best for
+
+| Badaling | Fully restored, busiest, easy rail and bus access | First-time visitors short on time
+
+| Mutianyu | Restored, scenic, toboggan and cable options | Families and photographers
+
+| Jinshanling | Partly restored, long walking routes | Hikers who want exercise
+
+| Simatai | Steep, atmospheric, night viewing on some dates | Experienced hikers
+
+| Jiankou | Wild, unrestored, unstable masonry | Not for casual visitors
+
+Diagram is wider than your screen — swipe sideways to see all five sections.
+
+## Tickets and booking
+
+- Buy from the official channel of the section you choose — its official WeChat account or website. Prices, cable-car bundles and opening windows change by season.
+
+- Avoid street touts and unlicensed "Wall tours", which commonly add overpriced stops such as jade factories or the Ming tombs.
+
+- Carry your passport; some sections still handle identity checks at the gate.
+
+## Getting there
+
+- Bus 877 from Deshengmen to Badaling — the classic budget route.
+
+- S2 commuter train from Huangtudian toward Yanqing, then local transfer.
+
+- Tourist shuttles and private hire cover Mutianyu, Jinshanling and Simatai, where public service is thinner.
+
+- Metro does not reach the Wall itself; plan the surface leg separately.
+
+## Time and comfort
+
+- Allow a full day for any section from central Beijing once travel is counted.
+
+- Stairs are steep and uneven — grippy shoes beat fashion; bring water, sun protection and warm layers in shoulder seasons.
+
+- Crowds peak on weekends and Chinese public holidays; weekday mornings are markedly calmer.
+
+Scope note: section characterisations and transport suggestions are editorial judgement, refreshed for this edition; confirm current timetables, prices and opening status with the official visitor channel of your chosen section before you go.
+
+## Sources
+
+- [Beijing Municipal Government English portal](https://english.beijing.gov.cn/) — visitor information and official links for the capital's attractions.
+
+- Entry-permission notes on this page follow the national policy dataset in [our methodology](https://zhanfangjian.github.io/methodology/); check your own case with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/).
+
+Common questions
+
+## Questions visitors ask
+
+**Which section of the Great Wall should I visit?**
+
+Badaling is the most restored and easiest to reach but also the busiest. Mutianyu balances restoration and crowds and has a toboggan ride down. Jinshanling and Simatai offer longer hiking stretches with far fewer visitors. Wild, unrestored sections such as Jiankou are unsafe for casual visitors.
+
+**How do I get to the Great Wall without a tour?**
+
+Public bus 877 runs from Deshengmen to Badaling in about an hour and a half; the suburban S2 train reaches the Badaling area from Huangtudian. To Mutianyu, Jinshanling and Simatai, scheduled tourist shuttle buses and private hire are the standard options. Always check the current timetable before setting out.
+
+**Do I need to book Great Wall tickets in advance?**
+
+Most major sections sell tickets through their own official channels (official WeChat accounts and park websites), and peak dates can sell out. Buy from the official channel for your chosen section; be wary of unofficial resellers and of day tours that bundle unnecessary stops.
+
+## Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/hainan-visa-free/
+
+# Hainan 30-day visa-free entry
+
+The island province runs its own visa-free regime: fly in, stay up to a month, leave from Hainan. Here is exactly what the waiver does and does not allow.
+
+Data last verified 2026-11-26
+- 61 countries
+- Up to 30 days
+- Hainan only
+
+## What it allows
+
+## Eligible countries
+
+Ordinary passports of the following nationalities are covered (rendered from our single policy dataset):
+
+## Rules that catch people out
+
+- Enter and leave through Hainan. Your arrival and departure ports must both be in Hainan Province.
+
+- Stay inside Hainan. Unlike the nationwide unilateral waiver, you cannot use this scheme as a base for trips to the mainland.
+
+- Purpose limits. Short-term purposes qualify; work and study do not.
+
+- Routing. Hainan has international links plus dense domestic service through Haikou and Sanya, so most itineraries connect via a mainland hub or use direct seasonal routes — check current schedules before building a trip around the waiver.
+
+Diagram is wider than your screen — swipe sideways to read every rule.
+
+## How it compares
+
+| | Hainan 30-day | Unilateral visa-free | 240-hour transit
+
+| Countries | 61 | 50 | 57
+
+| Max stay | 30 days | 30 days | 10 days
+
+| Movement | Hainan only | Nationwide | 24 provinces
+
+| Onward ticket | Not required | Not required | Required
+
+Use the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/) to see every scheme that matches your passport at once.
+
+Confirm before you rely on it. Visa-free access is an eligibility, not a guarantee of entry; border officers decide at the desk. Check the NIA publications linked below shortly before travel, and see our [methodology](https://zhanfangjian.github.io/methodology/).
+
+## Sources
+
+- [National Immigration Administration — regional entry visa-free policies (Hainan 30-day, cruise, ASEAN tour groups)](https://www.nia.gov.cn/n741440/n741577/c1699641/content.html).
+
+- [NIA announcement adding Kyrgyzstan and Vietnam to the 240-hour transit and Hainan 30-day policies](https://www.nia.gov.cn/n794014/n1050181/n1050489/c1796294/content.html), 2026-08-20.
+
+Common questions
+
+## Questions visitors ask
+
+**Who can enter Hainan without a visa?**
+
+Ordinary passport holders from 61 listed countries may enter Hainan visa-free for up to 30 days for short-term purposes such as tourism, business, family visits, medical treatment, expos and sports. Work and study are excluded.
+
+**Can I travel elsewhere in China on the Hainan waiver?**
+
+No. Entry and exit must be through Hainan Province's open ports, and your stay is restricted to Hainan Province. Other schemes, such as the unilateral 30-day waiver or the 240-hour transit, have different geographic rules.
+
+**Is the Hainan list the same as the 240-hour transit list?**
+
+No. Hainan covers 61 countries with entry and exit through Hainan only; the 240-hour transit covers 57 countries, requires an onward ticket to a third country or region, and spans 24 provinces. Some nationalities appear on both lists.
+
+## Language and Translation in China: Apps & VPN | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/language-and-translation/
+
+# Language and translation
+
+English is thinner than many first-time visitors expect. A few apps and habits remove most friction.
+
+Policy notes verified 2026-11-26
+- Tooling guidance — services change, re-test on arrival
+
+Diagram is wider than your screen — swipe sideways to read every panel.
+
+## Translation tools
+
+- Camera translation: point your phone camera at a menu, sign or label; this solves the majority of real problems.
+
+- Speech input: speak English and show the Chinese text or audio to a driver, shopkeeper or receptionist.
+
+- Written over spoken: show a character string (hotel name, dish name) — reading is far easier for staff than listening.
+
+- Offline packs: download Chinese language packs before arrival in case connectivity is slow.
+
+## Connectivity and blocked services
+
+- Google services, WhatsApp, Instagram, Facebook, X and YouTube are not reliably reachable on mainland networks.
+
+- Arrange a working VPN before you land; testing and installing one inside China is harder.
+
+- Local substitutes handle messaging (WeChat), maps (Amap), taxi hailing (Didi) and payments ([Alipay / WeChat Pay](https://zhanfangjian.github.io/guides/pay-in-china/)), so a trip can run fully on domestic apps.
+
+## Maps
+
+- Amap (Gaode): default choice for addresses, transit directions and points of interest.
+
+- Apple Maps: renders China correctly and is usable for walking and driving.
+
+- Google Maps: expect misplaced pins and wrong transit data due to coordinate-system mismatch; use it only for rough reference.
+
+- Save destinations by their Chinese names, and keep a screenshot of your hotel's booking page in both languages.
+
+Scope note: availability of foreign services changes with regulation and is reported here as general guidance for the 2026–27 period; test your own setup on arrival and see [our methodology](https://zhanfangjian.github.io/methodology/).
+
+Common questions
+
+## Questions visitors ask
+
+**Is English widely spoken in China?**
+
+English is common in international hotels, major airports and tourist counters, but rare among taxi drivers, small restaurant staff and most shopkeepers. Assume you will need translation tools for everyday interactions and learn a few written addresses rather than spoken phrases — written characters are far easier for locals to read.
+
+**Do I need a VPN in China?**
+
+If you rely on Google, WhatsApp, Instagram, Facebook, X or YouTube, those services are not consistently reachable on mainland networks and you should arrange a VPN before arrival. Local alternatives cover most daily needs: maps, messaging and payments all have China-based equivalents.
+
+**Which map app works best in China?**
+
+Domestic apps such as Amap (Gaode) match local addressing and transit data and are generally accurate. Apple Maps also renders China correctly. Google Maps data is unreliable on the mainland because of coordinate-system differences, so treat its pins and directions with caution.
+
+## Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/pay-in-china/
+
+# Paying in China as a foreign visitor
+
+Mobile wallets are the default in Chinese cities, but foreign cards now work far more widely than they did three years ago. Here are the routes that actually work, their limits, and where they fail.
+
+Last verified 2026-11-26
+- Government-published sources
+
+## The short version
+
+- Best default: link an overseas card to Alipay or WeChat / Weixin Pay, then pay by scanning merchant QR codes. Works at most restaurants, shops, attractions and hotels.
+
+- Fallback: pay directly with an overseas card at terminals showing Visa, Mastercard, Amex or UnionPay, or withdraw RMB from an ATM.
+
+- Carry some cash for taxis, small eateries and rural areas, and keep one physical card as backup if a wallet fails.
+
+## Your options, compared
+
+| Method | How it works | Limits and caveats
+
+| Alipay with overseas card | Download Alipay, register, add an international card, then scan merchant QR codes. | Accepts Visa, Diners Club, Mastercard and Discover. Regulatory caps for linked overseas cards: max US$5,000 per transaction and US$50,000 per year.
+
+| WeChat / Weixin Pay with overseas card | In WeChat, go to Me → Services → Wallet, activate Weixin Pay and bind a card. | Accepts Visa, Diners Club, Mastercard and JCB. Same regulatory caps apply.
+
+| Overseas UnionPay card | Insert or tap at any mainland POS displaying the UnionPay logo. | Widest direct acceptance for foreign cards; your issuer's overseas ATM/POS limits still apply.
+
+| Overseas Visa / Mastercard / Amex / JCB | Tap or insert where the logo is shown at checkout. | Concentrated in big cities, malls, hotels and tourist businesses; many small vendors remain QR-only.
+
+| Alipay+ partner e-wallets | Open your existing wallet app (for example AlipayHK or another listed partner) and scan the merchant's Alipay code. | No new app needed; availability depends on your wallet being in the partner list.
+
+| e-CNY wallet | Register on the e-CNY app with an overseas mobile number and top up with Visa or Mastercard. | Balance and refund rules are set in-app; not yet universal at small merchants.
+
+| Cash (RMB) | Withdraw from ATMs carrying your network logo, or exchange at banks and licensed counters. | Typical ATM single-withdrawal limit around 3,000 yuan; check your issuer's own overseas caps.
+
+Diagram is wider than your screen — swipe sideways to see both routes.
+
+## Where payments still go wrong
+
+- QR-only merchants. Street food stalls and small shops often display only a personal or merchant QR code; a contactless bank card will not help there. Have cash or a working wallet.
+
+- Hotel deposits and pre-authorisations. Some hotels place a hold on a foreign card that the issuer declines. Ask at check-in whether a foreign card can cover the deposit, and keep a second card available.
+
+- Taxis. Card acceptance in taxis is inconsistent even in big cities; ride-hailing apps or cash are more reliable.
+
+- App-level signup. You generally need a working phone number to receive verification codes when registering Alipay or WeChat — see our [connectivity guide](https://zhanfangjian.github.io/guides/esim-and-connectivity/).
+
+## Before you rely on this
+
+This guide summarises publicly published information and is not financial or legal advice. Limits, supported networks and merchant coverage change; confirm current terms inside the Alipay and WeChat apps, with your card issuer, and with the merchant before paying. See our [methodology and source grading](https://zhanfangjian.github.io/methodology/).
+
+## Sources
+
+- Shanghai Municipal Government, ["Payment methods for foreigners"](https://english.shanghai.gov.cn/en-PaymentMethods/20240313/6f4e58272f1a4cea9aec59c518915bdf.html) — card acceptance, ATM withdrawal, US$5,000 / US$50,000 caps for linked overseas cards. Published 2024-03-13.
+
+- Beijing Chaoyang District Government, ["Overseas bank cards accepted by Weixin Pay and Alipay"](https://english.bjchy.gov.cn/overseas-bank-cards-accepted-weixin-pay-and-alipay) — binding steps and supported card networks.
+
+- State Taxation Administration policy database, departure tax refund notices (see the [tax refund guide](https://zhanfangjian.github.io/guides/tax-refund/)).
+
+Common questions
+
+## Questions visitors ask
+
+**Can I use my foreign bank card in China?**
+
+Yes, where the terminal displays your network's logo, and by linking the card to Alipay or Weixin Pay. Overseas visitors who link international cards face regulatory transaction caps of US$5,000 per transaction and US$50,000 per year, according to the Shanghai municipal government. WeChat accepts Visa, Diners Club, Mastercard and JCB; Alipay supports Visa, Diners Club, Mastercard and Discover.
+
+**Is cash still useful in China?**
+
+Yes, carry some RMB as backup. ATMs with international network logos dispense cash; a typical single-withdrawal limit is around 3,000 yuan, and your own card issuer may impose separate daily or monthly caps.
+
+**Can I pay with my home e-wallet?**
+
+Selected Alipay+ partner wallets from other markets can scan mainland Alipay codes directly without downloading anything new. Availability varies by wallet; check the partner list in your wallet app.
+
+## China Departure Tax Refund: Rules and Rates | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/tax-refund/
+
+# China's departure tax refund, explained
+
+Buy in a designated refund store, take the goods out of China, get part of the VAT back. The mechanics are simple; the details — thresholds, rates, inspection rules — are where travellers lose money.
+
+Last verified 2026-11-26
+- Tax & customs authorities
+
+## Who qualifies
+
+- You must be an overseas visitor: a foreigner or a Hong Kong, Macao or Taiwan compatriot who has stayed in the mainland no more than 183 consecutive days before leaving.
+
+- Goods must be bought at a designated tax-refund store (look for the refund signage, or ask staff).
+
+- You leave through a port that has a refund agency — air, sea or land ports covered by the scheme.
+
+## Threshold, rates and limits
+
+| Item | Current position
+
+| Minimum purchase | 200 yuan in the same store on the same day
+
+| Refund rate | Two bands: 11% and 8%, by goods category
+
+| Cash refund cap | 20,000 yuan per transaction
+
+| Handling fee | An agency fee applies in some channels (reported around 2%); card/mobile refunds avoid it in practice
+
+## Indicative calculator
+
+Purchase amount (yuan, including VAT)
+
+Enter the pre-tax-inclusive total shown on the refund-store invoice. Minimum 200 yuan per store per day.
+
+Goods category band
+
+- 11% — e.g. clothing, accessories, typical consumer goods
+
+- 8% — lower-band categories as published by the agency
+
+Estimate my refund
+
+This is an estimate only. The actual refund is calculated by the refund agency from the invoice and the category rate, minus any handling fee, and is subject to the inspection rules below.
+
+## The process
+
+- Shop at a refund store and ask for the tax-refund application form and the special invoice. Have your passport ready; some stores scan it.
+
+- Choose your refund channel: standard (claim at the departure port) or instant refund at participating stores, where you receive the money on the spot against a credit-card pre-authorisation.
+
+- At departure, pass customs verification. Since 1 July 2026, applications under 10,000 yuan are randomly spot-checked instead of being opened one by one; 10,000 yuan and above are still physically checked per item. Keep goods unused and receipts with you.
+
+- Receive the refund by bank card, mobile payment or cash, depending on the channel.
+
+Diagram is wider than your screen — swipe sideways to follow the process.
+
+Since 2026 the process supports fully paperless handling, and instant-refund approvals are mutually recognised across regions: you can buy in one city and settle the refund at another port, with the departure window extended to 28 days.
+
+## Common mistakes
+
+- Packing refund goods in checked luggage before verification — goods may need to be presented.
+
+- Losing the application form or invoice, or mixing them with non-refund purchases.
+
+- Buying just under 200 yuan and expecting a refund — the threshold is per store per day.
+
+- Leaving from a port without a refund counter for your channel; check before you plan the route.
+
+Not financial advice. Rates, caps and inspection practice are set by the tax and customs authorities and are adjusted from time to time. Confirm the current figures at the refund counter or with the agency (whose signage appears in refund stores and airports). See our [source grading](https://zhanfangjian.github.io/methodology/).
+
+## Sources
+
+- Ministry of Finance / State Taxation Administration policy database, [《商务部等6部门关于加力优化离境退税措施扩大入境消费的通知》(商消费发〔2026〕74号)](https://fgk.chinatax.gov.cn/zcfgk/c100013/c5249785/content.html), 2026-05-12 — spot-check and paperless rules effective 2026-07-01, instant-refund extension to 28 days and cross-region recognition.
+
+- State Taxation Administration, [amendment to the departure tax refund management measures](http://chongqing.chinatax.gov.cn/cqtax/zt/fzjyjd/zcfg/fgft/202504/t20250427_372268.html), 2025-04 — 200-yuan threshold, 20,000-yuan cash cap.
+
+- Zhejiang Online, [report on the 200-yuan threshold and the 11%/8% bands](https://zjnews.zjol.com.cn/zjnews/202611/t20261119_32037030.shtml), 2026-11-19.
+
+- Guizhou Provincial Department of Commerce, [departure tax refund interpretation and guide](https://swt.guizhou.gov.cn/xwzx/tzgg/202610/t20261021_91015521.html), updated 2026-10-20.
+
+Common questions
+
+## Questions visitors ask
+
+**Who can claim China's departure tax refund?**
+
+Overseas visitors — foreigners and Hong Kong, Macao and Taiwan compatriots who have resided in the mainland for no more than 183 consecutive days before departure — can claim a VAT refund on goods bought at designated tax-refund stores and taken out of the country through a port that has a refund agency.
+
+**What are the threshold and the refund rates?**
+
+The minimum purchase is 200 yuan in a single store on the same day. Refund rates run in two bands, 11% and 8%, depending on the goods category. Cash refunds are capped at 20,000 yuan per transaction; other refund methods have no such cap.
+
+**What changed in the process in 2026?**
+
+From 1 July 2026, applications under 10,000 yuan are spot-checked rather than physically inspected item by item, and the whole process can be paperless. Instant-refund ('buy now, refund now') approvals allow settlement at a different departure port, with the departure window extended to 28 days.
+
+## Tipping and Everyday Etiquette in China | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/tipping-and-etiquette/
+
+# Tipping and etiquette
+
+Good news: nobody expects a percentage added to every bill. The real etiquette is mostly about meals and respect.
+
+Policy notes verified 2026-11-26
+- Cultural guidance — custom varies by setting
+
+## Tipping, honestly
+
+- Everyday services: not expected — taxis (use the meter), local restaurants, barbers, shops.
+
+- International-facing hotels: porters and concierge staff may appreciate a small tip; not obligatory.
+
+- Tours: check first whether gratuities are included; if not, tips for guides and drivers are customary in international-facing services and appreciated at trip's end.
+
+- Ride-hailing and delivery: no tipping; rounding up or thanking in person is enough.
+
+- How: cash handed directly, or via the payment app where staff display a personal QR code; never force a tip on someone who declines.
+
+Diagram is wider than your screen — swipe sideways to compare the three settings.
+
+## At the table
+
+- Chopsticks: never stand them upright in rice; rest them on the provided rest or across your bowl.
+
+- Hosts serve; guests eat; wait for the eldest or the host to begin.
+
+- Shared dishes — take modest portions, don't dig to the bottom of a serving plate.
+
+- Tea is refilled freely; tap two fingers on the table to thank the pourer quietly.
+
+- Toasting is social; non-drinkers can join with tea or a soft drink without offence.
+
+## Public and temple manners
+
+- Queue where queues exist; patience matters more than pushing.
+
+- Lower your voice on trains and in hotel lobbies; loud phone calls attract stares.
+
+- In temples and shrines, dress modestly, follow marked routes, and ask before photographing people at worship.
+
+- Gift-giving (business cards, small presents) is accepted with both hands — mirrored when receiving.
+
+Scope note: this page describes customary behaviour, not rules with legal force. Customs vary between regions, generations and settings; observe locally and follow your host's lead.
+
+Common questions
+
+## Questions visitors ask
+
+**Is tipping expected in China?**
+
+Tipping is not a traditional part of everyday transactions in mainland China, and you will rarely be expected to tip in taxis, local restaurants or shops. International hotels and tour staff accustomed to foreign visitors are more likely to accept tips, but it remains optional rather than obligatory.
+
+**Should I tip a tour guide or driver?**
+
+For organised tours, tipping the guide and driver is increasingly common in international-facing services, especially on multi-day trips. Check whether your operator includes gratuities before deciding; if not, a modest envelope at the end is appreciated but never required.
+
+**What are the main etiquette points at a Chinese table?**
+
+Do not stick chopsticks upright in a bowl of rice, do not point them at people, and let elders or hosts start eating first. Hosts often serve guests' plates as a courtesy; a small return gesture is polite. Sharing dishes is normal, so take modest portions and leave some food on the serving plates.
+
+## China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/guides/transit-visa/
+
+# China's 240-hour visa-free transit
+
+Fly into China, spend up to ten days, fly on to somewhere else — no Chinese visa needed if your passport is on the list and your routing is right.
+
+Data last verified 2026-11-26
+- 57 countries
+- 240 hours · 10 days
+- 65 open ports · 24 provinces
+
+## What it is
+
+## Requirements
+
+Diagram is wider than your screen — swipe sideways to see all four conditions.
+
+## Eligible countries
+
+Ordinary passports of the following nationalities are covered (rendered from our single policy dataset, not typed by hand):
+
+## Transit vs. unilateral visa-free: which applies?
+
+| | 240-hour transit | Unilateral visa-free
+
+| Countries | 57 | 50
+
+| Max stay | 10 days | 30 days
+
+| Onward ticket to a third country/region | Required | Not required
+
+| Movement scope | 24 provinces | Nationwide
+
+Some nationalities appear on both lists. Use the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/) to see everything that matches your passport at once.
+
+## Planning checklist
+
+- Book the onward flight before you fly. The ticket to a third country or region is a condition, not a formality — have it printable and checkable at check-in.
+
+- Enter through a designated port. Not every airport and land crossing participates; confirm your arrival port against the NIA list.
+
+- Mind the clock. The stay runs up to 240 hours from 00:00 on the day after entry, so a late-evening landing buys you extra hours.
+
+- Keep the route inside the permitted provinces. The 24-province scope is broad, but not identical to nationwide travel.
+
+- Carry proof of funds and bookings in case border officers ask — the same preparation as any visa-free entry.
+
+Rules change frequently. This page renders its figures from our dataset, last verified 2026-11-26, which in turn tracks National Immigration Administration publications. Confirm your specific route on the NIA site or with your airline before travel. See our [methodology](https://zhanfangjian.github.io/methodology/).
+
+## Sources
+
+- [National Immigration Administration — 24-hour and 240-hour visa-free transit policy](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html).
+
+- [NIA announcement adding Kyrgyzstan and Vietnam to the 240-hour transit and Hainan 30-day policies](https://www.nia.gov.cn/n794014/n1050181/n1050489/c1796294/content.html), 2026-08-20.
+
+Common questions
+
+## Questions visitors ask
+
+**Who can use China's 240-hour visa-free transit?**
+
+Ordinary passport holders from 57 listed countries who are transiting China en route to a third country or region, entering through one of the 65 designated open ports, with a confirmed onward ticket. The stay can last up to 240 hours (10 days) across 24 provinces.
+
+**Do I need a visa first for the 240-hour transit?**
+
+No visa is required for eligible nationalities, but you must satisfy the conditions at the border: valid ordinary passport, confirmed onward ticket to a third country or region, and entry through a designated port. Border officers retain final discretion.
+
+**Is the 240-hour transit the same as unilateral visa-free entry?**
+
+No. The unilateral visa-free scheme covers 50 countries for stays up to 30 days and does not require an onward ticket to a third country. The 240-hour transit covers 57 countries, requires transit to a third country or region, and limits the stay to 10 days. Some nationalities appear on both lists.
+
+## Methodology, sources and change log | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/methodology/
+
+Trust & sources
+
+# How we verify what we publish
+
+Entry rules into China change several times a year. This page documents exactly how the information on this site is sourced, checked and updated — so you can judge it, and so mistakes can be corrected fast.
+
+Policy dataset last verified 2026-11-26
+
+## What this site is
+
+China Arrival Guide is an independent editorial project. We are not a government agency, not a travel agency, and not a visa service. We compile publicly announced rules into plain English and link each claim back to its primary source. Our only product is accurate, dated, easy-to-quote information.
+
+## Source hierarchy
+
+- Primary law and policy: National Immigration Administration (nia.gov.cn), Ministry of Foreign Affairs, State Council / gov.cn.
+
+- Implementing measures: PBOC and payment operators for payments; railway and metro operators for transport; civil aviation for air entry.
+
+- Reputable reporting: used for context figures only (for example, inbound-trip statistics), always attributed.
+
+- Community reports: never published as fact. At most used to generate a question that we then verify against tier 1 or 2.
+
+## Verification workflow
+
+- Every policy page carries a visible last verified date.
+
+- Country lists and day limits are stored once, in assets/data/policy.json, and rendered by the tools from that single file — no hand-copied duplicates in page text.
+
+- On every check, each list is compared against the latest official announcement before being republished.
+
+- Changes are recorded below in the change log with the date and the triggering source.
+
+## Known limits
+
+- We cover ordinary foreign passports. Rules for Hong Kong SAR, Macao SAR and Taiwan travel documents differ and are out of scope for the current version.
+
+- Border officers retain final discretion; a policy list determines eligibility, not a guarantee of entry.
+
+- Provincial and city-level implementation (for example, which metro gates accept overseas cards) can lag national announcements. City pages will always name the local operator.
+
+- The site is not legal advice.
+
+## Change log
+
+| Date | Change | Triggering source
+
+| 2026-11-26 | Initial publication of the visa / entry eligibility dataset: unilateral visa-free list (50 countries, as published 2026-02-17), 240-hour transit list (57 countries, as published 2026-08-20), Hainan 30-day list (61 countries) and the other regional group waivers. | NIA policy pages c1731154 / c1731205 / c1699641
+
+| 2026-11-26 | Published five practical guides (payments, connectivity, transport, accommodation registration, departure tax refund) and the Chengdu starter page, each with a visible verification date and primary-source links. Added the standalone [policy change log](https://zhanfangjian.github.io/policy-log/). | Shanghai / Beijing government portals; NIA c1806139 & c1771613; STA 商消费发〔2026〕74号; Shenzhen Daily via PBOC Shenzhen Branch
+
+| 2026-11-26 | Added city starter pages (Beijing, Shanghai, Xi'an, Hangzhou), entry-rule deep dives (240-hour transit, Hainan 30-day visa-free) rendered from the single policy dataset, a 404 page, and a site-wide FAQPage structured-data layer. All figures on these pages derive from assets/data/policy.json rather than being typed into HTML. | NIA policy pages (c1731154 / c1731205 / c1699641); editorial city content marked as recommendation, not policy
+
+| 2026-11-26 | Added city starter pages (Guangzhou, Guilin & Yangshuo) and a Great Wall visitor guide covering sections, official ticket channels and transport. Site now 22 pages; all new content carries the FAQPage layer and a visible verification date. | Beijing Municipal Government English portal; section logistics marked as seasonal editorial guidance
+
+| 2026-11-26 | Added three practical guides: arriving at Chinese airports (landing sequence, documents, customs), language and translation (apps, VPN, map coordinate issues) and tipping and everyday etiquette. These are cultural/process guidance rather than policy claims, and each is labelled as such on the page. | NIA general entry/exit reference; no statutory figures stated in these pages
+
+| 2026-11-26 | Added city starter pages (Chongqing, Suzhou) and a seasonal planning guide (weather by season, holiday travel surges). City content remains editorial; climate guidance cites the national meteorological service. | China Meteorological Administration; holiday effects described qualitatively, exact dates left to official annual schedules
+
+| 2026-11-26 | Extended the visa checker with an organised-tour-group option that surfaces the regional group-entry schemes (cruise, ASEAN tour groups, Hong Kong/Macao group entry) from the single policy dataset, with nationality caveats on each result. | NIA regional policy page c1699641 (rendered from assets/data/policy.json)
+
+| 2026-11-26 | Added maintenance tooling: scripts/check-site.py runs a reproducible offline audit (JSON-LD parsing, FAQPage question count, local-link resolution) and fails loudly on any defect. | Engineering tool; output reported in change log only
+
+| 2026-11-26 | Rebuilt the site-wide visual system: refined typographic scale and palette, layered hero treatment, button/card/table components, section eyebrows, stat blocks, and dark-mode support via prefers-color-scheme. Reorganised the home page into a hero with primary actions, arrival statistics, start-here checklist, featured guides and a nine-city grid. No policy content changed. | Design system update (assets/css/site.css); verified by rendered screenshots in both colour schemes
+
+| 2026-11-26 | Added a site icon (assets/favicon.svg) and theme-colour metadata across all 28 pages, plus eyebrow headings on the section hubs (guides, destinations, visa checker, methodology, change log). | Design polish; no policy content changed
+
+| 2026-11-26 | Made the FAQPage questions visible on all 22 content pages as native <details> accordions generated directly from each page's structured data, so the answers AI engines read are the same answers visitors read. Extended scripts/check-site.py to fail if a page shows a different number of FAQ items than its FAQPage declares. | Google FAQ structured-data guidance; internal consistency audit
+
+| 2026-11-26 | Added a Destinations entry to the main navigation on every page and to the footer link lists, marked the city hub as the current section there, and added a narrow-screen header treatment (single-row horizontally scrollable menu) so the sticky header stays compact on phones. | Navigation audit across all 28 pages; responsive behaviour checked at 390px with a same-origin measurement probe (no page-level horizontal overflow)
+
+| 2026-11-26 | Extended the FAQ standard to the five remaining pages (home, guides index, destinations index, methodology, policy log): each now carries a three-question FAQPage block generated with its own page-specific questions plus the matching visible accordion. All 27 structured-data blocks are covered by the consistency check in scripts/check-site.py. | Site standard: every page carries a sourced, dated, reader-visible FAQ layer
+
+| 2026-11-26 | Added breadcrumb navigation to all 26 inner pages (Home / section / page), showing the current page as plain text and linking every ancestor. scripts/check-site.py now also fails if an inner page has no breadcrumb, or if the breadcrumb does not end on the unlinked current page. | Information-architecture audit; internal consistency check
+
+| 2026-11-26 | Introduced filled-colour tokens (--brand-solid, --brand-solid-hover, --accent-solid) for buttons, badges and step numbers, because white text on the dark theme's bright red/green failed WCAG AA (3.6:1 and 2.2:1). Added scripts/check-contrast.py, which reads the design tokens and asserts 30 foreground/background pairs against WCAG thresholds; it reported two failures before this change and passes clean after. | WCAG 2.1 AA contrast audit of the token system
+
+| 2026-11-26 | Re-verified the policy dataset against the live National Immigration Administration pages and recorded the counts here: unilateral visa-free 50 countries / 30 days; 240-hour transit 57 countries, 65 open ports, 24 provinces, 10 days; Hainan 30-day 61 countries; cruise group 15 days across 13 port cities; ASEAN Xishuangbanna and Guilin groups 10 countries / 6 days; Hong Kong–Macao group entry to Guangdong and to Hainan 6 days. Figures matched the dataset exactly. | NIA c1731154 (2026-02-17), c1731205 (2026-08-20), c1699641 (2026-08-20)
+
+| 2026-11-26 | Added social-sharing metadata to all 28 pages (Open Graph title/description/url/site_name/type, Twitter card and titles) and declared color-scheme: light dark so native controls, scrollbars and form fields follow the visitor's system theme. scripts/check-site.py now fails if a page lacks these meta tags or if og:url disagrees with the canonical link. og:url currently mirrors the root-relative canonical and will be written as an absolute URL once the domain is set. | Share-preview quality and internal consistency check
+
+| 2026-11-26 | Extended scripts/build-sitemap.py into a one-command deployment finisher: once config/site.json carries the production host it rewrites every page's canonical and og:url from root-relative to absolute https URLs (idempotently), then emits sitemap.xml and robots.txt. Validated on a throwaway copy of the tree with a placeholder host; the live tree keeps its root-relative canonicals until a real domain is configured. | Deployment readiness; offline verification only
+
+| 2026-11-26 | Added a structured-data layer on top of the visible pages: a BreadcrumbList block on all 26 breadcrumb pages (same items as the on-page trail, last item matching the canonical URL) and Organization + WebSite entities on the home page. scripts/check-site.py now fails if any of these blocks are missing or disagree with the visible breadcrumb / canonical, and the finaliser script also absolutises their url/item values when the domain is set. | Schema.org structured data; internal consistency audit
+
+| 2026-11-27 | Editorial visual upgrade in three batches: (1) a display serif stack for headings and the wordmark, a larger headline scale, a hero eyebrow line and more generous hero spacing; (2) colour restraint — red is now reserved for primary actions, links and current-state markers while eyebrows, card tags and stat numerals moved to ink, section gaps widened with hairline dividers between sections; (3) a gated scroll-reveal animation (assets/js/reveal.js) that is fully disabled under prefers-reduced-motion and degrades to visible content without JavaScript. check-contrast.py gained --ink-soft pairs; check-site.py now requires the reveal script on every page. | Design system v1.1; accessibility preserved (WCAG AA, reduced motion)
+
+| 2026-11-27 | Rebuilt the home hero as a two-column layout (copy left, artwork right, stacking on narrow screens) and added an original line-illustration asset assets/img/hero-landscape.svg — layered ridges, sun and river drawn by us, with its own dark-mode palette via an internal media query, so no third-party image licence or external request is involved. The illustration carries descriptive alt text and explicit width/height to avoid layout shift. | Original artwork; performance and offline integrity
+
+| 2026-11-27 | Replaced the hero line illustration with a photographic cover and added photography to the destination hub and all nine city pages. All ten images were generated for this site (no third-party stock, no licensing dependency), then converted to progressive JPEG, centre-cropped to 4:3 for cards (1000×750) and capped at 1440 px for the hero; total asset weight is roughly 0.9 MB. Every image carries descriptive alt text, explicit width/height (no layout shift) and loading="lazy" except the hero (fetchpriority="high"). | Visual quality; original assets with no external requests
+
+| 2026-11-27 | Responsive image delivery: every photograph now has a WebP source plus a 500px small variant, wired through <picture>/srcset/sizes so phones fetch roughly 15–30 KB instead of the 1000px file; the hero was resized to its actual display width (960px) and preloaded with fetchpriority=high. Added a print stylesheet that hides navigation, actions, FAQ and footer, strips card chrome and appends outbound URLs, so guides export cleanly to PDF. | Performance and utility; verified by desktop/mobile screenshots and a rendered PDF
+
+| 2026-11-27 | Added a currency converter tool ([/tools/currency-converter/](https://zhanfangjian.github.io/tools/currency-converter/)) driven by a dated reference-rate dataset (assets/data/rates.json — European Central Bank rates republished via Frankfurter, dated 2026-11-26) with an embedded fallback so it keeps working if the fetch fails. The page shows the result inline, the unit rate, the dataset date and source, plus a disclaimer linking to the payments guide; it carries the standard FAQPage block and was added to navigation and footer link lists on all other pages. | Utility tool; reference rates only, not live market data
+
+| 2026-11-27 | Extended structured data to all 12 guides and 9 city pages with an Article block whose headline, description, dateModified and mainEntityOfPage are generated from each page's own title, meta description, verification date and canonical link. Added scripts/inject-article-schema.py (idempotent), taught the deployment finisher to absolutise mainEntityOfPage, and extended scripts/check-site.py to fail if a guide or city page lacks exactly one consistent Article block. | Schema.org structured data; internal consistency audit
+
+| 2026-11-27 | Added two self-drawn process diagrams as inline SVG, styled with our own design tokens so they follow light/dark themes and print: a payment-route diagram on [paying in China](https://zhanfangjian.github.io/guides/pay-in-china/) (mobile-wallet default vs card/cash fallbacks) and an eligibility-pipeline diagram on [240-hour transit](https://zhanfangjian.github.io/guides/transit-visa/) (four conditions plus the overstay warning). Each carries a descriptive <title>; on narrow screens the diagrams scroll horizontally with a hint, so text stays legible instead of shrinking. | Editorial visualisation; no third-party assets, verified by desktop and mobile screenshots
+
+| 2026-11-27 | Added an interactive [packing checklist](https://zhanfangjian.github.io/tools/packing-checklist/) tool: 18 items across documents & money, connectivity & apps and pre-flight tasks, each linking to the relevant guide, with a progress bar and ticks remembered on the device only (localStorage, nothing transmitted). The page carries the standard FAQPage block, and the tool was added to navigation and footer link lists on all other pages. | Utility tool; planning aid, not legal or entry advice
+
+| 2026-11-27 | Full dark-theme visual re-verification across the home page, two guides with diagrams, one city page and all three tools, rendered with the dark palette forced on a throwaway copy of the tree (headless Chrome cannot be switched by flag reliably). One real defect found and fixed: input[type="number"] fields (currency converter, tax-refund estimator) were outside the form styling rule and rendered as bright white boxes in dark mode; they now share the same surface, border and focus styles as text inputs and selects. No other contrast, overflow or unreadable-text issues observed. | Dark-mode fidelity; verified by screenshots of 8 representative pages
+
+| 2026-11-27 | Added three more self-drawn SVG diagrams in the same token-styled, print-safe, horizontally scrollable pattern: a data-choice decision tree on [getting connected](https://zhanfangjian.github.io/guides/esim-and-connectivity/) (mainland-SMS question first, then trip length), a five-step arrival pipeline on [arriving at airports](https://zhanfangjian.github.io/guides/arriving-at-airports/), and an intercity-plus-city transport overview on [getting around](https://zhanfangjian.github.io/guides/getting-around/). Each carries a descriptive <title> and a mobile swipe hint, and was checked on desktop and narrow widths plus once in the forced-dark render. | Editorial visualisation; no third-party assets, verified by screenshots
+
+| 2026-11-27 | Added a nine-city comparison matrix to the [destinations hub](https://zhanfangjian.github.io/destinations/) — realistic day counts, air/rail gateways and "known for" notes per city, with every figure drawn from the city pages themselves. Also published llms.txt at the site root: an AI-crawler reading guide that groups the guides, tools, cities and trust pages, states which claims are sourced versus editorial, surfaces verification dates and warns that entry-rule figures change — aimed at generative engines (ChatGPT, Perplexity and similar) quoting this site. | Practical comparison content; GEO discoverability
+
+| 2026-11-27 | Two more self-drawn SVG diagrams in the same token-styled pattern: an accommodation-registration responsibility flow on [accommodation registration](https://zhanfangjian.github.io/guides/accommodation-registration/) (hotel reports vs 24-hour filing elsewhere, with the official channels), and a Great Wall section spectrum on [the Great Wall](https://zhanfangjian.github.io/guides/great-wall/) placing Badaling through Jiankou from restored-and-busy to wild-and-quiet. Both verified on desktop and narrow widths; overlapping labels and a clipped caption found in review were fixed before sign-off. | Editorial visualisation; no third-party assets, verified by screenshots
+
+| 2026-11-27 | Added a four-season overview diagram to [best time to visit](https://zhanfangjian.github.io/guides/best-time-to-visit/) — spring, summer, autumn and winter cards with their trade-offs, autumn marked as the widely preferred window and a caption flagging that holiday surges outweigh weather in their weeks. Same token-styled, print-safe, horizontally scrollable SVG pattern; verified on desktop and narrow widths. | Editorial visualisation; no third-party assets, verified by screenshots
+
+| 2026-11-27 | Hardened scripts/check-site.py with accessibility and structure invariants: exactly one <h1> per page, no heading-level skips inside <main>, every <img> needs a non-empty alt plus explicit width/height, and no link may render empty text. Six pages had real h1→h3 skips (hub card grids, checklist categories); fixed with visually-hidden section headings and by promoting the hidden data-error notice titles to <h2>. The site now reports problems=0 under the extended checks. | Accessibility and long-term maintainability
+
+| 2026-11-27 | Completed the guide illustration set with four more self-drawn SVG diagrams in the same token-styled, print-safe pattern: a three-layer language plan on [language and translation](https://zhanfangjian.github.io/guides/language-and-translation/) (prepare before landing · camera / speech / written in the moment · domestic-app substitutes), a three-setting tipping overview on [tipping and etiquette](https://zhanfangjian.github.io/guides/tipping-and-etiquette/) (everyday not expected · hotels optional · tours customary), the three boundaries of the [Hainan visa-free](https://zhanfangjian.github.io/guides/hainan-visa-free/) waiver beside its 30-day core, and a four-step process on [departure tax refund](https://zhanfangjian.github.io/guides/tax-refund/). Every one of the 12 guides now carries at least one diagram; each was verified on desktop and narrow widths, and one long line inside the refund process boxes was shortened to keep text inside the card borders. | Editorial visualisation; full guide coverage, no third-party assets
+
+| 2026-11-27 | Expanded the [destinations hub](https://zhanfangjian.github.io/destinations/) comparison matrix from four to six columns: each city now also carries a regional season note (generalised from the [best time to visit](https://zhanfangjian.github.io/guides/best-time-to-visit/) guide) and a “pairs with” suggestion that follows the gateway and high-speed-rail facts on the city pages, plus a footnote reminding visitors that Hong Kong and Macao are SARs with separate entry documents. The sourcing note above the table was rewritten to say where each column comes from. Verified on desktop and narrow widths. | Practical comparison content; every cell traceable to an existing page
+
+| 2026-11-27 | Fixed a real print defect on every diagram: @media print inherited the screen rules overflow-x:auto and min-width:760px, so printed pages clipped the right side of each SVG and even printed a scrollbar track. The print block now resets both properties so diagrams scale to the full text width. Verified by rendering two guides with wide diagrams ([best time to visit](https://zhanfangjian.github.io/guides/best-time-to-visit/), [getting around](https://zhanfangjian.github.io/guides/getting-around/)) to PDF with headless Chrome and inspecting every page image: all cards, arrows and captions now print complete, with no regression to screen layouts. | Print fidelity; verified by rendered PDF page images
+
+| 2026-11-27 | Hardened the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/) failure path: if the policy dataset fails to load, submitting the form previously cleared the “data unavailable” warning and then threw on the missing data, leaving a blank result. assets/js/visa-checker.js now guards render() on the loaded dataset and re-shows the warning with an explanatory message. Verified by serving a throwaway copy of the site with policy.json removed and auto-submitting “Japan”: the warning persists in the DOM after the submit attempt, and the normal data-loaded path is unchanged. | Tool robustness; verified against a dataset-less copy
+
+| 2026-11-27 | Extended scripts/check-site.py with a data-parity rule: the converter’s embedded FALLBACK (used when rates.json cannot be fetched) must match the dataset in both date and every exchange rate, so the offline path can no longer silently serve stale reference rates. Verified by temporarily altering the fallback date — the check fails with a clear FALLBACK date=… != rates.json date=… message — then restoring the file to a clean run. | Data integrity; drift between duplicated datasets now caught by CI-style check
+
+| 2026-11-27 | Extended scripts/check-site.py with a second data-parity rule covering every place the policy figures are hand-copied: the pill spans and "Countries" rows on the [Hainan](https://zhanfangjian.github.io/guides/hainan-visa-free/) and [240-hour transit](https://zhanfangjian.github.io/guides/transit-visa/) guides, the baseline entry of the [policy change log](https://zhanfangjian.github.io/policy-log/) (50 / 57+65+24 / 61), and the two inline figures on the [Chengdu](https://zhanfangjian.github.io/destinations/chengdu/) page ("up to 30 days", "10-day allowance") — all must equal assets/data/policy.json. Verified by drifting the Hainan country count, the transit open-port count and the unilateral day count: each injection was flagged at every affected location, then restored to a clean run. | Data integrity; drift between page copy and the policy dataset now caught by CI-style check
+
+| 2026-11-27 | Extended scripts/check-site.py's accessibility invariants: exactly one <main> landmark per page, every skip-link's #target must resolve to an existing element id, and <html> must carry a non-empty lang attribute (currently en on all 30 pages). Verified by temporarily stripping the lang attribute from the home page and pointing a guide's skip-link at a missing anchor — each injected defect was flagged, then restored to a clean run. | Accessibility and long-term maintainability; verified by injection tests
+
+| 2026-11-27 | Added inventory-coverage checks to scripts/check-site.py: the guide and city hubs must list every page of their directory, llms.txt must list every guide / tool / city with resolving links and figures matching policy.json and the rendered checklist, and every page's main nav must expose the full eight-link section set. The first run found seven real gaps: six pages missing the Change-log link and the currency converter missing the Checklist link — all fixed; also corrected the current-page highlight (aria-current) on all nine city pages (Chengdu wrongly highlighted Guides, the rest had none). Verified by injection tests (hub link removed, llms figure drifted, nav link removed), each flagged, then restored to a clean run. | Navigation completeness; pure-increment hub rule now enforced
+
+| 2026-11-27 | Extended scripts/check-site.py's FAQ check from a count-only comparison to a text-level one: every FAQPage question's summary must match its JSON-LD name, and the accepted answer text must appear in the visible accordion item (markup/entity differences normalised). All 87 FAQ items across the site already pass. Verified by single-sided injections — editing only the rendered summary, or only the rendered answer copy while leaving the structured data untouched, each produced a precise failure, then restored to a clean run. | Structured-data fidelity; rich results can no longer quote different text than the page shows
+
+| 2026-11-27 | Extended scripts/check-site.py's link check to responsive images: every candidate URL inside a srcset attribute (WebP and JPEG, small and full variants on the hero, city cards and guide photos) must resolve to an existing file, matching the coverage previously given to href/src. All current srcset entries pass; verified by temporarily breaking one candidate URL on the Chengdu page — flagged as broken srcset image — then restored to a clean run. | Asset integrity; no broken responsive-image candidates can ship silently
+
+| 2026-11-27 | Brought every page's search copy inside SERP-safe lengths and added the invariant to scripts/check-site.py: title must be 10–72 characters, description 70–165, and the Open Graph / Twitter copies must equal the canonical title and description. The first run flagged 13 titles (up to 104 chars) and 26 descriptions (up to 264 chars); all were rewritten with the key entities kept, and the og:/twitter: meta values were re-synced to entity-safe equivalents of the new text. Final state: 30 pages at title 36–72 and description 137–165, problems=0. | Search presentation; prevents SERP truncation and keeps social cards in sync
+
+| 2026-11-28 | Published the site to GitHub Pages under zhanfangjian/zhanfangjian.github.io (user site, branch source main / root, HTTPS enforced). config/site.json now carries the production host; scripts/build-sitemap.py rewrote every canonical / og:url / JSON-LD url to absolute https://zhanfangjian.github.io URLs and emitted robots.txt plus a 29-URL sitemap.xml. Verified live: home page, a guide page, CSS / JS / policy dataset / hero image all return HTTP 200, missing paths return the styled 404, and the served canonical tag is the absolute URL. | Deployment; the validated tree is now publicly reachable
+
+| 2026-11-28 | Fixed a social-sharing defect found by audit: no page carried an og:image, so link previews on X, Facebook, LinkedIn and messaging apps rendered without a thumbnail. Every page now declares an absolute https://zhanfangjian.github.io/assets/img/… image (the city photo on destination pages, the hero elsewhere) with an alt text, and the Twitter card was upgraded from summary to summary_large_image. scripts/check-site.py now enforces presence of an absolute og:image under the configured host, its file existence, and the large-image card; an injected deletion was flagged and restored. Also added README.md documenting stack, checks and deployment. | Social preview integrity; link unfurls now show the intended image
+
+| 2026-11-28 | Added llms-full.txt: the entire site as one plain-text document, regenerated by scripts/build-llms-full.py from the HTML pages. Breadcrumb trails and hidden fallback blocks are stripped, verification dates are filled from each page's metadata and policy figures from assets/data/policy.json, so no "loading…" or bare-dash placeholder survives in the text edition. llms.txt now links the file, and check-site.py fails if it is missing, lacks any content page's canonical URL, carries a broken internal link, or is not linked from llms.txt. Verified by two injections (a page URL removed; the cross-link removed), each flagged, then restored to a clean run. | GEO discoverability; one-file quoting for generative engines
+
+## Report an error
+
+If something here is wrong, outdated, or ambiguous, tell us with a link to the official source. Corrections that change a country's status are treated as priority and updated within one working day.
+
+Common questions
+
+## Questions visitors ask
+
+**Where does the information come from?**
+
+Primary sources: National Immigration Administration policy pages, municipal and provincial government portals (Shanghai, Beijing, Shenzhen), the State Taxation Administration for the tax refund, and official operator channels for connectivity. Each claim links to the source it came from.
+
+**What happens when two sources disagree?**
+
+The more specific and more recent primary source wins, and the page says which one was used and when it was published. Where sources cannot be reconciled, the page describes both positions instead of picking one silently.
+
+**How do I report an error?**
+
+Use the contact link in the footer with a link to the official source. Corrections that change a country's status or a monetary figure are treated as priority and updated within one working day.
+
+## Policy Change Log — Entry Rules and Measures | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/policy-log/
+
+What changed and why
+
+# Policy change log
+
+Every material change we know about, newest last, with the primary source attached. Items are added when a source is verified, not when a rumour surfaces.
+
+Baseline verified 2026-11-26
+
+## Log
+
+| Date | Change | What it affects | Source
+
+| 2026-11-26 | Site baseline published: unilateral visa-free list (50 countries), 240-hour transit (57 countries, 65 ports, 24 provinces) and Hainan 30-day waiver (61 countries) verified against NIA publications. | [Visa checker](https://zhanfangjian.github.io/tools/visa-checker/), all guides | [National Immigration Administration](https://www.nia.gov.cn/)
+
+| 2026-09-21 | NIA interpretation of online registration for non-hotel accommodation: nationwide rollout, equal legal effect to in-person filing. | [Accommodation registration](https://zhanfangjian.github.io/guides/accommodation-registration/) | [NIA 政策解读](https://www.nia.gov.cn/n741440/n741577/c1806139/content.html)
+
+| 2026-09-10 | Shenzhen metro completes tap-entry with international bank cards at all fare gates of 17 lines / 432 stations (UnionPay, Visa, Mastercard, Amex, JCB). | [Getting around](https://zhanfangjian.github.io/guides/getting-around/) | [Shenzhen Daily via PBOC Shenzhen Branch](https://mp.weixin.qq.com/s?__biz=MjM5MDc5NzY4MQ==&mid=2652538910&idx=2&sn=1975fc14b8ca980f7f5a975807bd8080)
+
+| 2026-07-01 | Departure tax refund optimisation takes effect: spot checks under 10,000 yuan, paperless processing, instant-refund departure window extended to 28 days with cross-region recognition. | [Departure tax refund](https://zhanfangjian.github.io/guides/tax-refund/) | [商消费发〔2026〕74号](https://fgk.chinatax.gov.cn/zcfgk/c100013/c5249785/content.html)
+
+| 2026-05-12 | Six-ministry notice on further optimising the departure tax refund scheme published (measures effective 1 July 2026). | [Departure tax refund](https://zhanfangjian.github.io/guides/tax-refund/) | [Six-ministry notice](https://fgk.chinatax.gov.cn/zcfgk/c100013/c5249785/content.html)
+
+| 2026-03-20 | NIA publishes the official channels for online non-hotel accommodation registration (website, 12367 app, WeChat and Alipay mini-programs). | [Accommodation registration](https://zhanfangjian.github.io/guides/accommodation-registration/) | [NIA channel notice](https://www.nia.gov.cn/n741440/n741577/c1771613/content.html)
+
+| 2025-04-27 | Tax authorities amend the refund management measures: threshold cut from 500 to 200 yuan per store per day; cash refund cap raised to 20,000 yuan; rate bands applied by category. | [Departure tax refund](https://zhanfangjian.github.io/guides/tax-refund/) | [STA amendment announcement](http://chongqing.chinatax.gov.cn/cqtax/zt/fzjyjd/zcfg/fgft/202504/t20250427_372268.html)
+
+## Known gaps
+
+- The historical timeline of visa-free expansion (dates on which each country joined the unilateral list or the 240-hour transit list) is not yet compiled here. We will add it once each milestone is tied to a dated NIA or MFA source.
+
+- Provincial and municipal variations (metro tap-in coverage, one-stop services for SIM cards and registration) are logged only where a government source has been checked.
+
+## Report a change
+
+If you spot an error or a newer official notice, tell us with a link — see the [methodology page](https://zhanfangjian.github.io/methodology/) for the correction process and how entries are added to this log.
+
+Common questions
+
+## Questions visitors ask
+
+**What changed most recently?**
+
+The site-wide visual system, the visible FAQ accordions generated from structured data, the Destinations navigation entry and the narrow-screen header treatment. Earlier entries record the dataset, guides and city pages as they were published.
+
+**Are policy figures ever changed without a record?**
+
+No. Any change to a country list, day count or threshold is logged here with the triggering official source, and the affected pages carry the same verification date as the entry.
+
+**How often is the dataset updated?**
+
+When an official source changes. Routine checks happen weekly; corrections flagged by readers or by re-reading a source are applied within one working day and then recorded.
+
+## China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/tools/currency-converter/
+
+Interactive tool
+
+# Convert yuan to your currency.
+
+Reference rates for planning budgets, shopping and tipping. The dataset carries its own date and source — check it before you rely on any figure.
+
+Rates dated 2026-11-26
+- ECB reference via Frankfurter
+- Reference only — not live market rates
+
+Amount
+
+From
+
+- CNY — Chinese yuan
+
+- USD — US dollar
+
+- EUR — euro
+
+- GBP — pound sterling
+
+- JPY — Japanese yen
+
+- KRW — South Korean won
+
+- HKD — Hong Kong dollar
+
+- SGD — Singapore dollar
+
+- AUD — Australian dollar
+
+- CAD — Canadian dollar
+
+To
+
+- USD — US dollar
+
+- CNY — Chinese yuan
+
+- EUR — euro
+
+- GBP — pound sterling
+
+- JPY — Japanese yen
+
+- KRW — South Korean won
+
+- HKD — Hong Kong dollar
+
+- SGD — Singapore dollar
+
+- AUD — Australian dollar
+
+- CAD — Canadian dollar
+
+Convert
+
+Before you rely on this: these are dated European Central Bank reference rates republished by [Frankfurter](https://api.frankfurter.app/), useful for budgeting — not live interbank, airport or merchant rates. Cards and exchange counters add their own margins. See our [paying in China guide](https://zhanfangjian.github.io/guides/pay-in-china/) for what actually works on the ground.
+
+Common questions
+
+## Questions visitors ask
+
+**What is the difference between yuan and renminbi?**
+
+Renminbi (RMB) is the official name of China's currency; yuan (CNY) is its unit of account, like 'pound' versus 'sterling'. Everyday prices — menus, taxi meters, receipts — are quoted and paid in yuan.
+
+**Can I use my foreign bank card in China?**
+
+Visa and Mastercard work at major hotels, department stores and airport counters, but acceptance drops sharply in small shops, local restaurants and smaller cities. UnionPay is the domestic network; foreign cards can usually be added to Alipay and WeChat Pay, which is the practical default for most spending.
+
+**Do I still need cash in China?**
+
+Yes, carry some yuan notes. Mobile payment dominates cities, yet cash remains legal tender and is still the simplest option for market stalls, temples, rural areas, taxis in smaller cities and as a fallback when a phone or network fails.
+
+## China Packing Checklist: Documents and Apps | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/tools/packing-checklist/
+
+Interactive tool
+
+# Pack and prepare for China.
+
+A working checklist for a first trip — documents, money, apps and the things easiest to forget. Tick items off; your progress stays on this device.
+
+Data last verified 2026-11-26
+- 18 items · three categories
+- Saved locally — nothing leaves your browser
+
+0 / 18
+
+## Checklist categories
+
+### Documents & money
+
+Passport valid for your whole stayCheck the expiry rules of your route before booking.
+
+Entry eligibility confirmed for your nationalityRun the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/) before you book.
+
+Printed onward ticket if transiting ChinaRequired for the [240-hour visa-free transit](https://zhanfangjian.github.io/guides/transit-visa/).
+
+First hotel address saved offlineIn Chinese and English, for taxi drivers and check-in.
+
+Some yuan cash plus one foreign cardSee the [currency converter](https://zhanfangjian.github.io/tools/currency-converter/) for reference rates.
+
+Travel insurance details and emergency numberKeep the policy number in your phone and on paper.
+
+### Connectivity & apps
+
+eSIM or roaming plan arrangedOur [connectivity guide](https://zhanfangjian.github.io/guides/esim-and-connectivity/) compares options.
+
+Offline maps downloaded for your first cityDo it on home Wi-Fi before departure.
+
+Translation app installed with language packMenus and signs: see the [language guide](https://zhanfangjian.github.io/guides/language-and-translation/).
+
+Alipay or WeChat Pay set up with an overseas cardThe practical default — steps in [paying in China](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+Ride-hailing app installedFor taxis and DiDi-style rides; see [getting around](https://zhanfangjian.github.io/guides/getting-around/).
+
+VPN arranged before arrival if you need itMuch easier to set up at home than after landing.
+
+### Before you fly
+
+Weather and season checked for your routeSeasonal guidance in [best time to visit](https://zhanfangjian.github.io/guides/best-time-to-visit/).
+
+Prescriptions and medication in carry-onWith their original labels and a copy of the prescription.
+
+Arrival transport from the airport plannedStep-by-step in [arriving at airports](https://zhanfangjian.github.io/guides/arriving-at-airports/).
+
+Tax refund rules understood if you plan to shopSee the [departure tax refund guide](https://zhanfangjian.github.io/guides/tax-refund/).
+
+Emergency numbers and your embassy contact savedOffline, in case your phone or network fails.
+
+A travel adapter packedMainland sockets are Type A, C or I at 220 V.
+
+Tick allReset
+
+Before you rely on this: the checklist is a planning aid built from our guides — not legal or entry advice. Requirements change and depend on your nationality and route. Confirm everything with official sources (for example the National Immigration Administration or your Chinese embassy) and see our [verification methodology](https://zhanfangjian.github.io/methodology/).
+
+Common questions
+
+## Questions visitors ask
+
+**What documents should I carry when entering China?**
+
+Your passport, any visa your nationality requires, a printed onward ticket if you are transiting under the 240-hour scheme, and the address of your first accommodation. Border officers can also ask for proof of funds or bookings, so keep digital and printed copies.
+
+**Which apps should I install before landing?**
+
+Offline maps, a translation app with downloaded language packs, your ride-hailing app, and Alipay or WeChat Pay linked to an overseas card. If you rely on services that may be unavailable in mainland China, arrange a working VPN before arrival rather than after.
+
+**How much cash should I bring?**
+
+Enough yuan for a day or two of taxis, stalls and small shops, plus at least one foreign card as backup. Mobile wallets cover most urban spending once an overseas card is linked; see our currency converter for dated reference rates.
+
+## China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/tools/visa-checker/
+
+Interactive tool
+
+# Can you enter China without a visa?
+
+Answer two questions to see which entry policies match your passport. Based on Chinese government announcements, with every dataset timestamped.
+
+Data last verified 2026-11-26
+- Unilateral visa-free · 50 countries
+- 240-hour transit · 57 countries
+- Hainan 30 days · 61 countries
+
+Country that issued your passport
+
+Covers ordinary passports only. Hong Kong SAR, Macao SAR and Taiwan documents follow separate rules.
+
+Main purpose of this trip
+
+Tourism
+
+Business
+
+Family visit
+
+Transit
+
+Work / study
+
+I am transiting China en route to a third country or region
+
+Required for the 240-hour visa-free transit option.
+
+I am travelling in an organised tour group (2 or more people)
+
+Adds regional group-entry options such as cruises and ASEAN tour groups. Eligibility depends on nationality and travel documents.
+
+Check my eligibility
+Update as I type
+
+Before you rely on this: the checker is an editorial summary, not legal advice. Entry decisions rest with border officers, and policies change. Always confirm with the [National Immigration Administration](https://www.nia.gov.cn/) or your Chinese embassy. Read our [verification methodology](https://zhanfangjian.github.io/methodology/).
+
+Common questions
+
+## Questions visitors ask
+
+**Which countries are on China's unilateral visa-free list?**
+
+As of 17 February 2026, 50 countries: 35 in Europe, 2 in Oceania (Australia, New Zealand), 7 in Asia (Brunei, South Korea, Japan, Saudi Arabia, Oman, Kuwait, Bahrain) and 6 in the Americas (Brazil, Argentina, Chile, Peru, Uruguay, Canada). Ordinary passport holders may stay up to 30 days for tourism, business, family visits, exchange visits or transit.
+
+**How long can I stay under China's 240-hour visa-free transit?**
+
+Up to 240 hours (10 days) across 24 provinces, entering through one of 65 designated open ports, for nationals of 57 countries who are transiting to a third country or region with a confirmed onward ticket.
+
+**Is Hainan visa-free for foreign tourists?**
+
+Nationals of 61 countries may enter Hainan without a visa for up to 30 days, entering and leaving through Hainan ports and staying within Hainan Province. Work and study are excluded.

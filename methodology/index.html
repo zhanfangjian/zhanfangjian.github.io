@@ -11,9 +11,11 @@
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="China Arrival Guide">
-<meta property="og:title" content="Methodology, sources and change log | China Arrival Guide">
+<meta property="og:image" content="https://zhanfangjian.github.io/assets/img/hero-china.jpg">
+    <meta property="og:image:alt" content="China Arrival Guide — a practical field guide to entry, stay and movement in China">
+    <meta property="og:title" content="Methodology, sources and change log | China Arrival Guide">
 <meta property="og:url" content="https://zhanfangjian.github.io/methodology/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Methodology, sources and change log | China Arrival Guide">
 <meta property="og:description" content="How China Arrival Guide verifies entry policy information: source hierarchy, verification workflow, visible last-verified dates, and a public change log.">
 <meta name="twitter:description" content="How China Arrival Guide verifies entry policy information: source hierarchy, verification workflow, visible last-verified dates, and a public change log.">
@@ -167,6 +169,7 @@
 <tr><td>2026-11-27</td><td>Extended <code>scripts/check-site.py</code>'s link check to responsive images: every candidate URL inside a <code>srcset</code> attribute (WebP and JPEG, small and full variants on the hero, city cards and guide photos) must resolve to an existing file, matching the coverage previously given to <code>href</code>/<code>src</code>. All current srcset entries pass; verified by temporarily breaking one candidate URL on the Chengdu page — flagged as <code>broken srcset image</code> — then restored to a clean run.</td><td>Asset integrity; no broken responsive-image candidates can ship silently</td></tr>
 <tr><td>2026-11-27</td><td>Brought every page's search copy inside SERP-safe lengths and added the invariant to <code>scripts/check-site.py</code>: title must be 10–72 characters, description 70–165, and the Open Graph / Twitter copies must equal the canonical title and description. The first run flagged 13 titles (up to 104 chars) and 26 descriptions (up to 264 chars); all were rewritten with the key entities kept, and the og:/twitter: meta values were re-synced to entity-safe equivalents of the new text. Final state: 30 pages at title 36–72 and description 137–165, <code>problems=0</code>.</td><td>Search presentation; prevents SERP truncation and keeps social cards in sync</td></tr>
 <tr><td>2026-11-28</td><td>Published the site to GitHub Pages under <code>zhanfangjian/zhanfangjian.github.io</code> (user site, branch source <code>main</code> / root, HTTPS enforced). <code>config/site.json</code> now carries the production host; <code>scripts/build-sitemap.py</code> rewrote every canonical / og:url / JSON-LD url to absolute <code>https://zhanfangjian.github.io</code> URLs and emitted <code>robots.txt</code> plus a 29-URL <code>sitemap.xml</code>. Verified live: home page, a guide page, CSS / JS / policy dataset / hero image all return HTTP 200, missing paths return the styled 404, and the served canonical tag is the absolute URL.</td><td>Deployment; the validated tree is now publicly reachable</td></tr>
+<tr><td>2026-11-28</td><td>Fixed a social-sharing defect found by audit: no page carried an <code>og:image</code>, so link previews on X, Facebook, LinkedIn and messaging apps rendered without a thumbnail. Every page now declares an absolute <code>https://zhanfangjian.github.io/assets/img/…</code> image (the city photo on destination pages, the hero elsewhere) with an alt text, and the Twitter card was upgraded from <code>summary</code> to <code>summary_large_image</code>. <code>scripts/check-site.py</code> now enforces presence of an absolute og:image under the configured host, its file existence, and the large-image card; an injected deletion was flagged and restored. Also added <code>README.md</code> documenting stack, checks and deployment.</td><td>Social preview integrity; link unfurls now show the intended image</td></tr>
 </tbody>
       </table>
     </div>

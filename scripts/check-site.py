@@ -280,6 +280,13 @@ def resolve(base_dir, target):
 def main():
     verbose = "-v" in sys.argv
     problems = []
+    host = ""
+    cfg_path = os.path.join(ROOT, "config", "site.json")
+    if os.path.exists(cfg_path):
+        try:
+            host = str((json.load(open(cfg_path, encoding="utf-8")).get("host") or ""))
+        except Exception:
+            host = ""
     html_files = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
@@ -365,6 +372,25 @@ def main():
             problems.append(f"{rel}: og:title != <title>")
         if desc_m and og_desc and html.unescape(desc_m.group(1)) != html.unescape(og_desc.group(1)):
             problems.append(f"{rel}: og:description != meta description")
+
+        # social cards: every page needs an absolute og:image served from the
+        # production host, and a large-image Twitter card to match.
+        og_img = re.search(r'<meta property="og:image" content="([^"]+)">', src)
+        if not og_img:
+            problems.append(f"{rel}: missing og:image")
+        else:
+            img = og_img.group(1)
+            base = "https://" + host
+            if not img.startswith(base + "/"):
+                problems.append(f"{rel}: og:image not absolute under {base}/ -> {img[:60]}")
+            else:
+                target = resolve(os.path.dirname(path), img[len(base):])
+                if target and not os.path.exists(target):
+                    problems.append(f"{rel}: og:image file missing -> {img}")
+        card = re.search(r'<meta name="twitter:card" content="([^"]+)">', src)
+        if card and card.group(1) != "summary_large_image":
+            problems.append(
+                f"{rel}: twitter:card={card.group(1)}, expected summary_large_image")
         og_url = re.search(r'<meta property="og:url" content="(.*?)">', src)
         if 'name="color-scheme"' not in src:
             problems.append(f"{rel}: missing color-scheme meta")

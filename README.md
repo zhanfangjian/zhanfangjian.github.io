@@ -1,0 +1,46 @@
+# China Arrival Guide
+
+An independent, source-linked field guide to entry rules and practical travel in China for foreign visitors. Plain English, every claim dated and linked to its primary source (mainly the National Immigration Administration and the Ministry of Foreign Affairs).
+
+**Live site:** https://zhanfangjian.github.io/
+
+## Stack
+
+Pure static site — hand-written HTML/CSS/JS, no framework, no build step, no external CDN or webfonts. The only policy data sources are `assets/data/policy.json` and `assets/data/rates.json`; pages render their figures from those files.
+
+## Layout
+
+```
+index.html                  home
+guides/<slug>/              12 practical guides (visa, transit, Hainan, money, ...)
+destinations/<city>/        9 city starter guides
+tools/                      visa checker, currency converter, packing checklist
+methodology/, policy-log/   method statement and dated change log
+scripts/                    validation + build tooling (Python, stdlib only)
+config/site.json            production host used for absolute URLs
+```
+
+## Local checks
+
+Run from the repository root; each must finish clean before pushing:
+
+```
+python scripts/check-site.py        # structure, a11y, links, data parity, social cards
+python scripts/check-contrast.py    # WCAG contrast tokens across light/dark themes
+```
+
+To regenerate `robots.txt` / `sitemap.xml` and absolute-ise canonical, og:url and JSON-LD after changing the host or adding pages:
+
+```
+python scripts/build-sitemap.py
+```
+
+## Deployment
+
+The site is served by GitHub Pages from the `main` branch (root). Push to `origin/main` and Pages rebuilds automatically (about one minute). Set `"host"` in `config/site.json` before regenerating absolute URLs.
+
+## Editorial rules
+
+- Policy figures live only in `assets/data/*.json`; never hand-copy them into prose. `check-site.py` fails on any drift.
+- Every content change is recorded in the `policy-log` page and reflected in the methodology changelog.
+- Validation gates are part of the delivery: a change that leaves `problems > 0` does not ship.

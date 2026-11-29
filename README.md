@@ -31,6 +31,14 @@ python scripts/check-site.py        # structure, a11y, links, data parity, socia
 python scripts/check-contrast.py    # WCAG contrast tokens across light/dark themes
 ```
 
+For an interactive gate after tool or layout changes (needs a local Chrome; it serves
+the site itself on 127.0.0.1 and drives it over CDP):
+
+```
+node scripts/selftest.mjs            # tool behaviour, XSS/boundary inputs, storage
+                                     # recovery, 8 breakpoints, reduced motion, print
+```
+
 To regenerate `robots.txt` / `sitemap.xml` and absolute-ise canonical, og:url and JSON-LD after changing the host or adding pages:
 
 ```

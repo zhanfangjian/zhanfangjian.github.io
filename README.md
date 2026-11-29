@@ -35,9 +35,13 @@ For an interactive gate after tool or layout changes (needs a local Chrome; it s
 the site itself on 127.0.0.1 and drives it over CDP):
 
 ```
-node scripts/selftest.mjs            # tool behaviour, XSS/boundary inputs, storage
-                                     # recovery, 8 breakpoints, reduced motion, print
+node scripts/selftest.mjs            # 35 assertions: tool behaviour, XSS/boundary inputs,
+                                     # storage recovery, 8 breakpoints, reduced motion, print
+node scripts/selftest.mjs scan       # every page once: zero console errors, zero failed
+                                     # requests, intact page chrome
 ```
+
+Both accept explicit ports as trailing arguments, e.g. `node scripts/selftest.mjs scan 8899 9799`.
 
 To regenerate `robots.txt` / `sitemap.xml` and absolute-ise canonical, og:url and JSON-LD after changing the host or adding pages:
 

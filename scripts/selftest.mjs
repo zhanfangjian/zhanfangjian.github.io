@@ -1,12 +1,17 @@
 // Interactive self-test for China Arrival Guide (optional quality gate).
 //
-// Drives the three tools and the page shell in headless Chrome over CDP with
-// realistic input events, and scans key breakpoints for horizontal overflow.
-// Static files are served by a tiny built-in Node server (no Python needed);
-// Chrome must be installed. Run from the repository root:
+// Two modes, both driving headless Chrome over CDP against the tiny built-in
+// static server (no Python needed; Chrome must be installed):
 //
-//   node scripts/selftest.mjs            # serves on :8899, CDP on :9797
-//   node scripts/selftest.mjs 8899 9797  # explicit ports
+//   node scripts/selftest.mjs [test] [httpPort] [cdpPort]
+//       Drives the three tools with realistic input events and scans key
+//       breakpoints for horizontal overflow. Defaults: http :8899, CDP :9797.
+//
+//   node scripts/selftest.mjs scan [httpPort] [cdpPort]
+//       Loads every page once (each directory's index.html + 404.html),
+//       waiting for load completion plus a settle beat, and flags any console
+//       error, uncaught exception, failed request, or broken page chrome
+//       (missing h1 / footer / nav / last-verified stamp).
 //
 // Exit code 0 when every assertion passes. This is not part of check-site.py
 // because it needs a browser; run it after tool or layout changes.
@@ -18,8 +23,10 @@ import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const HTTP_PORT = Number(process.argv[2] || 8899);
-const CDP_PORT = Number(process.argv[3] || 9797);
+const MODE = ['test', 'scan'].includes(process.argv[2]) ? process.argv[2] : 'test';
+const _ports = process.argv.slice(MODE === process.argv[2] ? 3 : 2).map(Number);
+const HTTP_PORT = _ports[0] || 8899;
+const CDP_PORT = _ports[1] || 9797;
 const CHROME = process.env.CHROME_PATH || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const udd = path.join(process.env.TEMP || 'C:\\Windows\\Temp', `chr-selftest-${CDP_PORT}`);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -49,6 +56,23 @@ function serve() {
   });
 }
 
+// Every servable page: each directory's index.html as a URL path, plus 404.html.
+function pageList() {
+  const out = [];
+  (function walk(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (e.name.startsWith('.') || e.name === 'node_modules') continue;
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) walk(full);
+      else if (e.name === 'index.html') {
+        out.push('/' + path.relative(ROOT, full).replace(/\\/g, '/').replace(/index\.html$/, ''));
+      }
+    }
+  })(ROOT);
+  if (fs.existsSync(path.join(ROOT, '404.html'))) out.push('/404.html');
+  return out.sort();
+}
+
 async function getPageWs() {
   for (let i = 0; i < 80; i++) {
     try {
@@ -60,6 +84,7 @@ async function getPageWs() {
   }
   throw new Error('no CDP page target');
 }
+let sink = {}; // active CDP event handlers, set per phase (used by scan)
 function cdp(ws) {
   let id = 0; const pending = new Map();
   ws.addEventListener('message', (ev) => {
@@ -67,7 +92,7 @@ function cdp(ws) {
     if (m.id && pending.has(m.id)) {
       const { resolve, reject } = pending.get(m.id); pending.delete(m.id);
       m.error ? reject(new Error(m.error.message)) : resolve(m.result);
-    }
+    } else if (m.method && sink[m.method]) sink[m.method](m.params || {});
   });
   return (method, params = {}) => new Promise((resolve, reject) => {
     const mid = ++id; pending.set(mid, { resolve, reject });
@@ -105,6 +130,18 @@ try {
     const loc = await ev('location.href');
     if (!String(loc).startsWith(base)) throw new Error(`bad location ${loc}`);
   };
+  // Poll until the document finishes loading, then let scripts settle. Fixed
+  // sleeps race page scripts (observed as false "loading…" stamps / empty h1).
+  const waitSettled = async (maxMs = 4000, settle = 500) => {
+    const t0 = Date.now();
+    while (Date.now() - t0 < maxMs) {
+      let st = '';
+      try { st = await ev('document.readyState'); } catch {}
+      if (st === 'complete') break;
+      await sleep(150);
+    }
+    await sleep(settle);
+  };
   const q = (sel) => ev(`(()=>{const e=document.querySelector(${JSON.stringify(sel)});return e?e.textContent:null;})()`);
   const setVal = (sel, val) => ev(`(()=>{
     const el=document.querySelector(${JSON.stringify(sel)});
@@ -119,6 +156,54 @@ try {
   const fmt = (v, code) => v.toLocaleString('en-US', { maximumFractionDigits: /^(JPY|KRW)$/.test(code) ? 0 : 2 });
   const fmtUnit = (v) => v.toLocaleString('en-US', { maximumFractionDigits: Math.abs(v) >= 100 ? 2 : 4 });
 
+  // ---------------- site-wide runtime smoke scan ----------------
+  if (MODE === 'scan') {
+    await send('Network.enable');
+    await send('Log.enable');
+    const consoleErrors = [];
+    const netBad = [];
+    sink['Runtime.consoleAPICalled'] = (p) => {
+      if (p.type !== 'error') return;
+      consoleErrors.push((p.args || []).map((a) => a.value || a.description || '').join(' ').slice(0, 160));
+    };
+    sink['Runtime.exceptionThrown'] = (p) => {
+      consoleErrors.push('EXCEPTION: ' + (((p.exceptionDetails || {}).text) || '').slice(0, 160));
+    };
+    sink['Log.entryAdded'] = (p) => {
+      if (p.entry && p.entry.level === 'error') consoleErrors.push('LOG: ' + String(p.entry.text || '').slice(0, 160));
+    };
+    sink['Network.responseReceived'] = (p) => {
+      if (p.response.status >= 400 && !/favicon\.ico/i.test(p.response.url)) {
+        netBad.push(`${p.response.status} ${String(p.response.url).replace(base, '')}`);
+      }
+    };
+    sink['Network.loadingFailed'] = (p) => { netBad.push(`FAILED ${p.errorText} ${p.type}`); };
+
+    const pages = pageList();
+    console.log(`\n-- scan: ${pages.length} pages --`);
+    let flagged = 0, totalErrs = 0, totalBad = 0;
+    for (const p of pages) {
+      const markE = consoleErrors.length, markB = netBad.length;
+      await send('Page.navigate', { url: base + p });
+      await waitSettled();
+      const info = JSON.parse(await ev(`JSON.stringify({
+        h1: document.querySelectorAll('h1').length,
+        footer: !!document.querySelector('.site-footer'),
+        nav: !!document.querySelector('.site-nav'),
+        lv: (document.getElementById('last-verified') ? document.getElementById('last-verified').textContent.trim() : '-')
+      })`));
+      const nErr = consoleErrors.length - markE, nBad = netBad.length - markB;
+      totalErrs += nErr; totalBad += nBad;
+      const ok = info.h1 === 1 && info.footer && info.nav &&
+        (info.lv === '-' || /^\d{4}-\d{2}-\d{2}$/.test(info.lv)) && nErr === 0 && nBad === 0;
+      if (!ok) flagged++;
+      console.log(`PAGE ${p}  h1=${info.h1} footer=${info.footer ? 1 : 0} nav=${info.nav ? 1 : 0} lv=${info.lv}  errs=${nErr} bad=${nBad}${ok ? '' : '  ANOMALY'}`);
+    }
+    check(`scan: all ${pages.length} pages clean (no errors, structure intact)`, flagged === 0,
+      `${flagged} flagged · ${totalErrs} console errors · ${totalBad} failed requests`);
+    if (consoleErrors.length) console.log('  console: ' + consoleErrors.slice(0, 5).join(' | '));
+    if (netBad.length) console.log('  network: ' + netBad.slice(0, 5).join(' | '));
+  } else {
   // ---------------- visa checker ----------------
   await nav('/tools/visa-checker/', 3000);
   const optCount = await ev('document.querySelectorAll("#country-list option").length');
@@ -299,6 +384,7 @@ try {
     await send('Emulation.setEmulatedMedia', { media: 'screen' });
   } catch (e) { printDetail = String(e.message); }
   check('print: nav and footer hidden in print media', printOk, printDetail);
+  }
 
   ws.close();
 } catch (e) {

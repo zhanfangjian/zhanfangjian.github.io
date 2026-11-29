@@ -528,6 +528,26 @@ try {
   check('a11y: interactive elements have accessible names', acc.bad.length === 0, JSON.stringify(acc.bad));
   check('a11y: skip link present and images carry alt', acc.skip && acc.imgsNoAlt === 0,
     `skip=${acc.skip} imgsNoAlt=${acc.imgsNoAlt}`);
+
+  // ---------------- keyboard focus order ----------------
+  await nav('/', 2000);
+  const focus = JSON.parse(await ev(`JSON.stringify((() => {
+    const sel = 'a[href], button, input:not([type=hidden]), select, textarea, [tabindex]';
+    const els = [...document.querySelectorAll(sel)].filter(e => e.tabIndex >= 0 || !e.hasAttribute('tabindex'));
+    const skip = document.querySelector('.skip-link');
+    const href = skip ? skip.getAttribute('href') : '';
+    return {
+      firstIsSkip: els[0] === skip,
+      skipTarget: !!(href && href.startsWith('#') && document.querySelector(href)),
+      negTab: [...document.querySelectorAll('[tabindex="-1"]')].length,
+      total: els.length
+    };
+  })())`));
+  check('a11y: first tab stop is the skip link', focus.firstIsSkip,
+    `first=${focus.firstIsSkip} total=${focus.total}`);
+  check('a11y: skip target exists and no negative tabindex',
+    focus.skipTarget && focus.negTab === 0,
+    JSON.stringify(focus));
   }
 
   ws.close();

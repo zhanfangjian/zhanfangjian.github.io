@@ -35,9 +35,9 @@ For an interactive gate after tool or layout changes (needs a local Chrome; it s
 the site itself on 127.0.0.1 and drives it over CDP):
 
 ```
-node scripts/selftest.mjs            # 43 assertions: tool behaviour, XSS/boundary inputs,
+node scripts/selftest.mjs            # 45 assertions: tool behaviour, XSS/boundary inputs,
                                      # storage recovery, 8 breakpoints, reduced motion, print,
-                                     # search, rss, accessible names
+                                     # search, rss, accessible names, tab order
 node scripts/selftest.mjs scan       # every page once: zero console errors, zero failed
                                      # requests, intact page chrome, then robots/sitemap/
                                      # atom/rss must serve the full page inventory
@@ -56,7 +56,7 @@ python scripts/build-sitemap.py
 
 Each sitemap entry's `lastmod` is that page's last Git commit date (falling back to the configured `lastmod` when Git cannot answer), so modification dates stay truthful per page.
 
-`check-site.py` also verifies every internal `<a href>` resolves to a real file (same-page anchors must have a matching `id`; mailto/tel/external links are skipped), that images carry `alt` (or `aria-hidden`) and every site-local `srcset` candidate exists, and that all emitted absolute URLs stay under the configured host: each page's canonical must equal `https://<host><its path>`, every JSON-LD string URL must be on-host (schema.org/W3C namespaces excepted), the BreadcrumbList items must mirror the visible breadcrumb links exactly, all `sitemap.xml` locs must use the host, and `robots.txt` must allow crawling and reference exactly this host's `/sitemap.xml` — run it after moving or renaming any page or changing the host.
+`check-site.py` also verifies every internal `<a href>` resolves to a real file (same-page anchors must have a matching `id`; mailto/tel/external links are skipped), that images carry `alt` (or `aria-hidden`), every site-local `srcset` candidate exists, and the stylesheet defines a visible `:focus`/`:focus-visible` treatment plus a `.skip-link:focus` state, and that all emitted absolute URLs stay under the configured host: each page's canonical must equal `https://<host><its path>`, every JSON-LD string URL must be on-host (schema.org/W3C namespaces excepted), the BreadcrumbList items must mirror the visible breadcrumb links exactly, all `sitemap.xml` locs must use the host, and `robots.txt` must allow crawling and reference exactly this host's `/sitemap.xml` — run it after moving or renaming any page or changing the host.
 
 It further enforces generator freshness: the sitemap URL set must equal the page inventory and every `<lastmod>` must match that page's last Git commit date; `llms-full.txt` must contain every page title; and every atom/rss entry date must equal that page's Git commit date (feed-level `updated`/`lastBuildDate` = newest page). If it fails after an edit, rebuild with:
 

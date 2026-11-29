@@ -817,6 +817,21 @@ def check_media(problems, html_files):
                     problems.append(f"{rel}: srcset target missing -> {u}")
 
 
+def check_focus_styles(problems):
+    """Keyboard users must be able to see focus and reach the skip link. The
+    stylesheet must define a :focus-visible treatment and a visible skip-link
+    state, otherwise the DOM being keyboard-reachable is not enough."""
+    css_path = os.path.join(ROOT, "assets", "css", "site.css")
+    if not os.path.exists(css_path):
+        problems.append("site.css: missing")
+        return
+    css = open(css_path, encoding="utf-8").read()
+    if ":focus-visible" not in css and ":focus" not in css:
+        problems.append("site.css: no :focus/:focus-visible style (invisible keyboard focus)")
+    if ".skip-link:focus" not in css:
+        problems.append("site.css: .skip-link has no :focus state")
+
+
 def check_links(problems, html_files, host):
     """Every internal <a href> must resolve to a real file; same-page anchors
     must have a matching id. External mailto/tel/http links are skipped."""
@@ -1151,6 +1166,7 @@ def main():
     check_currency_fallback(problems)
     check_config(problems, cfg)
     check_media(problems, html_files)
+    check_focus_styles(problems)
     check_policy_parity(problems)
     check_policy_mentions(problems, html_files)
     check_inventories(problems, html_files)

@@ -74,8 +74,9 @@ key — `check-site.py` verifies both. To ping Bing/Yandex after a release:
 
 ```
 curl -s -o /dev/null -w '%{http_code}\n' \
-  -d 'url=https://zhanfangjian.github.io/&key=a28384c1faaf1f98120d554d' \
-  https://api.indexnow.org/indexnow
+  -X POST -H 'Content-Type: application/json;charset=UTF-8' \
+  -d '{"host":"zhanfangjian.github.io","key":"a28384c1faaf1f98120d554d","urlList":["https://zhanfangjian.github.io/"]}' \
+  https://api.indexnow.org/indexnow      # 202 = accepted; the old form-encoded body now returns 415
 ```
 
 ## Deployment

@@ -2095,6 +2095,8 @@ China Arrival Guide is an independent editorial project. We are not a government
 
 | 2026-11-29 | Added scripts/verify-reproducible.py: it hashes all six generated artifacts (robots.txt, sitemap.xml, atom.xml, rss.xml, search-index.json, llms-full.txt), re-runs the five builders in a fixed order, and fails if any byte changed — catching generators that depend on the clock, set ordering or previous file contents, which would otherwise produce phantom diffs or mask real ones during review. Baseline run: reproducible: 6/6 files byte-identical after rebuild. Negative control: temporarily appending a nanosecond timestamp inside build-atom.py flipped the check to DRIFTED atom.xml / 5/6 with exit 1; restoring the script and rebuilding returned to 6/6 and check-site problems=0. | Deterministic generation as an enforced property
 
+| 2026-11-29 | Deepened search-index validation: beyond the URL set and titles, check_search() now recomputes each page's indexed title, description, canonical URL and full extracted body text (same normalisation as build-search-index.py, capped at 20,000 characters) and fails on any drift, so an edited page can no longer keep stale snippets in on-device search while every other check stays green. Negative control: appending a marker to one entry's text flipped the gate to search-index: body text drift for /methodology/ (problems=1); rebuilding returned to zero. | Search results cannot silently lag behind page edits
+
 ## Report an error
 
 If something here is wrong, outdated, or ambiguous, tell us with a link to the official source. Corrections that change a country's status are treated as priority and updated within one working day.

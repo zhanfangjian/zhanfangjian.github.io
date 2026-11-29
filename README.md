@@ -78,7 +78,7 @@ After any content change, regenerate `llms-full.txt` (the whole site as one plai
 python scripts/build-llms-full.py
 ```
 
-Site search lives at `/search/` (on-device only, no server calls): its index is rebuilt with every edit and the nav entry is injected into all pages:
+Site search lives at `/search/` (on-device only, no server calls): its index is rebuilt with every edit and the nav entry is injected into all pages. `check-site.py` compares each index entry against the page it came from — title, description, canonical URL and the full extracted body text — so stale search snippets cannot survive an edit:
 
 ```
 python scripts/build-search-index.py

@@ -467,8 +467,21 @@ def check_indexnow(problems, key):
         problems.append(f"{key}.txt: content {content!r} does not match the configured key")
 
 
+SEARCH_TEXT_MAX = 20000
+
+
+def search_plain_text(src):
+    """Exactly the extraction build-search-index.py writes into the index."""
+    src = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", src)
+    src = re.sub(r"(?s)<!--.*?-->", " ", src)
+    src = re.sub(r"(?s)<[^>]+>", " ", src)
+    return re.sub(r"\s+", " ", html.unescape(src)).strip()[:SEARCH_TEXT_MAX]
+
+
 def check_search(problems, html_files):
-    """Search index must mirror every content page exactly once."""
+    """Search index must mirror every content page exactly once, including the
+    indexed description, canonical URL and full extracted body text — otherwise
+    stale snippets could survive an edit while the URL set still looks right."""
     if not os.path.exists(os.path.join(ROOT, "search", "index.html")):
         problems.append("search/index.html: missing (run scripts/build-search-index.py)")
         return 0
@@ -481,12 +494,13 @@ def check_search(problems, html_files):
     except Exception as exc:
         problems.append(f"search-index.json: parse failed ({str(exc)[:60]})")
         return 0
-    expected = set()
+    by_url = {}
     for f in html_files:
         rel = "/" + os.path.relpath(f, ROOT).replace("\\", "/")
         if rel == "/404.html":
             continue
-        expected.add(rel.replace("index.html", ""))
+        by_url[rel.replace("index.html", "")] = f
+    expected = set(by_url)
     actual = [p.get("url") for p in pages]
     missing, extra = sorted(expected - set(actual)), sorted(set(actual) - expected)
     dupes = sorted({u for u in actual if actual.count(u) > 1})
@@ -497,8 +511,28 @@ def check_search(problems, html_files):
     if dupes:
         problems.append(f"search-index: duplicate urls {dupes[:5]}")
     for p in pages:
+        url = str(p.get("url") or "")
         if not str(p.get("title") or "").strip():
-            problems.append(f"search-index: empty title for {p.get('url')}")
+            problems.append(f"search-index: empty title for {url}")
+        f = by_url.get(url)
+        if not f:
+            continue
+        src = open(f, encoding="utf-8").read()
+        t = PAGE_TITLE_RE.search(src)
+        d = re.search(r'<meta name="description" content="(.*?)">', src, re.S)
+        c = re.search(r'<link rel="canonical" href="(.*?)">', src)
+        exp_title = html.unescape(t.group(1)).strip() if t else ""
+        exp_desc = html.unescape(d.group(1)).strip() if d else ""
+        exp_canon = c.group(1).strip() if c else ""
+        exp_text = search_plain_text(src)
+        if str(p.get("title") or "") != exp_title:
+            problems.append(f"search-index: title drift for {url}")
+        if str(p.get("desc") or "") != exp_desc:
+            problems.append(f"search-index: description drift for {url}")
+        if str(p.get("canonical") or "") != exp_canon:
+            problems.append(f"search-index: canonical drift for {url}")
+        if str(p.get("text") or "") != exp_text:
+            problems.append(f"search-index: body text drift for {url}")
     return len(pages)
 
 

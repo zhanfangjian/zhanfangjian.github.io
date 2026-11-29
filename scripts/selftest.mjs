@@ -557,7 +557,7 @@ try {
 } finally {
   const fails = results.filter((r) => !r[1]).length;
   console.log(`\n==== ${results.length - fails}/${results.length} passed, ${fails} failed ====`);
-  if (fails > 0 && process.exitCode === 0) process.exitCode = 1;
+  if (fails > 0) process.exitCode = 1;
   proc.kill();
   if (server) server.close();
   await sleep(400);

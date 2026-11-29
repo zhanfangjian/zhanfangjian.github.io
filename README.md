@@ -46,7 +46,7 @@ node scripts/selftest.mjs scan --base https://zhanfangjian.github.io/
                                      # waits for network quiet, main document must be HTTP 200)
 ```
 
-Both accept explicit ports as trailing arguments, e.g. `node scripts/selftest.mjs scan 8899 9799`; with `--base` the first port given is the CDP port.
+Both accept explicit ports as trailing arguments, e.g. `node scripts/selftest.mjs scan 8899 9799`; with `--base` the first port given is the CDP port. Both exit non-zero when any assertion fails or a page is flagged; the original guard (`process.exitCode === 0`, always false because the default is `undefined`) let every failing run exit 0 until it was fixed and regression-verified.
 
 To regenerate `robots.txt` / `sitemap.xml` and absolute-ise canonical, og:url and JSON-LD after changing the host or adding pages:
 

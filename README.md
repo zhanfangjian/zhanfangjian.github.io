@@ -115,6 +115,13 @@ curl -s -o /dev/null -w '%{http_code}\n' \
 
 The site is served by GitHub Pages from the `main` branch (root). Push to `origin/main` and Pages rebuilds automatically (about one minute). Set `"host"` in `config/site.json` before regenerating absolute URLs.
 
+The whole local gate suite can run in one command (rebuild all generators → byte-reproducibility check → `check-site.py` → `check-contrast.py`; add `--runtime` to also run the interactive test and page scan):
+
+```
+python scripts/preflight.py            # static gates
+python scripts/preflight.py --runtime # + node selftest test & scan
+```
+
 ## Editorial rules
 
 - Policy figures live only in `assets/data/*.json`; never hand-copy them into prose. `check-site.py` fails on any drift.

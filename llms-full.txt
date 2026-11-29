@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 29 pages of https://zhanfangjian.github.io, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://zhanfangjian.github.io/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 30 pages of https://zhanfangjian.github.io, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://zhanfangjian.github.io/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -32,6 +32,7 @@ This file is the plain-text edition of all 29 pages of https://zhanfangjian.gith
 - [China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide](https://zhanfangjian.github.io/guides/transit-visa/)
 - [Methodology, sources and change log | China Arrival Guide](https://zhanfangjian.github.io/methodology/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://zhanfangjian.github.io/policy-log/)
+- [Search | China Arrival Guide](https://zhanfangjian.github.io/search/)
 - [China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide](https://zhanfangjian.github.io/tools/currency-converter/)
 - [China Packing Checklist: Documents and Apps | China Arrival Guide](https://zhanfangjian.github.io/tools/packing-checklist/)
 - [China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide](https://zhanfangjian.github.io/tools/visa-checker/)
@@ -2072,6 +2073,8 @@ China Arrival Guide is an independent editorial project. We are not a government
 
 | 2026-11-29 | Enabled [IndexNow](https://www.indexnow.org/) instant indexing: a generated 24-character key was stored in config/site.json (indexnow_key) with the matching <key>.txt file at the site root, and check-site.py now fails if the file is missing or its content drifts from the configured key (an injected wrong key was flagged, a restored file passed). New releases can ping Bing/Yandex with one curl to api.indexnow.org instead of waiting for recrawl, which matters for a site whose entry-rule pages change frequently. The key file went live at the domain root (HTTP 200, exact content); a first ping with the legacy form-encoded body returned 415, while the current JSON host/key/urlList body was accepted — single URL 202, six-URL batch 200. | GEO discoverability; faster indexing of new and updated pages
 
+| 2026-11-29 | Added on-device site search: a new [Search page](https://zhanfangjian.github.io/search/) with a generated index (assets/data/search-index.json, rebuilt by scripts/build-search-index.py, which also injects the nav entry into every page) and a dependency-free script that ranks title hits above descriptions above body text, caps results at ten, builds results through DOM APIs so queries cannot inject markup, and reports no-match states. The interactive suite gained four assertions (index endpoint, ranked results, no-match message, injection safety) and now passes 39/39. While wiring it up we found and fixed a real defect in all three generators: sitemap.xml, atom.xml and the search index listed directory pages as /destinations instead of /destinations/ (canonical form), now corrected and regenerated. | Navigation and findability; canonical URL consistency across all generators
+
 ## Report an error
 
 If something here is wrong, outdated, or ambiguous, tell us with a link to the official source. Corrections that change a country's status are treated as priority and updated within one working day.
@@ -2147,6 +2150,22 @@ No. Any change to a country list, day count or threshold is logged here with the
 **How often is the dataset updated?**
 
 When an official source changes. Routine checks happen weekly; corrections flagged by readers or by re-reading a source are applied within one working day and then recorded.
+
+## Search | China Arrival Guide
+
+URL: https://zhanfangjian.github.io/search/
+
+Find a page
+
+# Search the site
+
+Every guide, destination page and tool, indexed on this device. Queries match titles first, then descriptions and body text.
+
+Index built 2026-11-29 · 2026-11-29
+
+What are you looking for?
+
+Search
 
 ## China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide
 

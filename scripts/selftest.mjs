@@ -455,6 +455,28 @@ try {
     await send('Emulation.setEmulatedMedia', { media: 'screen' });
   } catch (e) { printDetail = String(e.message); }
   check('print: nav and footer hidden in print media', printOk, printDetail);
+
+  // ---------------- site search ----------------
+  await nav('/search/', 2500);
+  const idxOk = await ev(`window.fetch('/assets/data/search-index.json').then(r => r.ok).catch(() => false)`);
+  check('search: index endpoint responds', idxOk === true);
+  await sleep(1600); // give the page's own fetch time to populate
+  setVal('#q', 'visa free');
+  await ev(`document.getElementById('q').dispatchEvent(new Event('input', { bubbles: true }))`);
+  await sleep(500);
+  const nRes = Number(await ev(`document.querySelectorAll('#results a.result-link').length`));
+  const firstHref = String(await ev(`(function(){ var a = document.querySelector('#results a.result-link'); return a ? a.getAttribute('href') : 'none'; })()`));
+  check('search: query returns ranked results', nRes > 0 && firstHref.startsWith('/'), `${nRes} results, first=${firstHref}`);
+  setVal('#q', 'qzxjvkqzxjvk'); // one made-up token: no real words to match
+  await ev(`document.getElementById('q').dispatchEvent(new Event('input', { bubbles: true }))`);
+  await sleep(400);
+  const noMsg = String(await ev(`document.getElementById('search-status').textContent`));
+  check('search: unknown term reports no match', /No pages matched/.test(noMsg), noMsg.slice(0, 60));
+  setVal('#q', '<img src=x onerror="window.__xss=1"><b>bold</b>');
+  await ev(`document.getElementById('q').dispatchEvent(new Event('input', { bubbles: true }))`);
+  await sleep(400);
+  const xssProbe = JSON.parse(await ev(`JSON.stringify({ xss: !!window.__xss, tags: document.querySelectorAll('#results img, #results b').length })`));
+  check('search: markup query cannot inject nodes', !xssProbe.xss && xssProbe.tags === 0, JSON.stringify(xssProbe));
   }
 
   ws.close();

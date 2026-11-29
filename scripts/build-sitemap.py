@@ -39,7 +39,8 @@ def discover_pages():
                 continue
             rel = name if rel_dir == "." else rel_dir + "/" + name
             rel = rel.replace("index.html", "")
-            pages.append("/" + rel.strip("/"))
+            url = "/" + rel.strip("/")
+            pages.append(url if url == "/" else url + "/")
     pages.append("/")
     # de-duplicate while keeping order
     seen = set()

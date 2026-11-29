@@ -47,7 +47,8 @@ def discover_pages():
             if name != "index.html":
                 continue
             rel = "" if rel_dir == "." else rel_dir + "/"
-            pages.append("/" + rel.strip("/"))
+            url = "/" + rel.strip("/")
+            pages.append(url if url == "/" else url + "/")
     seen, ordered = set(), []
     for p in pages:
         if p not in seen:

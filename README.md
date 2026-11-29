@@ -60,6 +60,12 @@ After any content change, regenerate `llms-full.txt` (the whole site as one plai
 python scripts/build-llms-full.py
 ```
 
+Site search lives at `/search/` (on-device only, no server calls): its index is rebuilt with every edit and the nav entry is injected into all pages:
+
+```
+python scripts/build-search-index.py
+```
+
 The Atom feed (`atom.xml`, one entry per content page, dates from Git) is built by:
 
 ```

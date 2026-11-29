@@ -381,6 +381,41 @@ def check_indexnow(problems, key):
         problems.append(f"{key}.txt: content {content!r} does not match the configured key")
 
 
+def check_search(problems, html_files):
+    """Search index must mirror every content page exactly once."""
+    if not os.path.exists(os.path.join(ROOT, "search", "index.html")):
+        problems.append("search/index.html: missing (run scripts/build-search-index.py)")
+        return 0
+    idx_path = os.path.join(ROOT, "assets", "data", "search-index.json")
+    if not os.path.exists(idx_path):
+        problems.append("search-index.json: missing (run scripts/build-search-index.py)")
+        return 0
+    try:
+        pages = (json.load(open(idx_path, encoding="utf-8")).get("pages") or [])
+    except Exception as exc:
+        problems.append(f"search-index.json: parse failed ({str(exc)[:60]})")
+        return 0
+    expected = set()
+    for f in html_files:
+        rel = "/" + os.path.relpath(f, ROOT).replace("\\", "/")
+        if rel == "/404.html":
+            continue
+        expected.add(rel.replace("index.html", ""))
+    actual = [p.get("url") for p in pages]
+    missing, extra = sorted(expected - set(actual)), sorted(set(actual) - expected)
+    dupes = sorted({u for u in actual if actual.count(u) > 1})
+    if missing:
+        problems.append(f"search-index: missing urls {missing[:5]}")
+    if extra:
+        problems.append(f"search-index: unknown urls {extra[:5]}")
+    if dupes:
+        problems.append(f"search-index: duplicate urls {dupes[:5]}")
+    for p in pages:
+        if not str(p.get("title") or "").strip():
+            problems.append(f"search-index: empty title for {p.get('url')}")
+    return len(pages)
+
+
 def norm_text(s):
     """Normalise markup/entity differences so JSON-LD text can be compared
     with the rendered FAQ copy."""
@@ -664,12 +699,13 @@ def main():
     check_inventories(problems, html_files)
     total_atom = check_atom(problems, html_files, host)
     check_indexnow(problems, str(cfg.get("indexnow_key") or ""))
+    total_search = check_search(problems, html_files)
 
     print(f"pages={len(html_files)} ld_blocks={total_blocks} faq_questions={total_faq} "
           f"visible_faq_items={total_visible_faq} breadcrumb_pages={total_breadcrumbs} "
           f"breadcrumb_ld_pages={total_breadcrumb_ld} entity_pages={total_entities} "
           f"article_pages={total_articles} local_links={total_links} images={total_imgs} "
-          f"atom_entries={total_atom} problems={len(problems)}")
+          f"atom_entries={total_atom} search_entries={total_search} problems={len(problems)}")
     for item in problems:
         print("  ! " + item)
     return 1 if problems else 0

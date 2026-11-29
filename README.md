@@ -54,7 +54,7 @@ python scripts/build-sitemap.py
 
 Each sitemap entry's `lastmod` is that page's last Git commit date (falling back to the configured `lastmod` when Git cannot answer), so modification dates stay truthful per page.
 
-`check-site.py` also verifies every internal `<a href>` resolves to a real file (same-page anchors must have a matching `id`; mailto/tel/external links are skipped) — run it after moving or renaming any page.
+`check-site.py` also verifies every internal `<a href>` resolves to a real file (same-page anchors must have a matching `id`; mailto/tel/external links are skipped), and that all emitted absolute URLs stay under the configured host: each page's canonical must equal `https://<host><its path>`, every JSON-LD string URL must be on-host (schema.org/W3C namespaces excepted), the BreadcrumbList items must mirror the visible breadcrumb links exactly, all `sitemap.xml` locs must use the host, and `robots.txt` must allow crawling and reference exactly this host's `/sitemap.xml` — run it after moving or renaming any page or changing the host.
 
 It further enforces generator freshness: the sitemap URL set must equal the page inventory and every `<lastmod>` must match that page's last Git commit date; `llms-full.txt` must contain every page title; and every atom/rss entry date must equal that page's Git commit date (feed-level `updated`/`lastBuildDate` = newest page). If it fails after an edit, rebuild with:
 

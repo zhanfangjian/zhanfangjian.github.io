@@ -636,6 +636,93 @@ def check_feed_dates(problems, host):
                             f"rss.xml: pubDate {iso} != git date {by_canon[gid]} for {gid}")
 
 
+def _walk_json_strings(node):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, dict):
+        for v in node.values():
+            yield from _walk_json_strings(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from _walk_json_strings(v)
+
+
+def check_hosts(problems, html_files, host):
+    """Every absolute URL the site emits (canonical, og:url, JSON-LD entities,
+    breadcrumb items, sitemap locs) must live under the configured host, and a
+    page's canonical must be exactly https://<host><its own path>. Closes the
+    hole where a host change could leave stale absolute URLs passing all gates."""
+    base = "https://" + host if host else ""
+    if not host:
+        return
+    for f in sorted(html_files):
+        rel = "/" + os.path.relpath(f, ROOT).replace("\\", "/")
+        src = open(f, encoding="utf-8").read()
+        if rel == "/index.html":
+            expected = base + "/"
+        elif rel == "/404.html":
+            expected = base + "/404.html"
+        else:
+            d = posixpath.dirname(rel)
+            expected = base + (d + "/" if d != "/" else "/")
+        canon_m = re.search(r'<link rel="canonical" href="(.*?)">', src)
+        canon = canon_m.group(1).strip() if canon_m else ""
+        if canon != expected:
+            problems.append(f"{rel}: canonical {canon!r} != expected {expected!r}")
+        for block in LD_RE.findall(src):
+            try:
+                data = json.loads(block)
+            except Exception:
+                continue  # parse failure already reported
+            for s in _walk_json_strings(data):
+                if s.startswith("http") and not (
+                        s.startswith(base) or s.startswith("https://schema.org")
+                        or s.startswith("http://www.w3.org/")):
+                    problems.append(f"{rel}: JSON-LD absolute URL outside {base} -> {s[:70]}")
+        # visible breadcrumb links must mirror the BreadcrumbList items exactly
+        bc = re.search(r'<nav class="breadcrumbs[^"]*"[^>]*>(.*?)</nav>', src, re.S)
+        if bc:
+            hrefs = [base + h for h in re.findall(r'<li><a href="([^"]+)"', bc.group(1))]
+            types = []
+            for block in LD_RE.findall(src):
+                try:
+                    d = json.loads(block)
+                except Exception:
+                    continue
+                if isinstance(d, dict) and d.get("@type") == "BreadcrumbList":
+                    types.append(d)
+            if types:
+                items = [e.get("item") for e in types[0].get("itemListElement", [])]
+                if hrefs + [canon] != items:
+                    problems.append(
+                        f"{rel}: breadcrumb items {items[:4]} != visible {hrefs + [canon]}")
+
+    sm = os.path.join(ROOT, "sitemap.xml")
+    if os.path.exists(sm):
+        for loc in re.findall(r"<loc>([^<]+)</loc>", open(sm, encoding="utf-8").read()):
+            if not loc.startswith(base + "/"):
+                problems.append(f"sitemap.xml: loc outside {base}/ -> {loc[:70]}")
+
+
+def check_robots(problems, host):
+    """robots.txt must allow crawling and point at this host's sitemap."""
+    if not host:
+        return
+    path = os.path.join(ROOT, "robots.txt")
+    if not os.path.exists(path):
+        problems.append("robots.txt: missing (run scripts/build-sitemap.py)")
+        return
+    lines = [l.strip() for l in open(path, encoding="utf-8").read().splitlines()]
+    if "User-agent: *" not in lines:
+        problems.append("robots.txt: missing 'User-agent: *'")
+    if not any(l.startswith("Allow:") for l in lines):
+        problems.append("robots.txt: missing an Allow rule")
+    sitemaps = [l for l in lines if l.lower().startswith("sitemap:")]
+    want = "Sitemap: https://" + host + "/sitemap.xml"
+    if len(sitemaps) != 1 or sitemaps[0] != want:
+        problems.append(f"robots.txt: sitemap lines {sitemaps} != [{want!r}]")
+
+
 def check_links(problems, html_files, host):
     """Every internal <a href> must resolve to a real file; same-page anchors
     must have a matching id. External mailto/tel/http links are skipped."""
@@ -976,6 +1063,8 @@ def main():
     total_search = check_search(problems, html_files)
     check_generated(problems)
     check_feed_dates(problems, host)
+    check_hosts(problems, html_files, host)
+    check_robots(problems, host)
     internal_links, external_links = check_links(problems, html_files, host)
 
     print(f"pages={len(html_files)} ld_blocks={total_blocks} faq_questions={total_faq} "

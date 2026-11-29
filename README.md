@@ -68,6 +68,16 @@ python scripts/build-atom.py
 
 It also idempotently inserts the `<link rel="alternate" type="application/atom+xml">` tag into every content page's head; `check-site.py` fails on any drift between the feed and the pages.
 
+IndexNow instant-indexing is enabled: the key lives in `config/site.json`
+(`indexnow_key`) and its file `<key>.txt` at the site root must contain exactly that
+key — `check-site.py` verifies both. To ping Bing/Yandex after a release:
+
+```
+curl -s -o /dev/null -w '%{http_code}\n' \
+  -d 'url=https://zhanfangjian.github.io/&key=a28384c1faaf1f98120d554d' \
+  https://api.indexnow.org/indexnow
+```
+
 ## Deployment
 
 The site is served by GitHub Pages from the `main` branch (root). Push to `origin/main` and Pages rebuilds automatically (about one minute). Set `"host"` in `config/site.json` before regenerating absolute URLs.

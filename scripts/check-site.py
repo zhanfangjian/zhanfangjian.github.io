@@ -364,6 +364,23 @@ def check_atom(problems, html_files, host):
     return len(entries)
 
 
+def check_indexnow(problems, key):
+    """IndexNow key file must sit at the domain root with matching content."""
+    if not key:
+        problems.append("site.json: indexnow_key missing")
+        return
+    if not re.match(r"^[A-Za-z0-9]{8,32}$", key):
+        problems.append(f"indexnow_key {key!r}: must be 8-32 ASCII alphanumerics")
+        return
+    path = os.path.join(ROOT, key + ".txt")
+    if not os.path.exists(path):
+        problems.append(f"{key}.txt: IndexNow key file missing from site root")
+        return
+    content = open(path, encoding="utf-8").read().strip()
+    if content != key:
+        problems.append(f"{key}.txt: content {content!r} does not match the configured key")
+
+
 def norm_text(s):
     """Normalise markup/entity differences so JSON-LD text can be compared
     with the rendered FAQ copy."""
@@ -386,11 +403,14 @@ def main():
     verbose = "-v" in sys.argv
     problems = []
     host = ""
+    cfg = {}
     cfg_path = os.path.join(ROOT, "config", "site.json")
     if os.path.exists(cfg_path):
         try:
-            host = str((json.load(open(cfg_path, encoding="utf-8")).get("host") or ""))
+            cfg = json.load(open(cfg_path, encoding="utf-8"))
+            host = str((cfg.get("host") or ""))
         except Exception:
+            cfg = {}
             host = ""
     html_files = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
@@ -643,6 +663,7 @@ def main():
     check_policy_parity(problems)
     check_inventories(problems, html_files)
     total_atom = check_atom(problems, html_files, host)
+    check_indexnow(problems, str(cfg.get("indexnow_key") or ""))
 
     print(f"pages={len(html_files)} ld_blocks={total_blocks} faq_questions={total_faq} "
           f"visible_faq_items={total_visible_faq} breadcrumb_pages={total_breadcrumbs} "

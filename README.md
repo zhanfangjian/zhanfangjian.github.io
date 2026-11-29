@@ -122,6 +122,8 @@ python scripts/preflight.py            # static gates
 python scripts/preflight.py --runtime # + node selftest test & scan
 ```
 
+Every push to `main` and every pull request runs the static half of that suite in GitHub Actions (`.github/workflows/preflight.yml`, ubuntu-latest, Python 3.12). The runtime checks stay local because they need a Chrome DevTools client.
+
 ## Editorial rules
 
 - Policy figures live only in `assets/data/*.json`; never hand-copy them into prose. `check-site.py` fails on any drift.

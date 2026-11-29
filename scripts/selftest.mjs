@@ -277,6 +277,24 @@ try {
       `${flagged} flagged · ${totalErrs} console errors · ${totalBad} failed requests`);
     if (consoleErrors.length) console.log('  console: ' + consoleErrors.slice(0, 5).join(' | '));
     if (netBad.length) console.log('  network: ' + netBad.slice(0, 5).join(' | '));
+
+    // ---------------- deployment surfaces ----------------
+    const contentPages = pages.filter((p) => p !== '/404.html').length;
+    const surfaces = JSON.parse(await ev(`Promise.all([
+      window.fetch('/robots.txt').then(r => r.ok ? r.text() : ''),
+      window.fetch('/sitemap.xml').then(r => r.ok ? r.text() : ''),
+      window.fetch('/atom.xml').then(r => r.ok ? r.text() : ''),
+      window.fetch('/rss.xml').then(r => r.ok ? r.text() : '')
+    ]).then(([robots, sm, atom, rss]) => JSON.stringify({
+      robotsOk: /Sitemap:[^\\n]*sitemap\\.xml/.test(robots),
+      sm: (sm.match(/<loc>/g) || []).length,
+      atom: (atom.match(/<entry>/g) || []).length,
+      rss: (rss.match(/<item>/g) || []).length
+    })).catch(e => JSON.stringify({ err: String(e) }))`));
+    check('deployment: robots/sitemap/atom/rss serve the full inventory',
+      !surfaces.err && surfaces.robotsOk && surfaces.sm === contentPages &&
+      surfaces.atom === contentPages && surfaces.rss === contentPages,
+      JSON.stringify(surfaces) + ` (content pages=${contentPages})`);
   } else {
   // ---------------- visa checker ----------------
   await nav('/tools/visa-checker/', 3000);

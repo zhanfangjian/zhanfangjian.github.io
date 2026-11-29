@@ -35,10 +35,12 @@ For an interactive gate after tool or layout changes (needs a local Chrome; it s
 the site itself on 127.0.0.1 and drives it over CDP):
 
 ```
-node scripts/selftest.mjs            # 35 assertions: tool behaviour, XSS/boundary inputs,
-                                     # storage recovery, 8 breakpoints, reduced motion, print
+node scripts/selftest.mjs            # 41 assertions: tool behaviour, XSS/boundary inputs,
+                                     # storage recovery, 8 breakpoints, reduced motion, print,
+                                     # search, rss
 node scripts/selftest.mjs scan       # every page once: zero console errors, zero failed
-                                     # requests, intact page chrome
+                                     # requests, intact page chrome, then robots/sitemap/
+                                     # atom/rss must serve the full page inventory
 node scripts/selftest.mjs scan --base https://zhanfangjian.github.io/
                                      # same scan against the deployed site (cache disabled,
                                      # waits for network quiet, main document must be HTTP 200)

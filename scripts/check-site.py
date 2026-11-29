@@ -794,6 +794,29 @@ def check_policy_mentions(problems, html_files):
                         f"{sorted(allowed[kind])} :: ...{ctx}...")
 
 
+IMG_RE = re.compile(r"<img\b[^>]*>", re.S)
+SRCSET_RE = re.compile(r'\bsrcset="([^"]+)"')
+
+
+def check_media(problems, html_files):
+    """Images need alt text (or aria-hidden), and every site-local srcset
+    candidate must exist — srcset URLs are not covered by the href/src walk."""
+    for f in sorted(html_files):
+        rel = "/" + os.path.relpath(f, ROOT).replace("\\", "/")
+        src = open(f, encoding="utf-8").read()
+        for m in IMG_RE.finditer(src):
+            tag = m.group(0)
+            if not re.search(r"\balt=", tag) and 'aria-hidden="true"' not in tag:
+                problems.append(f"{rel}: <img> without alt/aria-hidden")
+        for ss in SRCSET_RE.findall(src):
+            for part in ss.split(","):
+                u = part.strip().split(" ")[0]
+                if not u or not u.startswith("/"):
+                    continue  # remote/data candidates are not ours to verify
+                if not os.path.exists(os.path.join(ROOT, u.lstrip("/"))):
+                    problems.append(f"{rel}: srcset target missing -> {u}")
+
+
 def check_links(problems, html_files, host):
     """Every internal <a href> must resolve to a real file; same-page anchors
     must have a matching id. External mailto/tel/http links are skipped."""
@@ -1127,6 +1150,7 @@ def main():
 
     check_currency_fallback(problems)
     check_config(problems, cfg)
+    check_media(problems, html_files)
     check_policy_parity(problems)
     check_policy_mentions(problems, html_files)
     check_inventories(problems, html_files)

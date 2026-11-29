@@ -259,6 +259,7 @@ try {
         nav: !!document.querySelector('.site-nav'),
         atom: !!document.querySelector('link[type="application/atom+xml"]'),
         rss: !!document.querySelector('link[type="application/rss+xml"]'),
+        skip: !!document.querySelector('.skip-link'),
         lv: (document.getElementById('last-verified') ? document.getElementById('last-verified').textContent.trim() : '-')
       })`));
       if (info.lv === 'loading…') { // data script still fetching on a slow edge
@@ -267,11 +268,11 @@ try {
       }
       const nErr = consoleErrors.length - markE, nBad = netBad.length - markB;
       totalErrs += nErr; totalBad += nBad;
-      const ok = info.h1 === 1 && info.footer && info.nav &&
+      const ok = info.h1 === 1 && info.footer && info.nav && info.skip &&
         (p !== '/404.html' ? (info.atom && info.rss) : true) &&
         (info.lv === '-' || /^\d{4}-\d{2}-\d{2}$/.test(info.lv)) && nErr === 0 && nBad === 0;
       if (!ok) flagged++;
-      console.log(`PAGE ${p}  h1=${info.h1} footer=${info.footer ? 1 : 0} nav=${info.nav ? 1 : 0} atom=${info.atom ? 1 : 0} rss=${info.rss ? 1 : 0} lv=${info.lv}  errs=${nErr} bad=${nBad}${ok ? '' : '  ANOMALY'}`);
+      console.log(`PAGE ${p}  h1=${info.h1} footer=${info.footer ? 1 : 0} nav=${info.nav ? 1 : 0} skip=${info.skip ? 1 : 0} atom=${info.atom ? 1 : 0} rss=${info.rss ? 1 : 0} lv=${info.lv}  errs=${nErr} bad=${nBad}${ok ? '' : '  ANOMALY'}`);
     }
     check(`scan: all ${pages.length} pages clean (no errors, structure intact)`, flagged === 0,
       `${flagged} flagged · ${totalErrs} console errors · ${totalBad} failed requests`);
@@ -505,6 +506,28 @@ try {
   const feedCounts = await ev(`Promise.all([window.fetch('/rss.xml').then(r=>r.text()), window.fetch('/sitemap.xml').then(r=>r.text())]).then(([rss,sm])=>({items:(rss.match(/<item>/g)||[]).length, urls:(sm.match(/<loc>/g)||[]).length})).catch(e=>({err:String(e)}))`);
   check('rss: item count matches sitemap url count',
     feedCounts.items > 0 && feedCounts.items === feedCounts.urls, JSON.stringify(feedCounts));
+
+  // ---------------- accessible names & skip link ----------------
+  const acc = JSON.parse(await ev(`JSON.stringify((() => {
+    const bad = [];
+    document.querySelectorAll('a[href], button').forEach(el => {
+      const name = (el.textContent || '').trim() || el.getAttribute('aria-label')
+        || el.getAttribute('title') || '';
+      if (!name) bad.push(el.tagName + ':' + (el.getAttribute('href') || el.id || '?'));
+    });
+    document.querySelectorAll('input:not([type=hidden]), select, textarea').forEach(el => {
+      const lab = el.closest('label');
+      const name = (el.getAttribute('aria-label') || '')
+        || (lab ? lab.textContent.trim() : '') || el.getAttribute('placeholder') || '';
+      if (!name) bad.push(el.tagName + '#' + (el.id || el.name || '?'));
+    });
+    return { bad,
+      skip: !!document.querySelector('.skip-link'),
+      imgsNoAlt: [...document.images].filter(i => !i.hasAttribute('alt')).length };
+  })())`));
+  check('a11y: interactive elements have accessible names', acc.bad.length === 0, JSON.stringify(acc.bad));
+  check('a11y: skip link present and images carry alt', acc.skip && acc.imgsNoAlt === 0,
+    `skip=${acc.skip} imgsNoAlt=${acc.imgsNoAlt}`);
   }
 
   ws.close();

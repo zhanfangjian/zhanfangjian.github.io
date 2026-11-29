@@ -258,6 +258,7 @@ try {
         footer: !!document.querySelector('.site-footer'),
         nav: !!document.querySelector('.site-nav'),
         atom: !!document.querySelector('link[type="application/atom+xml"]'),
+        rss: !!document.querySelector('link[type="application/rss+xml"]'),
         lv: (document.getElementById('last-verified') ? document.getElementById('last-verified').textContent.trim() : '-')
       })`));
       if (info.lv === 'loading…') { // data script still fetching on a slow edge
@@ -267,10 +268,10 @@ try {
       const nErr = consoleErrors.length - markE, nBad = netBad.length - markB;
       totalErrs += nErr; totalBad += nBad;
       const ok = info.h1 === 1 && info.footer && info.nav &&
-        (p !== '/404.html' ? info.atom : true) &&
+        (p !== '/404.html' ? (info.atom && info.rss) : true) &&
         (info.lv === '-' || /^\d{4}-\d{2}-\d{2}$/.test(info.lv)) && nErr === 0 && nBad === 0;
       if (!ok) flagged++;
-      console.log(`PAGE ${p}  h1=${info.h1} footer=${info.footer ? 1 : 0} nav=${info.nav ? 1 : 0} atom=${info.atom ? 1 : 0} lv=${info.lv}  errs=${nErr} bad=${nBad}${ok ? '' : '  ANOMALY'}`);
+      console.log(`PAGE ${p}  h1=${info.h1} footer=${info.footer ? 1 : 0} nav=${info.nav ? 1 : 0} atom=${info.atom ? 1 : 0} rss=${info.rss ? 1 : 0} lv=${info.lv}  errs=${nErr} bad=${nBad}${ok ? '' : '  ANOMALY'}`);
     }
     check(`scan: all ${pages.length} pages clean (no errors, structure intact)`, flagged === 0,
       `${flagged} flagged · ${totalErrs} console errors · ${totalBad} failed requests`);
@@ -479,6 +480,13 @@ try {
   await sleep(400);
   const xssProbe = JSON.parse(await ev(`JSON.stringify({ xss: !!window.__xss, tags: document.querySelectorAll('#results img, #results b').length })`));
   check('search: markup query cannot inject nodes', !xssProbe.xss && xssProbe.tags === 0, JSON.stringify(xssProbe));
+
+  // ---------------- rss feed ----------------
+  const rssHead = await ev(`!!document.querySelector('link[type="application/rss+xml"]')`);
+  check('rss: page head advertises the feed', rssHead === true);
+  const feedCounts = await ev(`Promise.all([window.fetch('/rss.xml').then(r=>r.text()), window.fetch('/sitemap.xml').then(r=>r.text())]).then(([rss,sm])=>({items:(rss.match(/<item>/g)||[]).length, urls:(sm.match(/<loc>/g)||[]).length})).catch(e=>({err:String(e)}))`);
+  check('rss: item count matches sitemap url count',
+    feedCounts.items > 0 && feedCounts.items === feedCounts.urls, JSON.stringify(feedCounts));
   }
 
   ws.close();

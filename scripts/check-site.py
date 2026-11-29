@@ -366,6 +366,89 @@ def check_atom(problems, html_files, host):
     return len(entries)
 
 
+RSS_DATE_RE = re.compile(
+    r"^[A-Z][a-z]{2}, \d{2} [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} GMT$")
+
+
+def check_rss(problems, html_files, host):
+    """rss.xml must mirror every content page exactly once (run build-rss.py),
+    and every page's head must advertise the feed."""
+    path = os.path.join(ROOT, "rss.xml")
+    if not os.path.exists(path):
+        problems.append("rss.xml: missing (run scripts/build-rss.py)")
+        return 0
+    try:
+        root = ET.fromstring(open(path, encoding="utf-8").read())
+    except Exception as exc:
+        problems.append(f"rss.xml: parse failed ({str(exc)[:60]})")
+        return 0
+    if root.tag != "rss":
+        problems.append(f"rss.xml: root element is <{root.tag}>, expected <rss>")
+    chan = root.find("channel") if root.tag == "rss" else None
+    if chan is None:
+        problems.append("rss.xml: missing <channel>")
+        return 0
+
+    def ctxt(name):
+        node = chan.find(name)
+        return (node.text or "").strip() if node is not None else ""
+
+    base = "https://" + host
+    if not ctxt("title"):
+        problems.append("rss.xml: empty channel title")
+    if ctxt("link") != base + "/":
+        problems.append(f"rss.xml: channel link {ctxt('link')!r} != {base}/")
+    if not ctxt("description"):
+        problems.append("rss.xml: empty channel description")
+    if not RSS_DATE_RE.match(ctxt("lastBuildDate")):
+        problems.append(f"rss.xml: bad lastBuildDate {ctxt('lastBuildDate')!r}")
+
+    expected = {}
+    for f in html_files:
+        rel = "/" + os.path.relpath(f, ROOT).replace("\\", "/")
+        if rel == "/404.html":
+            continue
+        src = open(f, encoding="utf-8").read()
+        canon = re.search(r'<link rel="canonical" href="(.*?)">', src)
+        desc = re.search(r'<meta name="description" content="(.*?)">', src, re.S)
+        title = re.search(r"<title>(.*?)</title>", src, re.S)
+        if canon:
+            expected[canon.group(1)] = (
+                html.unescape(title.group(1)).strip() if title else "",
+                html.unescape(desc.group(1)).strip() if desc else "",
+            )
+        # every page must advertise the feed in its head
+        if not re.search(r'<link rel="alternate" type="application/rss\+xml"[^>]*'
+                         r'href="/rss\.xml"', src):
+            problems.append(f"{rel}: head missing RSS alternate link")
+
+    items = chan.findall("item")
+    seen = set()
+    for it in items:
+        guid_el = it.find("guid")
+        gid = (guid_el.text or "").strip() if guid_el is not None else ""
+        if gid in seen:
+            problems.append(f"rss.xml: duplicate item guid {gid}")
+        seen.add(gid)
+        if gid not in expected:
+            problems.append(f"rss.xml: item guid not a content canonical -> {gid}")
+            continue
+        et, ed = expected[gid]
+        if (it.findtext("title") or "").strip() != et:
+            problems.append(f"rss.xml: title drift for {gid}")
+        if (it.findtext("description") or "").strip() != ed:
+            problems.append(f"rss.xml: description drift for {gid}")
+        link = (it.findtext("link") or "").strip()
+        if link != gid:
+            problems.append(f"rss.xml: item link {link!r} != guid {gid!r}")
+        if not RSS_DATE_RE.match((it.findtext("pubDate") or "").strip()):
+            problems.append(f"rss.xml: bad pubDate for {gid}")
+    missing = sorted(set(expected) - seen)
+    if missing:
+        problems.append(f"rss.xml: missing items for {missing[:5]}")
+    return len(items)
+
+
 def check_indexnow(problems, key):
     """IndexNow key file must sit at the domain root with matching content."""
     if not key:
@@ -811,6 +894,7 @@ def main():
     check_policy_parity(problems)
     check_inventories(problems, html_files)
     total_atom = check_atom(problems, html_files, host)
+    total_rss = check_rss(problems, html_files, host)
     check_indexnow(problems, str(cfg.get("indexnow_key") or ""))
     total_search = check_search(problems, html_files)
     check_generated(problems)
@@ -820,7 +904,7 @@ def main():
           f"visible_faq_items={total_visible_faq} breadcrumb_pages={total_breadcrumbs} "
           f"breadcrumb_ld_pages={total_breadcrumb_ld} entity_pages={total_entities} "
           f"article_pages={total_articles} local_links={total_links} images={total_imgs} "
-          f"atom_entries={total_atom} search_entries={total_search} "
+          f"atom_entries={total_atom} rss_items={total_rss} search_entries={total_search} "
           f"internal_links={internal_links} external_links={external_links} problems={len(problems)}")
     for item in problems:
         print("  ! " + item)

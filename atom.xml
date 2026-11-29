@@ -29,6 +29,13 @@
     <summary>Convert CNY to USD, EUR, GBP, JPY and more using dated ECB reference rates, with the dataset timestamp shown on the page. Reference rates only.</summary>
   </entry>
   <entry>
+    <title>Search | China Arrival Guide</title>
+    <id>https://zhanfangjian.github.io/search/</id>
+    <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/search/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Search every guide, destination page and tool on China Arrival Guide — entry rules, transport, payment, SIM cards, tax refunds and more.</summary>
+  </entry>
+  <entry>
     <title>Policy Change Log — Entry Rules and Measures | China Arrival Guide</title>
     <id>https://zhanfangjian.github.io/policy-log/</id>
     <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/policy-log/"/>
@@ -209,12 +216,5 @@
     <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/"/>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Source-linked guides to China's entry rules and practical travel: visa-free eligibility, payments, connectivity, transport and accommodation, kept current.</summary>
-  </entry>
-  <entry>
-    <title>Search | China Arrival Guide</title>
-    <id>https://zhanfangjian.github.io/search/</id>
-    <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/search/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Search every guide, destination page and tool on China Arrival Guide — entry rules, transport, payment, SIM cards, tax refunds and more.</summary>
   </entry>
 </feed>

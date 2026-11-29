@@ -59,7 +59,7 @@ Each sitemap entry's `lastmod` is that page's last Git commit date (falling back
 It further enforces generator freshness: the sitemap URL set must equal the page inventory and every `<lastmod>` must match that page's last Git commit date; `llms-full.txt` must contain every page title. If it fails after an edit, rebuild with:
 
 ```
-python scripts/build-sitemap.py && python scripts/build-llms-full.py
+python scripts/build-sitemap.py && python scripts/build-atom.py && python scripts/build-rss.py && python scripts/build-search-index.py && python scripts/build-llms-full.py
 ```
 
 After any content change, regenerate `llms-full.txt` (the whole site as one plain-text file, linked from `llms.txt`):
@@ -81,6 +81,14 @@ python scripts/build-atom.py
 ```
 
 It also idempotently inserts the `<link rel="alternate" type="application/atom+xml">` tag into every content page's head; `check-site.py` fails on any drift between the feed and the pages.
+
+An RSS 2.0 twin (`rss.xml`) exists for readers/tools that only understand RSS, built by:
+
+```
+python scripts/build-rss.py
+```
+
+Same page inventory, Git-stamped `pubDate`s, and an idempotent `<link rel="alternate" type="application/rss+xml">` head tag on every content page; `check-site.py` fails if the item set, titles, descriptions or dates drift from the pages.
 
 IndexNow instant-indexing is enabled: the key lives in `config/site.json`
 (`indexnow_key`) and its file `<key>.txt` at the site root must contain exactly that

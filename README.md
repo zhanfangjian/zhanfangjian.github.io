@@ -6,7 +6,7 @@ An independent, source-linked field guide to entry rules and practical travel in
 
 ## Stack
 
-Pure static site — hand-written HTML/CSS/JS, no framework, no build step, no external CDN or webfonts. The only policy data sources are `assets/data/policy.json` and `assets/data/rates.json`; pages render their figures from those files.
+Pure static site — hand-written HTML/CSS/JS, no framework, no build step, no external CDN requests. The only policy data sources are `assets/data/policy.json` and `assets/data/rates.json`; pages render their figures from those files.
 
 ## Layout
 
@@ -19,6 +19,7 @@ tools/                      visa checker, currency converter, packing checklist
 methodology/, policy-log/   method statement and dated change log
 scripts/                    validation + build tooling (Python, stdlib only)
 config/site.json            production host used for absolute URLs
+assets/fonts/               self-hosted Fraunces + Inter variable fonts (OFL, latin subsets)
 ```
 
 ## Local checks

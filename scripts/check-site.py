@@ -723,6 +723,77 @@ def check_robots(problems, host):
         problems.append(f"robots.txt: sitemap lines {sitemaps} != [{want!r}]")
 
 
+def check_config(problems, cfg):
+    """site.json must carry a bare-domain host and an ISO lastmod. Several
+    checks degrade silently when host is empty, so this fails loudly instead."""
+    host = str(cfg.get("host") or "").strip()
+    if not host:
+        problems.append("site.json: host missing/empty (host checks would skip silently)")
+    elif not re.match(r"^[A-Za-z0-9](?:[A-Za-z0-9.-]*[A-Za-z0-9])?\.[A-Za-z]{2,}$", host):
+        problems.append(f"site.json: host {host!r} is not a bare domain")
+    lm = str(cfg.get("lastmod") or "").strip()
+    if not GIT_DATE_RE.match(lm):
+        problems.append(f"site.json: lastmod {lm!r} is not YYYY-MM-DD")
+
+
+POLICY_MENTION_RES = [
+    (re.compile(r"\b(\d+)\s+countries\b", re.I), "countries"),
+    (re.compile(r"\b(\d+)\s+provinces\b", re.I), "provinces"),
+    (re.compile(r"\b(\d+)\s+ports\b", re.I), "ports"),
+]
+
+
+def visible_text(src):
+    s = re.sub(r"<script\b.*?</script>", " ", src, flags=re.S | re.I)
+    s = re.sub(r"<style\b.*?</style>", " ", s, flags=re.S | re.I)
+    s = re.sub(r"<!--.*?-->", " ", s, flags=re.S)
+    s = re.sub(r"<[^>]+>", " ", s)
+    return html.unescape(s)
+
+
+def check_policy_mentions(problems, html_files):
+    """Every hardcoded country/province/port count in page copy must be a
+    number the current dataset actually contains, so a dataset update cannot
+    leave stale headline figures elsewhere on the site."""
+    try:
+        data = json.load(open(os.path.join(ROOT, "assets", "data", "policy.json"),
+                              encoding="utf-8"))
+    except Exception:
+        return  # unreadable already reported by check_policy_parity
+    allowed = {"countries": set(), "provinces": set(), "ports": set()}
+    for key in ("unilateralVisaFree", "transit240"):
+        v = (data.get(key) or {}).get("countryCount")
+        if isinstance(v, int):
+            allowed["countries"].add(v)
+    for r in data.get("regional") or []:
+        v = r.get("countryCount")
+        if isinstance(v, int):
+            allowed["countries"].add(v)
+    # ASEAN tour-group nationality count: documented in methodology/log from NIA
+    # c1699641 but not stored as a machine-readable dataset field.
+    allowed["countries"].add(10)
+    transit = data.get("transit240") or {}
+    if isinstance(transit.get("openPorts"), int):
+        allowed["ports"].add(transit["openPorts"])
+    if isinstance(transit.get("provinces"), int):
+        allowed["provinces"].add(transit["provinces"])
+    if not (allowed["countries"] and allowed["ports"] and allowed["provinces"]):
+        return
+    for f in sorted(html_files):
+        rel = "/" + os.path.relpath(f, ROOT).replace("\\", "/")
+        if rel == "/404.html":
+            continue
+        text = visible_text(open(f, encoding="utf-8").read())
+        for rx, kind in POLICY_MENTION_RES:
+            for m in rx.finditer(text):
+                n = int(m.group(1))
+                if n not in allowed[kind]:
+                    ctx = text[max(0, m.start() - 50):m.end() + 30]
+                    problems.append(
+                        f"{rel}: {m.group(0)!r} is not a dataset {kind} count "
+                        f"{sorted(allowed[kind])} :: ...{ctx}...")
+
+
 def check_links(problems, html_files, host):
     """Every internal <a href> must resolve to a real file; same-page anchors
     must have a matching id. External mailto/tel/http links are skipped."""
@@ -1055,7 +1126,9 @@ def main():
             print(f"{rel}  ld={len(blocks)}")
 
     check_currency_fallback(problems)
+    check_config(problems, cfg)
     check_policy_parity(problems)
+    check_policy_mentions(problems, html_files)
     check_inventories(problems, html_files)
     total_atom = check_atom(problems, html_files, host)
     total_rss = check_rss(problems, html_files, host)

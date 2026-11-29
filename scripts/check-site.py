@@ -33,6 +33,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
 
@@ -416,6 +417,63 @@ def check_search(problems, html_files):
     return len(pages)
 
 
+GIT_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+PAGE_TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S)
+
+
+def git_page_date(rel):
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%as", "--", rel],
+                             cwd=ROOT, capture_output=True, text=True, timeout=10)
+    except Exception:
+        return None
+    d = (out.stdout or "").strip()
+    return d if GIT_DATE_RE.match(d) else None
+
+
+def check_generated(problems):
+    """Generated artifacts must be current: sitemap URL set == pages and each
+    lastmod == that page's last commit date; llms-full mentions every title."""
+    expected = {}  # url -> repo-relative index.html
+    for dirpath, _dirs, files in os.walk(ROOT):
+        rel_dir = os.path.relpath(dirpath, ROOT).replace("\\", "/")
+        if rel_dir.startswith(("scripts", "config")):
+            continue
+        if "index.html" not in files:
+            continue
+        url = "/" if rel_dir == "." else "/" + rel_dir.strip("/") + "/"
+        expected[url] = "index.html" if rel_dir == "." else rel_dir + "/index.html"
+
+    sm = os.path.join(ROOT, "sitemap.xml")
+    if not os.path.exists(sm):
+        problems.append("sitemap.xml: missing (run scripts/build-sitemap.py)")
+    else:
+        src = open(sm, encoding="utf-8").read()
+        pairs = re.findall(r"<loc>https://[^/]+([^<]*)</loc>\s*<lastmod>([^<]+)</lastmod>", src)
+        listed = {u for u, _ in pairs}
+        missing, extra = set(expected) - listed, listed - set(expected)
+        if missing:
+            problems.append(f"sitemap.xml: missing urls {sorted(missing)}")
+        if extra:
+            problems.append(f"sitemap.xml: unknown urls {sorted(extra)}")
+        for url, lastmod in pairs:
+            if url in expected:
+                d = git_page_date(expected[url])
+                if d and lastmod != d:
+                    problems.append(f"sitemap.xml: lastmod {lastmod} != git date {d} for {url}")
+
+    full = os.path.join(ROOT, "llms-full.txt")
+    if not os.path.exists(full):
+        problems.append("llms-full.txt: missing (run scripts/build-llms-full.py)")
+    else:
+        body = open(full, encoding="utf-8").read()
+        for url, rel in expected.items():
+            t = PAGE_TITLE_RE.search(open(os.path.join(ROOT, rel), encoding="utf-8").read())
+            title = html.unescape(t.group(1)).strip() if t else ""
+            if title and title not in body:
+                problems.append(f"llms-full.txt: title missing for {url} ({title[:50]})")
+
+
 def norm_text(s):
     """Normalise markup/entity differences so JSON-LD text can be compared
     with the rendered FAQ copy."""
@@ -700,6 +758,7 @@ def main():
     total_atom = check_atom(problems, html_files, host)
     check_indexnow(problems, str(cfg.get("indexnow_key") or ""))
     total_search = check_search(problems, html_files)
+    check_generated(problems)
 
     print(f"pages={len(html_files)} ld_blocks={total_blocks} faq_questions={total_faq} "
           f"visible_faq_items={total_visible_faq} breadcrumb_pages={total_breadcrumbs} "

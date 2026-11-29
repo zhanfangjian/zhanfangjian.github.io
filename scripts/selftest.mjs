@@ -257,6 +257,7 @@ try {
         h1: document.querySelectorAll('h1').length,
         footer: !!document.querySelector('.site-footer'),
         nav: !!document.querySelector('.site-nav'),
+        atom: !!document.querySelector('link[type="application/atom+xml"]'),
         lv: (document.getElementById('last-verified') ? document.getElementById('last-verified').textContent.trim() : '-')
       })`));
       if (info.lv === 'loading…') { // data script still fetching on a slow edge
@@ -266,9 +267,10 @@ try {
       const nErr = consoleErrors.length - markE, nBad = netBad.length - markB;
       totalErrs += nErr; totalBad += nBad;
       const ok = info.h1 === 1 && info.footer && info.nav &&
+        (p !== '/404.html' ? info.atom : true) &&
         (info.lv === '-' || /^\d{4}-\d{2}-\d{2}$/.test(info.lv)) && nErr === 0 && nBad === 0;
       if (!ok) flagged++;
-      console.log(`PAGE ${p}  h1=${info.h1} footer=${info.footer ? 1 : 0} nav=${info.nav ? 1 : 0} lv=${info.lv}  errs=${nErr} bad=${nBad}${ok ? '' : '  ANOMALY'}`);
+      console.log(`PAGE ${p}  h1=${info.h1} footer=${info.footer ? 1 : 0} nav=${info.nav ? 1 : 0} atom=${info.atom ? 1 : 0} lv=${info.lv}  errs=${nErr} bad=${nBad}${ok ? '' : '  ANOMALY'}`);
     }
     check(`scan: all ${pages.length} pages clean (no errors, structure intact)`, flagged === 0,
       `${flagged} flagged · ${totalErrs} console errors · ${totalBad} failed requests`);

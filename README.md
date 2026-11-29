@@ -54,6 +54,12 @@ python scripts/build-sitemap.py
 
 Each sitemap entry's `lastmod` is that page's last Git commit date (falling back to the configured `lastmod` when Git cannot answer), so modification dates stay truthful per page.
 
+`check-site.py` also enforces generator freshness: the sitemap URL set must equal the page inventory and every `<lastmod>` must match that page's last Git commit date; `llms-full.txt` must contain every page title. If it fails after an edit, rebuild with:
+
+```
+python scripts/build-sitemap.py && python scripts/build-llms-full.py
+```
+
 After any content change, regenerate `llms-full.txt` (the whole site as one plain-text file, linked from `llms.txt`):
 
 ```

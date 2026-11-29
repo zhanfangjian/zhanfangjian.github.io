@@ -1,17 +1,23 @@
 // Interactive self-test for China Arrival Guide (optional quality gate).
 //
-// Two modes, both driving headless Chrome over CDP against the tiny built-in
-// static server (no Python needed; Chrome must be installed):
+// Two modes, both driving headless Chrome over CDP (no Python needed; Chrome
+// must be installed). Test mode serves the tree itself via the built-in Node
+// server; scan mode can run against either that local server or a deployed
+// site with --base:
 //
 //   node scripts/selftest.mjs [test] [httpPort] [cdpPort]
 //       Drives the three tools with realistic input events and scans key
 //       breakpoints for horizontal overflow. Defaults: http :8899, CDP :9797.
 //
 //   node scripts/selftest.mjs scan [httpPort] [cdpPort]
+//   node scripts/selftest.mjs scan --base https://host.example/ [cdpPort]
 //       Loads every page once (each directory's index.html + 404.html),
 //       waiting for load completion plus a settle beat, and flags any console
-//       error, uncaught exception, failed request, or broken page chrome
-//       (missing h1 / footer / nav / last-verified stamp).
+//       error, uncaught exception, failed request, non-200 document, or
+//       broken page chrome (missing h1 / footer / nav / last-verified stamp).
+//       With --base the page list still comes from the local tree, so the
+//       deployed copy is checked against what was just built; caching is
+//       disabled so the CDN cannot mask a bad deploy.
 //
 // Exit code 0 when every assertion passes. This is not part of check-site.py
 // because it needs a browser; run it after tool or layout changes.
@@ -23,10 +29,15 @@ import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const MODE = ['test', 'scan'].includes(process.argv[2]) ? process.argv[2] : 'test';
-const _ports = process.argv.slice(MODE === process.argv[2] ? 3 : 2).map(Number);
-const HTTP_PORT = _ports[0] || 8899;
-const CDP_PORT = _ports[1] || 9797;
+const _argv = process.argv.slice(2);
+const MODE = ['test', 'scan'].includes(_argv[0]) ? _argv.shift() : 'test';
+let REMOTE_BASE = '';
+const bi = _argv.indexOf('--base');
+if (bi !== -1) { REMOTE_BASE = _argv.splice(bi, 2)[1] || ''; }
+const _nums = _argv.map(Number).filter((n) => Number.isFinite(n) && n > 0);
+const HTTP_PORT = _nums.length ? _nums[0] : 8899;
+// in remote scans there is no local server, so the first number is the CDP port
+const CDP_PORT = _nums.length > 1 ? _nums[1] : (REMOTE_BASE && _nums.length ? _nums[0] : 9797);
 const CHROME = process.env.CHROME_PATH || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const udd = path.join(process.env.TEMP || 'C:\\Windows\\Temp', `chr-selftest-${CDP_PORT}`);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -106,8 +117,8 @@ function check(name, ok, detail) {
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? '  :: ' + detail : ''}`);
 }
 
-const server = await serve();
-const base = `http://127.0.0.1:${HTTP_PORT}`;
+const server = REMOTE_BASE ? null : await serve();
+const base = REMOTE_BASE ? REMOTE_BASE.replace(/\/+$/, '') : `http://127.0.0.1:${HTTP_PORT}`;
 const proc = spawn(CHROME, [
   '--headless=new', '--disable-gpu', '--no-first-run', '--no-default-browser-check',
   `--user-data-dir=${udd}`, `--remote-debugging-port=${CDP_PORT}`, 'about:blank',
@@ -160,6 +171,7 @@ try {
   if (MODE === 'scan') {
     await send('Network.enable');
     await send('Log.enable');
+    if (REMOTE_BASE) await send('Network.setCacheDisabled', { cacheDisabled: true });
     const consoleErrors = [];
     const netBad = [];
     sink['Runtime.consoleAPICalled'] = (p) => {
@@ -173,14 +185,18 @@ try {
       if (p.entry && p.entry.level === 'error') consoleErrors.push('LOG: ' + String(p.entry.text || '').slice(0, 160));
     };
     sink['Network.responseReceived'] = (p) => {
-      if (p.response.status >= 400 && !/favicon\.ico/i.test(p.response.url)) {
-        netBad.push(`${p.response.status} ${String(p.response.url).replace(base, '')}`);
+      const url = String(p.response.url);
+      if (p.type === 'Document' && p.response.status !== 200) {
+        netBad.push(`DOC ${p.response.status} ${url.replace(base, '')}`);
+      }
+      if (p.response.status >= 400 && !/favicon\.ico/i.test(url)) {
+        netBad.push(`${p.response.status} ${url.replace(base, '')}`);
       }
     };
     sink['Network.loadingFailed'] = (p) => { netBad.push(`FAILED ${p.errorText} ${p.type}`); };
 
     const pages = pageList();
-    console.log(`\n-- scan: ${pages.length} pages --`);
+    console.log(`\n-- scan${REMOTE_BASE ? ` remote ${REMOTE_BASE}` : ''}: ${pages.length} pages --`);
     let flagged = 0, totalErrs = 0, totalBad = 0;
     for (const p of pages) {
       const markE = consoleErrors.length, markB = netBad.length;
@@ -395,6 +411,6 @@ try {
   console.log(`\n==== ${results.length - fails}/${results.length} passed, ${fails} failed ====`);
   if (fails > 0 && process.exitCode === 0) process.exitCode = 1;
   proc.kill();
-  server.close();
+  if (server) server.close();
   await sleep(400);
 }

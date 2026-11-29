@@ -40,7 +40,9 @@
     if (!rFrom || !rTo) { outEl.textContent = "Rate unavailable for that pair."; return; }
     var cny = amount / rFrom;          // rates are expressed as CNY -> X
     var result = cny * rTo;
-    var unit = (cny === 0) ? 0 : (rTo / rFrom);
+    // Unit rate is a property of the pair, not of the amount: it must stay
+    // truthful when the amount is 0 (or tiny), so never derive it from cny.
+    var unit = rTo / rFrom;
     outEl.innerHTML =
       "<strong>" + fmt(amount, from) + " " + from + "</strong> <span class=\"eq\">=</span> " +
       "<strong>" + fmt(result, to) + " " + to + "</strong>" +

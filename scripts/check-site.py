@@ -32,6 +32,7 @@ Exit code 0 = clean, 1 = problems found. Usage: python scripts/check-site.py [-v
 import html
 import json
 import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -417,6 +418,7 @@ def check_search(problems, html_files):
     return len(pages)
 
 
+A_HREF_RE = re.compile(r'<a\s[^>]*href="([^"]+)"')
 GIT_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 PAGE_TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S)
 
@@ -472,6 +474,59 @@ def check_generated(problems):
             title = html.unescape(t.group(1)).strip() if t else ""
             if title and title not in body:
                 problems.append(f"llms-full.txt: title missing for {url} ({title[:50]})")
+
+
+def check_links(problems, html_files, host):
+    """Every internal <a href> must resolve to a real file; same-page anchors
+    must have a matching id. External mailto/tel/http links are skipped."""
+    checked = external = 0
+    base = ("https://" + host) if host else ""
+    for f in sorted(html_files):
+        relf = "/" + os.path.relpath(f, ROOT).replace("\\", "/")
+        rel_dir = posixpath.dirname(relf)
+        src = open(f, encoding="utf-8").read()
+        for m in A_HREF_RE.finditer(src):
+            href = (m.group(1) or "").strip()
+            if not href:
+                continue
+            if href.startswith("#"):
+                frag = href[1:]
+                if frag and ('id="%s"' % frag) not in src and ("id='%s'" % frag) not in src:
+                    problems.append(f"{relf}: broken same-page anchor {href}")
+                continue
+            if href.startswith(("mailto:", "tel:", "javascript:", "data:")):
+                continue
+            if href.startswith("//"):
+                external += 1
+                continue
+            if href.startswith("http://") or href.startswith("https://"):
+                if base and href.startswith(base + "/"):
+                    path = href[len(base):]
+                else:
+                    external += 1
+                    continue
+            else:
+                path = href
+            path = path.split("#")[0].split("?")[0]
+            if not path:
+                continue
+            parts = [p for p in path.split("/") if p not in ("", ".")]
+            if ".." in parts:
+                problems.append(f"{relf}: unsafe link {href}")
+                continue
+            target = os.path.join(ROOT, *[p.replace("\\", "/") for p in parts])
+            if path.endswith("/"):
+                target = os.path.join(target, "index.html")
+            elif "." not in os.path.basename(target):
+                if os.path.isdir(target):
+                    target = os.path.join(target, "index.html")
+                elif os.path.exists(target + ".html"):
+                    target += ".html"
+            if not os.path.exists(target):
+                problems.append(f"{relf}: dead link -> {href}")
+            else:
+                checked += 1
+    return checked, external
 
 
 def norm_text(s):
@@ -759,12 +814,14 @@ def main():
     check_indexnow(problems, str(cfg.get("indexnow_key") or ""))
     total_search = check_search(problems, html_files)
     check_generated(problems)
+    internal_links, external_links = check_links(problems, html_files, host)
 
     print(f"pages={len(html_files)} ld_blocks={total_blocks} faq_questions={total_faq} "
           f"visible_faq_items={total_visible_faq} breadcrumb_pages={total_breadcrumbs} "
           f"breadcrumb_ld_pages={total_breadcrumb_ld} entity_pages={total_entities} "
           f"article_pages={total_articles} local_links={total_links} images={total_imgs} "
-          f"atom_entries={total_atom} search_entries={total_search} problems={len(problems)}")
+          f"atom_entries={total_atom} search_entries={total_search} "
+          f"internal_links={internal_links} external_links={external_links} problems={len(problems)}")
     for item in problems:
         print("  ! " + item)
     return 1 if problems else 0

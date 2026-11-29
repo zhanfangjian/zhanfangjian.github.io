@@ -2077,6 +2077,8 @@ China Arrival Guide is an independent editorial project. We are not a government
 
 | 2026-11-29 | Closed the generator-freshness gap in check-site.py: sitemap.xml's URL set must now equal the page inventory and every <lastmod> must match that page's last Git commit date (an immediately detected stale /search/ entry forced a rebuild), and llms-full.txt must contain every page title. Tampering with a sitemap date is flagged (problems=1) and restoring it returns to zero. The runtime scan additionally asserts each served page advertises the Atom feed via link[type="application/atom+xml"] (the styled 404 is exempt); removing the link from the home page flipped the scan to 0/1 passed, restoring it returned to 1/1. | Drift detection for all generated artifacts, not just content
 
+| 2026-11-29 | Added an internal-link audit to check-site.py: every <a href> on all 31 pages must resolve to a real file (759 links verified, 30 external mailto/tel/web links skipped), and same-page anchors must have a matching element id. First run found zero dead links across the inventory; a deliberately broken /search/ reference was flagged (problems=2) and the restore returned to zero. This closes the last silent-failure mode for moves or renames. | Link integrity; no orphan references after restructuring
+
 ## Report an error
 
 If something here is wrong, outdated, or ambiguous, tell us with a link to the official source. Corrections that change a country's status are treated as priority and updated within one working day.

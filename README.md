@@ -41,7 +41,7 @@ node scripts/selftest.mjs scan       # every page once: zero console errors, zer
                                      # requests, intact page chrome
 node scripts/selftest.mjs scan --base https://zhanfangjian.github.io/
                                      # same scan against the deployed site (cache disabled,
-                                     # main document must be HTTP 200)
+                                     # waits for network quiet, main document must be HTTP 200)
 ```
 
 Both accept explicit ports as trailing arguments, e.g. `node scripts/selftest.mjs scan 8899 9799`; with `--base` the first port given is the CDP port.

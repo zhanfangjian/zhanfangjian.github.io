@@ -67,6 +67,20 @@ function serve() {
   });
 }
 
+// True when anything is already listening on 127.0.0.1:port (another project's
+// Chrome/CDP or web server). Binding fails silently otherwise and the run
+// dies with confusing JSON parse errors, so check before spawning Chrome.
+function portBusy(port) {
+  return new Promise((resolve) => {
+    const req = http.get({ host: '127.0.0.1', port, path: '/json/version', timeout: 1500 }, (r) => {
+      r.resume();
+      resolve(true);
+    });
+    req.on('error', () => resolve(false));
+    req.on('timeout', () => { req.destroy(); resolve(true); });
+  });
+}
+
 // Every servable page: each directory's index.html as a URL path, plus 404.html.
 function pageList() {
   const out = [];
@@ -85,17 +99,20 @@ function pageList() {
 }
 
 async function getPageWs() {
-  for (let i = 0; i < 80; i++) {
+  // generous window: on a busy machine (many concurrent Chrome instances) a
+  // headless cold start can take well over 20s before DevTools answers.
+  for (let i = 0; i < 240; i++) {
     try {
       const list = await (await fetch(`http://127.0.0.1:${CDP_PORT}/json/list`)).json();
-      const page = list.find((t) => t.type === 'page' && t.webSocketDebuggerUrl);
+      const page = Array.isArray(list) && list.find((t) => t.type === 'page' && t.webSocketDebuggerUrl);
       if (page) return page.webSocketDebuggerUrl;
     } catch {}
     await sleep(250);
   }
-  throw new Error('no CDP page target');
+  throw new Error('no CDP page target (Chrome did not expose DevTools in 60s)');
 }
 let sink = {}; // active CDP event handlers, set per phase (used by scan)
+const CDP_TIMEOUT_MS = 30000;
 function cdp(ws) {
   let id = 0; const pending = new Map();
   ws.addEventListener('message', (ev) => {
@@ -106,7 +123,14 @@ function cdp(ws) {
     } else if (m.method && sink[m.method]) sink[m.method](m.params || {});
   });
   return (method, params = {}) => new Promise((resolve, reject) => {
-    const mid = ++id; pending.set(mid, { resolve, reject });
+    const mid = ++id;
+    const timer = setTimeout(() => {
+      if (pending.has(mid)) { pending.delete(mid); reject(new Error(`CDP command timed out: ${method}`)); }
+    }, CDP_TIMEOUT_MS);
+    pending.set(mid, {
+      resolve: (v) => { clearTimeout(timer); resolve(v); },
+      reject: (e) => { clearTimeout(timer); reject(e); },
+    });
     ws.send(JSON.stringify({ id: mid, method, params }));
   });
 }
@@ -117,6 +141,14 @@ function check(name, ok, detail) {
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? '  :: ' + detail : ''}`);
 }
 
+if (await portBusy(CDP_PORT)) {
+  console.error(`ERROR: CDP port ${CDP_PORT} is already in use; pass another port.`);
+  process.exit(2);
+}
+if (!REMOTE_BASE && await portBusy(HTTP_PORT)) {
+  console.error(`ERROR: local http port ${HTTP_PORT} is already in use; pass another port.`);
+  process.exit(2);
+}
 const server = REMOTE_BASE ? null : await serve();
 const base = REMOTE_BASE ? REMOTE_BASE.replace(/\/+$/, '') : `http://127.0.0.1:${HTTP_PORT}`;
 const proc = spawn(CHROME, [
@@ -126,7 +158,11 @@ const proc = spawn(CHROME, [
 
 try {
   const ws = new WebSocket(await getPageWs());
-  await new Promise((res, rej) => { ws.addEventListener('open', res); ws.addEventListener('error', rej); });
+  await new Promise((res, rej) => {
+  const timer = setTimeout(() => rej(new Error('CDP socket open timed out')), CDP_TIMEOUT_MS);
+  ws.addEventListener('open', () => { clearTimeout(timer); res(); });
+  ws.addEventListener('error', (e) => { clearTimeout(timer); rej(e); });
+});
   const send = cdp(ws);
   await send('Page.enable');
   await send('Runtime.enable');
@@ -163,7 +199,12 @@ try {
     return el.value;})()`);
   const click = (sel) => ev(`(()=>{document.querySelector(${JSON.stringify(sel)}).click();return 1;})()`);
 
-  const rates = await (await fetch(base + '/assets/data/rates.json')).json();
+  // Only the interactive suite asserts rate figures; scan mode must not abort
+  // on a flaky edge response from a deployed CDN.
+  let rates = null;
+  if (MODE !== 'scan') {
+    try { rates = await (await fetch(base + '/assets/data/rates.json')).json(); } catch { rates = null; }
+  }
   const fmt = (v, code) => v.toLocaleString('en-US', { maximumFractionDigits: /^(JPY|KRW)$/.test(code) ? 0 : 2 });
   const fmtUnit = (v) => v.toLocaleString('en-US', { maximumFractionDigits: Math.abs(v) >= 100 ? 2 : 4 });
 
@@ -197,17 +238,31 @@ try {
 
     const pages = pageList();
     console.log(`\n-- scan${REMOTE_BASE ? ` remote ${REMOTE_BASE}` : ''}: ${pages.length} pages --`);
+    let inflight = 0; // network requests in flight; wait for quiet before judging
+    sink['Network.requestWillBeSent'] = () => { inflight++; };
+    sink['Network.loadingFinished'] = () => { inflight = Math.max(0, inflight - 1); };
+    sink['Network.loadingFailed'] = () => { inflight = Math.max(0, inflight - 1); };
+    const waitQuiet = async () => {
+      await waitSettled();
+      const t0 = Date.now();
+      while (inflight > 0 && Date.now() - t0 < 3000) await sleep(100);
+      await sleep(150);
+    };
     let flagged = 0, totalErrs = 0, totalBad = 0;
     for (const p of pages) {
       const markE = consoleErrors.length, markB = netBad.length;
       await send('Page.navigate', { url: base + p });
-      await waitSettled();
-      const info = JSON.parse(await ev(`JSON.stringify({
+      await waitQuiet();
+      let info = JSON.parse(await ev(`JSON.stringify({
         h1: document.querySelectorAll('h1').length,
         footer: !!document.querySelector('.site-footer'),
         nav: !!document.querySelector('.site-nav'),
         lv: (document.getElementById('last-verified') ? document.getElementById('last-verified').textContent.trim() : '-')
       })`));
+      if (info.lv === 'loading…') { // data script still fetching on a slow edge
+        await sleep(2500);
+        info.lv = String(await ev('(document.getElementById("last-verified") || {}).textContent || ""')).trim();
+      }
       const nErr = consoleErrors.length - markE, nBad = netBad.length - markB;
       totalErrs += nErr; totalBad += nBad;
       const ok = info.h1 === 1 && info.footer && info.nav &&

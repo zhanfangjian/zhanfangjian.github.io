@@ -37,6 +37,7 @@ import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = {"scripts", "config"}
@@ -559,6 +560,82 @@ def check_generated(problems):
                 problems.append(f"llms-full.txt: title missing for {url} ({title[:50]})")
 
 
+def page_git_dates():
+    """Content page url -> (repo-relative index.html, last Git commit date)."""
+    out = {}
+    for dirpath, _dirs, files in os.walk(ROOT):
+        rel_dir = os.path.relpath(dirpath, ROOT).replace("\\", "/")
+        if rel_dir.startswith(("scripts", "config")):
+            continue
+        if "index.html" not in files:
+            continue
+        url = "/" if rel_dir == "." else "/" + rel_dir.strip("/") + "/"
+        rel = "index.html" if rel_dir == "." else rel_dir + "/index.html"
+        out[url] = (rel, git_page_date(rel))
+    return out
+
+
+def check_feed_dates(problems, host):
+    """atom/rss per-entry dates must equal each page's last Git commit date,
+    and the feed-level updated/lastBuildDate must be the newest page date.
+    Closes the gap where a feed rebuilt from stale metadata could carry dates
+    that no longer match the repository."""
+    pages = page_git_dates()
+    base = "https://" + host if host else ""
+    by_canon = {base + u: d for u, (_rel, d) in pages.items() if d}
+    newest = max((d for _rel, d in pages.values() if d), default=None)
+    if not by_canon or not newest:
+        return
+
+    atom_path = os.path.join(ROOT, "atom.xml")
+    if os.path.exists(atom_path):
+        try:
+            aroot = ET.fromstring(open(atom_path, encoding="utf-8").read())
+        except Exception:
+            aroot = None  # parse failure already reported by check_atom
+        if aroot is not None:
+            ANS = "{http://www.w3.org/2005/Atom}"
+            aupd = (aroot.findtext(ANS + "updated") or "")[:10]
+            if aupd and aupd != newest:
+                problems.append(
+                    f"atom.xml: feed updated {aupd} != newest page date {newest}")
+            for e in aroot.findall(ANS + "entry"):
+                eid = (e.findtext(ANS + "id") or "").strip()
+                day = (e.findtext(ANS + "updated") or "")[:10]
+                if eid in by_canon and day != by_canon[eid]:
+                    problems.append(
+                        f"atom.xml: entry date {day} != git date {by_canon[eid]} for {eid}")
+
+    rss_path = os.path.join(ROOT, "rss.xml")
+    if os.path.exists(rss_path):
+        try:
+            rroot = ET.fromstring(open(rss_path, encoding="utf-8").read())
+        except Exception:
+            rroot = None  # parse failure already reported by check_rss
+        if rroot is not None:
+            chan = rroot.find("channel")
+            lbd = (chan.findtext("lastBuildDate") or "").strip() if chan is not None else ""
+            if lbd:
+                try:
+                    iso = parsedate_to_datetime(lbd).strftime("%Y-%m-%d")
+                    if iso != newest:
+                        problems.append(
+                            f"rss.xml: lastBuildDate {iso} != newest page date {newest}")
+                except Exception:
+                    pass  # malformed value already reported by check_rss
+            for it in (chan.findall("item") if chan is not None else []):
+                gid = (it.findtext("guid") or "").strip()
+                pub = (it.findtext("pubDate") or "").strip()
+                if gid in by_canon and pub:
+                    try:
+                        iso = parsedate_to_datetime(pub).strftime("%Y-%m-%d")
+                    except Exception:
+                        continue  # malformed value already reported by check_rss
+                    if iso != by_canon[gid]:
+                        problems.append(
+                            f"rss.xml: pubDate {iso} != git date {by_canon[gid]} for {gid}")
+
+
 def check_links(problems, html_files, host):
     """Every internal <a href> must resolve to a real file; same-page anchors
     must have a matching id. External mailto/tel/http links are skipped."""
@@ -898,6 +975,7 @@ def main():
     check_indexnow(problems, str(cfg.get("indexnow_key") or ""))
     total_search = check_search(problems, html_files)
     check_generated(problems)
+    check_feed_dates(problems, host)
     internal_links, external_links = check_links(problems, html_files, host)
 
     print(f"pages={len(html_files)} ld_blocks={total_blocks} faq_questions={total_faq} "

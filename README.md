@@ -56,7 +56,7 @@ Each sitemap entry's `lastmod` is that page's last Git commit date (falling back
 
 `check-site.py` also verifies every internal `<a href>` resolves to a real file (same-page anchors must have a matching `id`; mailto/tel/external links are skipped) — run it after moving or renaming any page.
 
-It further enforces generator freshness: the sitemap URL set must equal the page inventory and every `<lastmod>` must match that page's last Git commit date; `llms-full.txt` must contain every page title. If it fails after an edit, rebuild with:
+It further enforces generator freshness: the sitemap URL set must equal the page inventory and every `<lastmod>` must match that page's last Git commit date; `llms-full.txt` must contain every page title; and every atom/rss entry date must equal that page's Git commit date (feed-level `updated`/`lastBuildDate` = newest page). If it fails after an edit, rebuild with:
 
 ```
 python scripts/build-sitemap.py && python scripts/build-atom.py && python scripts/build-rss.py && python scripts/build-search-index.py && python scripts/build-llms-full.py

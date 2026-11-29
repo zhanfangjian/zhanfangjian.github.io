@@ -361,6 +361,7 @@ ul.tight li { margin: 3px 0; }
 .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
 th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.log td:first-child, table.log th:first-child { white-space: nowrap; width: 1%; }
 td .muted { color: var(--muted); font-size: 13.5px; }
 thead th {
   font-size: 12px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted);

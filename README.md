@@ -37,6 +37,8 @@ To regenerate `robots.txt` / `sitemap.xml` and absolute-ise canonical, og:url an
 python scripts/build-sitemap.py
 ```
 
+Each sitemap entry's `lastmod` is that page's last Git commit date (falling back to the configured `lastmod` when Git cannot answer), so modification dates stay truthful per page.
+
 After any content change, regenerate `llms-full.txt` (the whole site as one plain-text file, linked from `llms.txt`):
 
 ```

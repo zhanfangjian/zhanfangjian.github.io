@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import subprocess
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -50,11 +51,28 @@ def discover_pages():
     return sorted(ordered)
 
 
-def build(host, lastmod):
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def page_lastmod(url_path):
+    """Last commit date (YYYY-MM-DD) for the file behind a pretty URL, or None."""
+    rel = "index.html" if url_path == "/" else url_path.strip("/") + "/index.html"
+    try:
+        out = subprocess.run(
+            ["git", "log", "-1", "--format=%as", "--", rel],
+            cwd=ROOT, capture_output=True, text=True, timeout=10,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return None
+    day = (out.stdout or "").strip()
+    return day if DATE_RE.match(day) else None
+
+
+def build(host, fallback_lastmod):
     urls = []
     for path in discover_pages():
         loc = "https://" + host.rstrip("/") + path
-        urls.append((loc, lastmod))
+        urls.append((loc, page_lastmod(path) or fallback_lastmod))
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, mod in urls:

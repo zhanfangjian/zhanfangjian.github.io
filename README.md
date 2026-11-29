@@ -64,6 +64,12 @@ It further enforces generator freshness: the sitemap URL set must equal the page
 python scripts/build-sitemap.py && python scripts/build-atom.py && python scripts/build-rss.py && python scripts/build-search-index.py && python scripts/build-llms-full.py
 ```
 
+Confirm the generators are deterministic (a second full rebuild must reproduce every artifact byte-for-byte):
+
+```
+python scripts/verify-reproducible.py
+```
+
 It also validates `config/site.json` itself (bare-domain host, ISO `lastmod`) so a bad host cannot silently degrade the host checks, and scans visible page copy for hardcoded country/province/port counts that no longer appear in `policy.json`, catching stale headline figures beyond the already-checked spans and tables.
 
 After any content change, regenerate `llms-full.txt` (the whole site as one plain-text file, linked from `llms.txt`):

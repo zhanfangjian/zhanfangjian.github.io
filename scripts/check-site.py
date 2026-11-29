@@ -34,6 +34,7 @@ import json
 import os
 import re
 import sys
+import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = {"scripts", "config"}
@@ -289,6 +290,78 @@ def check_inventories(problems, html_files):
             target = resolve(ROOT, url.split("#")[0])
             if target is None or not os.path.exists(target):
                 problems.append(f"llms-full.txt: broken internal link {url}")
+
+
+RFC3339_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
+
+
+def check_atom(problems, html_files, host):
+    """atom.xml must mirror every content page exactly once (run build-atom.py)."""
+    path = os.path.join(ROOT, "atom.xml")
+    if not os.path.exists(path):
+        problems.append("atom.xml: missing (run scripts/build-atom.py)")
+        return 0
+    try:
+        root = ET.fromstring(open(path, encoding="utf-8").read())
+    except Exception as exc:
+        problems.append(f"atom.xml: parse failed ({str(exc)[:60]})")
+        return 0
+    NS = "{http://www.w3.org/2005/Atom}"
+
+    def txt(el, name):
+        node = el.find(NS + name)
+        return (node.text or "").strip() if node is not None else ""
+
+    base = "https://" + host
+    if txt(root, "id") != base + "/":
+        problems.append(f"atom.xml: feed id {txt(root, 'id')!r} != {base}/")
+    if not txt(root, "title"):
+        problems.append("atom.xml: empty feed title")
+    self_links = [l for l in root.findall(NS + "link") if l.get("rel") == "self"]
+    if len(self_links) != 1 or self_links[0].get("href") != base + "/atom.xml":
+        problems.append("atom.xml: missing/incorrect rel=self link to /atom.xml")
+    if not RFC3339_RE.match(txt(root, "updated")):
+        problems.append(f"atom.xml: bad feed updated {txt(root, 'updated')!r}")
+
+    expected = {}
+    for f in html_files:
+        rel = "/" + os.path.relpath(f, ROOT).replace("\\", "/")
+        if rel == "/404.html":
+            continue
+        src = open(f, encoding="utf-8").read()
+        canon = re.search(r'<link rel="canonical" href="(.*?)">', src)
+        desc = re.search(r'<meta name="description" content="(.*?)">', src, re.S)
+        title = re.search(r"<title>(.*?)</title>", src, re.S)
+        if canon:
+            expected[canon.group(1)] = (
+                html.unescape(title.group(1)).strip() if title else "",
+                html.unescape(desc.group(1)).strip() if desc else "",
+            )
+
+    entries = root.findall(NS + "entry")
+    seen = set()
+    for e in entries:
+        eid = txt(e, "id")
+        if eid in seen:
+            problems.append(f"atom.xml: duplicate entry id {eid}")
+        seen.add(eid)
+        if eid not in expected:
+            problems.append(f"atom.xml: entry id not a content canonical -> {eid}")
+            continue
+        et, ed = expected[eid]
+        if txt(e, "title") != et:
+            problems.append(f"atom.xml: title drift for {eid}")
+        if txt(e, "summary") != ed:
+            problems.append(f"atom.xml: summary drift for {eid}")
+        hrefs = [l.get("href") for l in e.findall(NS + "link") if l.get("rel") == "alternate"]
+        if hrefs != [eid]:
+            problems.append(f"atom.xml: entry link {hrefs} != id {eid}")
+        if not RFC3339_RE.match(txt(e, "updated")):
+            problems.append(f"atom.xml: bad entry updated {txt(e, 'updated')!r} for {eid}")
+    missing = sorted(set(expected) - seen)
+    if missing:
+        problems.append(f"atom.xml: missing entries for {missing[:5]}")
+    return len(entries)
 
 
 def norm_text(s):
@@ -569,12 +642,13 @@ def main():
     check_currency_fallback(problems)
     check_policy_parity(problems)
     check_inventories(problems, html_files)
+    total_atom = check_atom(problems, html_files, host)
 
     print(f"pages={len(html_files)} ld_blocks={total_blocks} faq_questions={total_faq} "
           f"visible_faq_items={total_visible_faq} breadcrumb_pages={total_breadcrumbs} "
           f"breadcrumb_ld_pages={total_breadcrumb_ld} entity_pages={total_entities} "
           f"article_pages={total_articles} local_links={total_links} images={total_imgs} "
-          f"problems={len(problems)}")
+          f"atom_entries={total_atom} problems={len(problems)}")
     for item in problems:
         print("  ! " + item)
     return 1 if problems else 0

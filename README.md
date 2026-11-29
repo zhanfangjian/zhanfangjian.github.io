@@ -57,6 +57,14 @@ After any content change, regenerate `llms-full.txt` (the whole site as one plai
 python scripts/build-llms-full.py
 ```
 
+The Atom feed (`atom.xml`, one entry per content page, dates from Git) is built by:
+
+```
+python scripts/build-atom.py
+```
+
+It also idempotently inserts the `<link rel="alternate" type="application/atom+xml">` tag into every content page's head; `check-site.py` fails on any drift between the feed and the pages.
+
 ## Deployment
 
 The site is served by GitHub Pages from the `main` branch (root). Push to `origin/main` and Pages rebuilds automatically (about one minute). Set `"host"` in `config/site.json` before regenerating absolute URLs.

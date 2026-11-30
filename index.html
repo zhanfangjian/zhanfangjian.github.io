@@ -57,7 +57,9 @@
   ]
 }
 </script>
-</head>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-var-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-var-latin.woff2" crossorigin>
+    </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
@@ -99,7 +101,7 @@
         <picture>
           <source type="image/webp" srcset="/assets/img/hero-china.webp">
           <img src="/assets/img/hero-china.jpg" width="960" height="960"
-               alt="Dawn over the Li River in Guilin, karst peaks in morning mist" fetchpriority="high">
+               alt="Dawn over the Li River in Guilin, karst peaks in morning mist" fetchpriority="high" decoding="async">
         </picture>
       </figure>
     </div>

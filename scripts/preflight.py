@@ -36,7 +36,7 @@ def main():
     runtime = "--runtime" in args
     failures = []
 
-    builders = ["build-sitemap.py", "build-atom.py", "build-rss.py",
+    builders = ["build-perf.py", "build-sitemap.py", "build-atom.py", "build-rss.py",
                 "build-search-index.py", "build-llms-full.py"]
     rebuilt = True
     for b in builders:
@@ -51,6 +51,7 @@ def main():
         ("verify reproducible", [PY, "scripts/verify-reproducible.py"]),
         ("check-site", [PY, "scripts/check-site.py"]),
         ("check-contrast", [PY, "scripts/check-contrast.py"]),
+        ("check-perf-hints", [PY, "scripts/check-perf-hints.py"]),
     ]
     if runtime:
         steps += [

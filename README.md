@@ -61,8 +61,18 @@ Each sitemap entry's `lastmod` is that page's last Git commit date (falling back
 It further enforces generator freshness: the sitemap URL set must equal the page inventory and every `<lastmod>` must match that page's last Git commit date; `llms-full.txt` must contain every page title; and every atom/rss entry date must equal that page's Git commit date (feed-level `updated`/`lastBuildDate` = newest page). If it fails after an edit, rebuild with:
 
 ```
-python scripts/build-sitemap.py && python scripts/build-atom.py && python scripts/build-rss.py && python scripts/build-search-index.py && python scripts/build-llms-full.py
+python scripts/build-perf.py && python scripts/build-sitemap.py && python scripts/build-atom.py && python scripts/build-rss.py && python scripts/build-search-index.py && python scripts/build-llms-full.py
 ```
+
+Performance hints are applied to every page by:
+
+```
+python scripts/build-perf.py
+```
+
+It idempotently adds a font preload pair for the self-hosted variable fonts (`fraunces-var-latin.woff2`, `inter-var-latin.woff2` — the CSS already uses `font-display: swap`, preloading closes the blank-text window on first visit) and `decoding="async"` to every `<img>` that lacks it, keeping image decoding off the main thread. Re-running changes nothing once applied.
+
+The hints are gated: `check-perf-hints.py` (part of `preflight.py`) fails when any page is missing either font preload, any image lacks `decoding="async"`, or a `rel="preload"` target does not exist on disk.
 
 Confirm the generators are deterministic (a second full rebuild must reproduce every artifact byte-for-byte):
 

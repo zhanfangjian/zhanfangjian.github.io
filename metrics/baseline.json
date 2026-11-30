@@ -1,0 +1,71 @@
+{
+  "captured_at": "2026-11-30T02:17:15Z",
+  "host": "zhanfangjian.github.io",
+  "counts": {
+    "content_pages": 30,
+    "ttfb_ms_avg": 606,
+    "ttfb_ms_max": 1469,
+    "home_headers": {
+      "server": "GitHub.com",
+      "content-type": "text/html; charset=utf-8",
+      "last-modified": "Mon, 30 Nov 2026 02:02:12 GMT",
+      "etag": "\"6b0cd924-3f79\"",
+      "cache-control": "max-age=600",
+      "age": "17",
+      "x-cache": "HIT"
+    }
+  },
+  "checks": [
+    {
+      "name": "sitemap URLs all HTTP 200",
+      "ok": true,
+      "detail": "30 urls; failures: none"
+    },
+    {
+      "name": "homepage 200",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "homepage SearchAction JSON-LD present",
+      "ok": true,
+      "detail": "regex match on live HTML"
+    },
+    {
+      "name": "robots.txt advertises sitemap",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "live sitemap matches local inventory",
+      "ok": true,
+      "detail": "live=30 local=30"
+    },
+    {
+      "name": "atom.xml carries full inventory",
+      "ok": true,
+      "detail": "status=200 entries=30 expected=30"
+    },
+    {
+      "name": "rss.xml carries full inventory",
+      "ok": true,
+      "detail": "status=200 entries=30 expected=30"
+    },
+    {
+      "name": "search page serves",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "search index serves full inventory",
+      "ok": true,
+      "detail": "status=200 pages=30 expected=30"
+    },
+    {
+      "name": "TLS certificate retrievable",
+      "ok": true,
+      "detail": "notAfter=Dec 29 23:44:45 2026 GMT"
+    }
+  ],
+  "failed": 0
+}

@@ -50,6 +50,13 @@
     <summary>How China Arrival Guide verifies entry policy information: source hierarchy, verification workflow, visible last-verified dates, and a public change log.</summary>
   </entry>
   <entry>
+    <title>China Travel Budget Guide: Daily Costs by City and Style</title>
+    <id>https://zhanfangjian.github.io/guides/trip-budget/</id>
+    <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/guides/trip-budget/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Indicative daily budgets for China by travel style and city tier, where the money goes, payment tips and a sample one-week planning envelope.</summary>
+  </entry>
+  <entry>
     <title>China 240-Hour Visa-Free Transit: Rules &amp; List | China Arrival Guide</title>
     <id>https://zhanfangjian.github.io/guides/transit-visa/</id>
     <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/guides/transit-visa/"/>
@@ -111,6 +118,13 @@
     <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/guides/esim-and-connectivity/"/>
     <updated>2026-11-30T00:00:00Z</updated>
     <summary>Connectivity options for foreign visitors: local SIM with a passport, travel eSIM before departure, roaming and verification-code pitfalls. Last verified 2026-11-26.</summary>
+  </entry>
+  <entry>
+    <title>China Visa Application Guide: Types, Documents and Process</title>
+    <id>https://zhanfangjian.github.io/guides/china-visa-application/</id>
+    <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/guides/china-visa-application/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>How to apply for a Chinese tourist visa from abroad: visa categories, the core documents, the application flow, refusal risks, and what fees and timing depend on.</summary>
   </entry>
   <entry>
     <title>Best Time to Visit China: Seasons &amp; Crowds | China Arrival Guide</title>
@@ -216,19 +230,5 @@
     <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/"/>
     <updated>2026-11-30T00:00:00Z</updated>
     <summary>Source-linked guides to China's entry rules and practical travel: visa-free eligibility, payments, connectivity, transport and accommodation, kept current.</summary>
-  </entry>
-  <entry>
-    <title>China Travel Budget Guide: Daily Costs by City and Style</title>
-    <id>https://zhanfangjian.github.io/guides/trip-budget/</id>
-    <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/guides/trip-budget/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Indicative daily budgets for China by travel style and city tier, where the money goes, payment tips and a sample one-week planning envelope.</summary>
-  </entry>
-  <entry>
-    <title>China Visa Application Guide: Types, Documents and Process</title>
-    <id>https://zhanfangjian.github.io/guides/china-visa-application/</id>
-    <link rel="alternate" type="text/html" href="https://zhanfangjian.github.io/guides/china-visa-application/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>How to apply for a Chinese tourist visa from abroad: visa categories, the core documents, the application flow, refusal risks, and what fees and timing depend on.</summary>
   </entry>
 </feed>

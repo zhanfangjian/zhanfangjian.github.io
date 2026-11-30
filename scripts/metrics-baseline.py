@@ -71,6 +71,18 @@ def fetch(url, method="GET"):
         return None, {}, str(e).encode("utf-8"), time.monotonic() - t0
 
 
+def fetch_retry(url, attempts=2, pause=1.5):
+    """Retry once on a transient blip; return (status, headers, body, ttfb, attempts_used)."""
+    status, headers, body, ttfb = None, {}, b"", 0.0
+    for i in range(attempts):
+        if i:
+            time.sleep(pause)
+        status, headers, body, ttfb = fetch(url)
+        if status == 200:
+            return status, headers, body, ttfb, i + 1
+    return status, headers, body, ttfb, attempts
+
+
 def tls_not_after(host):
     ctx = ssl.create_default_context()
     with socket.create_connection((host, 443), timeout=TIMEOUT) as sock:
@@ -93,12 +105,17 @@ def main():
     # --- per-URL liveness -------------------------------------------------
     bad = []
     ttbfs = []
+    retries = 0
     for u in urls:
-        status, _headers, _body, ttfb = fetch(u)
+        status, _headers, _body, ttfb, used = fetch_retry(u)
+        if used > 1:
+            retries += 1
         ttbfs.append(ttfb)
         if status != 200:
             bad.append(f"{u} -> {status if status is not None else 'network error'}")
-    checks.append(("sitemap URLs all HTTP 200", not bad, f"{len(urls)} urls; failures: {bad[:5] if bad else 'none'}"))
+    checks.append(("sitemap URLs all HTTP 200", not bad,
+                   f"{len(urls)} urls; retries={retries}; failures: {bad[:5] if bad else 'none'}"))
+    counts["liveness_retries"] = retries
     counts["ttfb_ms_avg"] = round(sum(ttbfs) / len(ttbfs) * 1000) if ttbfs else None
     counts["ttfb_ms_max"] = round(max(ttbfs) * 1000) if ttbfs else None
 

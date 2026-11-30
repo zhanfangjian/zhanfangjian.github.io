@@ -11,6 +11,7 @@
 ## Entry rules
 
 - [240-hour visa-free transit](/guides/transit-visa/): who qualifies, the four conditions, the 57-country list, 65 open ports and the 24-province scope.
+- [China visa application](/guides/china-visa-application/): visa categories at a glance, the core document set, the step-by-step application flow, and common refusal reasons.
 - [Hainan 30-day visa-free](/guides/hainan-visa-free/): the Hainan waiver scheme and its activity limits.
 - [Accommodation registration](/guides/accommodation-registration/): what hotels register, what travellers must do, and the rules that apply to private stays.
 - [Visa checker](/tools/visa-checker/): an interactive first-pass check of entry eligibility by nationality, purpose and route.
@@ -25,6 +26,7 @@
 - [Departure tax refund](/guides/tax-refund/): thresholds, rates, the process and common mistakes, with an indicative calculator.
 - [Tipping and etiquette](/guides/tipping-and-etiquette/): what is expected, what is not, and practical manners.
 - [Best time to visit](/guides/best-time-to-visit/): seasonal trade-offs across the main regions.
+- [Trip budget](/guides/trip-budget/): indicative daily costs by travel style and city tier, payment tips and a sample one-week planning envelope.
 - [The Great Wall](/guides/great-wall/): sections near Beijing, how to choose one and how to get there.
 
 ## Reference tools

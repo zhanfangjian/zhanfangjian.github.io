@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 30 pages of https://zhanfangjian.github.io, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://zhanfangjian.github.io/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 32 pages of https://zhanfangjian.github.io, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://zhanfangjian.github.io/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -21,6 +21,7 @@ This file is the plain-text edition of all 30 pages of https://zhanfangjian.gith
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://zhanfangjian.github.io/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://zhanfangjian.github.io/guides/arriving-at-airports/)
 - [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://zhanfangjian.github.io/guides/best-time-to-visit/)
+- [China Visa Application Guide: Types, Documents and Process](https://zhanfangjian.github.io/guides/china-visa-application/)
 - [Getting Connected in China: SIM, eSIM and Data | China Arrival Guide](https://zhanfangjian.github.io/guides/esim-and-connectivity/)
 - [Getting Around China: Trains, Metro, Taxis | China Arrival Guide](https://zhanfangjian.github.io/guides/getting-around/)
 - [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://zhanfangjian.github.io/guides/great-wall/)
@@ -30,6 +31,7 @@ This file is the plain-text edition of all 30 pages of https://zhanfangjian.gith
 - [China Departure Tax Refund: Rules and Rates | China Arrival Guide](https://zhanfangjian.github.io/guides/tax-refund/)
 - [Tipping and Everyday Etiquette in China | China Arrival Guide](https://zhanfangjian.github.io/guides/tipping-and-etiquette/)
 - [China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide](https://zhanfangjian.github.io/guides/transit-visa/)
+- [China Travel Budget Guide: Daily Costs by City and Style](https://zhanfangjian.github.io/guides/trip-budget/)
 - [Methodology, sources and change log | China Arrival Guide](https://zhanfangjian.github.io/methodology/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://zhanfangjian.github.io/policy-log/)
 - [Search | China Arrival Guide](https://zhanfangjian.github.io/search/)
@@ -950,6 +952,12 @@ All guides verified 2026-11-26
 
 The full country list, onward-ticket requirement, permitted provinces and how transit differs from the 30-day unilateral waiver.
 ](https://zhanfangjian.github.io/guides/transit-visa/)[
+- Entry rules
+
+### Applying for a Chinese visa
+
+Visa categories at a glance, the core document set, the step-by-step application flow, fees and timing caveats, and the refusals that trip people up.
+](https://zhanfangjian.github.io/guides/china-visa-application/)[
 - Money
 
 ### Paying in China
@@ -1016,6 +1024,12 @@ Where tipping applies, table manners, chopstick basics and temple courtesy — c
 
 Season by season: weather strengths, summer heat and typhoon exposure, winter budgets, and how holiday weeks hit crowds and prices.
 ](https://zhanfangjian.github.io/guides/best-time-to-visit/)[
+- Planning
+
+### Budgeting a China trip
+
+Indicative daily costs by travel style and city tier, where the money goes, payment tips and a sample one-week planning envelope.
+](https://zhanfangjian.github.io/guides/trip-budget/)[
 - Destinations
 
 ### City starter guides
@@ -1249,6 +1263,124 @@ If you can, yes. National Day in early October and the Lunar New Year period pro
 **How hot is China in summer, and is it stormy?**
 
 Southern and central cities can be very hot and humid from June to August, while the southeast coast carries typhoon risk mainly from July to September. Summer is nevertheless the prime season for high-altitude regions such as Yunnan and Qinghai and for the far northeast.
+
+## China Visa Application Guide: Types, Documents and Process
+
+URL: https://zhanfangjian.github.io/guides/china-visa-application/
+
+# Applying for a Chinese visa
+
+Most nationalities can enter China visa-free under the right scheme — but when none fits, this is the application path: which category covers your trip, what goes in the file, and how the process runs.
+
+Checked against official sources 2026-11-30
+- Apply through your Chinese embassy or consulate
+- Fees and timing set per application
+
+## First: check whether you need one
+
+China's visa-free arrangements cover many passports for ordinary tourism — the unilateral 30-day waiver, Hainan's own scheme, and the 240-hour transit. If any of them matches your nationality and route, no visa application is needed. Start with the [visa checker](https://zhanfangjian.github.io/tools/visa-checker/), then read the matching scheme page:
+
+- [240-hour visa-free transit](https://zhanfangjian.github.io/guides/transit-visa/) — passing through China en route elsewhere.
+
+- [Hainan 30-day visa-free](https://zhanfangjian.github.io/guides/hainan-visa-free/) — trips confined to the island.
+
+When none applies — wrong nationality, longer stay, work or study, or a purpose the waivers exclude — you apply for a visa before travel.
+
+## Visa categories at a glance
+
+Chinese visas carry a letter code matching the main purpose. The common ones travellers encounter (the issuing authority interprets them case by case):
+
+| Code | Purpose | Typical supporting material
+
+| L | Tourism, family visits, other personal matters | Itinerary and accommodation bookings; invitation letter if visiting family
+
+| M | Commercial and trade activity | Invitation from a Chinese business or trade fair
+
+| F | Exchanges, visits, research, lectures (non-commercial) | Invitation from a Chinese host organisation
+
+| X2 | Short-term study (within 180 days) | Admission notice and enrolment proof from the school
+
+| Q2 | Short-term family reunion with relatives in China | Invitation from the relative plus relationship evidence
+
+| S2 | Private affairs such as accompanying family or estate matters | Invitation and documents specific to the affair
+
+| C | Crew members on international transport | Employer letter and crew certificate
+
+| G | Pure transit through China | Onward ticket within the permitted window
+
+Work (Z), long-term study (X1), journalism (J) and settlement (D) sit outside casual tourism and pull in separate permit steps — handle those through the mission and your employer or school.
+
+## The core document set
+
+Requirements differ by nationality, mission and individual circumstances; treat this as the standard backbone that most tourist (L) applications share, then verify the list published by the mission handling your case:
+
+- Passport valid beyond the intended stay — most missions ask for several months of remaining validity plus blank visa pages.
+
+- Completed online application form — filled truthfully and consistently; the same answers appear in every document you submit.
+
+- A recent passport photo meeting the stated size and background rules.
+
+- Round-trip or onward flight itinerary and hotel bookings, or a verified invitation letter from a Chinese host where the scheme uses one.
+
+- Proof you can fund the trip — bank statements, employment or business registration, or sponsor documents if a host supports you.
+
+- Purpose-specific papers where relevant: admission letter for study, business invitation for M/F, family documents for Q2.
+
+- Previous Chinese visas or travel history if you hold or held them; expired or refused visas usually need declaration.
+
+## How the process runs
+
+- Complete the online form on the system the mission designates, print the confirmation, and keep the reference number.
+
+- Book an appointment where the mission or its visa centre requires one — some accept walk-ins or mail-in applications.
+
+- Attend to lodge the file. Fingerprints are commonly captured for first-time applicants; children and certain age groups may be exempt.
+
+- Pay the fee and collect the receipt; payment methods vary by location.
+
+- Collect the passport on the stated date or track the status through the centre.
+
+## Fees and processing time
+
+Both depend on your nationality, single versus multiple entry, service speed (regular, express) and where you apply. Missions publish their own schedules — never budget from a figure quoted by another traveller. Allow buffer in both directions: a straightforward file still takes several working days in normal periods, and peak seasons stretch appointment slots first.
+
+## Why applications fail
+
+- Inconsistent information between form, passport, bookings and invitation letters.
+
+- Unconvincing itinerary or funding — dates that clash, funds that don't match the plan, or unclear purpose.
+
+- Incomplete or substituted documents, including photos outside spec or invitations that can't be verified.
+
+- Undeclared history — earlier refusals, overstays or visa cancellations surface in checks.
+
+- Eligibility limits — nationality, region of application or purpose the officer cannot fit into a tourist category.
+
+Refusal decisions rest with the consular officer; there is usually no appeal, only a corrected re-application.
+
+This guide is a planning aid, not immigration advice. Rules, forms and fees change, and each mission applies them individually. Confirm everything against the National Immigration Administration, the Chinese mission covering your country, and the China Consular Affairs service site before you submit.
+
+## Sources
+
+- [National Immigration Administration](https://www.nia.gov.cn/) — visa policy publications and updates.
+
+- [China Consular Affairs (Chinese MFA)](https://cs.mfa.gov.cn/) — visa guides, forms and notice board.
+
+Common questions
+
+## Questions visitors ask
+
+**Do I need a visa if my country has a visa-free arrangement with China?**
+
+If your passport matches an applicable scheme and you meet its conditions, no visa is needed — check the schemes against your nationality and route with the visa checker. Even then, entry carries limits such as maximum stay and activity scope, and the border officer makes the final decision.
+
+**Can I extend my visa after arriving in China?**
+
+Visitor visas are intended for the stay they were issued for. Extensions, where available, must be requested before expiry at the local exit-entry administration and approval is not guaranteed — overstaying draws penalties. Confirm the current rules with the handling office.
+
+**How far in advance should I apply?**
+
+Allow several weeks for most destinations, more in peak season, to absorb form corrections, extra documents and appointment queues. The exact processing window is set by the mission or centre handling your file.
 
 ## Getting Connected in China: SIM, eSIM and Data | China Arrival Guide
 
@@ -1910,6 +2042,92 @@ No visa is required for eligible nationalities, but you must satisfy the conditi
 **Is the 240-hour transit the same as unilateral visa-free entry?**
 
 No. The unilateral visa-free scheme covers 50 countries for stays up to 30 days and does not require an onward ticket to a third country. The 240-hour transit covers 57 countries, requires transit to a third country or region, and limits the stay to 10 days. Some nationalities appear on both lists.
+
+## China Travel Budget Guide: Daily Costs by City and Style
+
+URL: https://zhanfangjian.github.io/guides/trip-budget/
+
+# Budgeting a China trip
+
+What a day in China realistically costs by travel style and city, where the money goes, and how to plan a week without over- or under-estimating.
+
+Editorial planning ranges — 2026-11-30
+- Excludes international flights
+- Verify current prices before booking
+
+## Read the numbers this way
+
+The figures on this page are planning estimates drawn from how the country's transport, hotel and food markets generally price, not quotes from any official rate card. They exist so you can shape a trip; the actual price of your specific dates, city and booking channel will differ. Treat every number here as a direction, and confirm what your route really costs before you commit.
+
+## Daily budget bands
+
+Per person, per day, excluding international flights and one-off costs such as long-distance rail passes bought separately:
+
+| Style | Planning range (CNY/day) | What it buys
+
+| Shoestring | roughly 300–500 | Hostel dorms or budget chains, street food and local restaurants, metro and buses, free or low-cost sights
+
+| Mid-range | roughly 500–900 | Comfortable three-to-four-star hotel, mixed restaurant meals, the occasional taxi or ride-hail, paid landmark tickets
+
+| Comfort | roughly 900–1,500 and up | High-end hotels, Western or fine-dining meals, private transfers and guided experiences
+
+Two people sharing a room usually land below the per-person sum because lodging is the main fixed cost. Peak weeks — Chinese New Year, Golden Week, summer holidays — stretch both ends of every band.
+
+## Where the money goes
+
+- Lodging. The largest lever. Big cities command big premiums; the same room class drops sharply one tier down.
+
+- Intercity transport. High-speed rail second class is priced consistently and is often cheaper than flying once airport time counts; see [getting around](https://zhanfangjian.github.io/guides/getting-around/).
+
+- Food. Local breakfasts, noodle shops and canteen-style lunches anchor the budget end; hotel breakfasts and imported menus anchor the other.
+
+- Attractions and tickets. Major landmarks charge admission, some require timed online booking; many museums, parks and temple grounds are free or cheap.
+
+- Connectivity and incidentals. A travel eSIM or local SIM is a minor line item with outsized convenience — see [connectivity](https://zhanfangjian.github.io/guides/esim-and-connectivity/).
+
+## City tiers at a glance
+
+The nine [starter-guide cities](https://zhanfangjian.github.io/destinations/) are useful anchors for pricing:
+
+| Tier | Cities | Budget note
+
+| Top tier | Beijing, Shanghai, Guangzhou | Highest hotel and dining costs; world-class sights with world-class ticket queues
+
+| Major hubs | Chengdu, Xi'an, Hangzhou, Chongqing, Suzhou | Comfortable mid-range value; famous attractions with modest local living costs
+
+| Scenic base | Guilin & Yangshuo | Lower room and meal costs, activity-based spending on river and countryside tours
+
+## A sample week, planned not promised
+
+For two travellers at the mid-range band — say four nights in one major city, two in a smaller base, mixing high-speed rail with local metro — a workable envelope runs from roughly six to ten thousand yuan all-in for accommodation, internal transport, meals, tickets and connectivity, excluding flights to and from home. Shift one level down and hostels plus local eateries can pull a couple below half that.
+
+## Ways to keep costs sane
+
+- Book rail and key attractions ahead. Timed-entry sites reward early booking and punish gate-side improvisation.
+
+- Eat where the queues are local. Meal costs fall sharply away from hotel strips.
+
+- Use mobile wallets with the right link. A correctly linked overseas card avoids repeated ATM trips and their per-withdrawal limits — see [paying in China](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+- Time around the holiday calendar. Even a few days either side of peak weeks changes airfare and hotel rates far more than any discount code.
+
+These are planning ranges, not prices you can quote. Seasonality, exchange-rate moves and local events shift everything. Confirm your actual route costs against booking channels and the relevant guides before finalising a budget.
+
+Common questions
+
+## Questions visitors ask
+
+**Is China an expensive destination?**
+
+It depends on where you go and how you travel. Intercity rail and mid-range hotels are strong value in most cities, while top-tier hotel rooms, Western dining and flagship attractions in Beijing or Shanghai reach developed-market prices. Most visitors settle in the middle band.
+
+**Do I need to carry much cash?**
+
+No — mobile wallets cover most daily spending once an overseas card is linked. Still carry some RMB as backup for small vendors, some taxis and rural stops, and size that buffer against the payment guide's withdrawal limits.
+
+**How much should I set aside for a one-week trip?**
+
+A common planning envelope for two mid-range travellers runs from roughly six to ten thousand yuan including accommodation and internal transport, excluding international flights. Hostels and local meals can cut it substantially; comfort hotels and domestic flights push it up.
 
 ## Methodology, sources and change log | China Arrival Guide
 

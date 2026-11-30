@@ -866,6 +866,30 @@ def check_focus_styles(problems):
         problems.append("site.css: .skip-link has no :focus state")
 
 
+def check_search_action(problems, host):
+    """Homepage JSON-LD must advertise a SearchAction pointing at the site's own
+    /search/?q= endpoint, so the on-device search box is machine-discoverable."""
+    path = os.path.join(ROOT, "index.html")
+    if not os.path.exists(path):
+        problems.append("index.html: missing")
+        return
+    src = open(path, encoding="utf-8").read()
+    for block in LD_RE.findall(src):
+        try:
+            data = json.loads(block)
+        except Exception:
+            continue
+        if isinstance(data, dict) and data.get("@type") == "WebSite":
+            pa = data.get("potentialAction") or {}
+            tgt_el = pa.get("target")
+            tgt = str(tgt_el.get("urlTemplate") or "") if isinstance(tgt_el, dict) else ""
+            want = "https://" + host + "/search/?q={search_term_string}"
+            if pa.get("@type") != "SearchAction" or tgt != want:
+                problems.append(f"index: WebSite SearchAction urlTemplate {tgt!r} != {want!r}")
+            return
+    problems.append("index: no WebSite JSON-LD with SearchAction")
+
+
 def check_links(problems, html_files, host):
     """Every internal <a href> must resolve to a real file; same-page anchors
     must have a matching id. External mailto/tel/http links are skipped."""
@@ -1199,6 +1223,7 @@ def main():
 
     check_currency_fallback(problems)
     check_config(problems, cfg)
+    check_search_action(problems, host)
     check_media(problems, html_files)
     check_focus_styles(problems)
     check_policy_parity(problems)

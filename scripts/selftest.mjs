@@ -500,6 +500,21 @@ try {
   const xssProbe = JSON.parse(await ev(`JSON.stringify({ xss: !!window.__xss, tags: document.querySelectorAll('#results img, #results b').length })`));
   check('search: markup query cannot inject nodes', !xssProbe.xss && xssProbe.tags === 0, JSON.stringify(xssProbe));
 
+  // ---------------- shareable search URLs ----------------
+  await nav('/search/?q=visa', 2500);
+  const urlQ = JSON.parse(await ev(`JSON.stringify({
+    v: document.getElementById('q').value,
+    n: document.querySelectorAll('#results a.result-link').length,
+    status: (document.getElementById('search-status').textContent || '').trim(),
+    url: location.search
+  })`));
+  check('search: ?q= prefills the box and renders results',
+    urlQ.v === 'visa' && urlQ.n > 0 && /found/.test(urlQ.status), JSON.stringify(urlQ));
+  const submitUrl = JSON.parse(await ev(`(function(){ document.getElementById('q').value='hainan'; document.querySelector('#search-form button[type=submit]').click(); return JSON.stringify({url: location.search}); })()`));
+  await sleep(300);
+  check('search: submitting updates the URL to a shareable ?q=',
+    /[?&]q=hainan/.test(submitUrl.url), JSON.stringify(submitUrl));
+
   // ---------------- rss feed ----------------
   const rssHead = await ev(`!!document.querySelector('link[type="application/rss+xml"]')`);
   check('rss: page head advertises the feed', rssHead === true);

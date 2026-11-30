@@ -19,6 +19,18 @@
   var failed = false;
   var timer = null;
 
+  function readQuery() {
+    try { return new URLSearchParams(window.location.search).get("q") || ""; } catch (e) { return ""; }
+  }
+
+  function syncUrl(q) {
+    try {
+      var url = new URL(window.location.href);
+      if (q) url.searchParams.set("q", q); else url.searchParams.delete("q");
+      window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+    } catch (e) {}
+  }
+
   function words(q) {
     return String(q).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
   }
@@ -72,6 +84,8 @@
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (data) {
       pages = (data && data.pages) || [];
+      input.value = readQuery();
+      syncUrl(input.value.trim());
       run();
     })
     .catch(function () {
@@ -81,6 +95,7 @@
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+    syncUrl(input.value.trim());
     if (pages) render(words(input.value));
   });
   input.addEventListener("input", function () {

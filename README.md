@@ -123,7 +123,7 @@ curl -s -o /dev/null -w '%{http_code}\n' \
 
 ## Deployment
 
-The site is served by **Cloudflare Pages** via direct upload (no git build step). `python ../cf-deploy.py rest china-arrival-guide` stages the page tree (excluding `.git`, scripts, tooling and everything except `config/site.json`), zips it and POSTs it to the Cloudflare API (`POST /accounts/{id}/pages/projects/{name}/deployments`); it needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` environment variables (`Pages:Edit` + `Account:Read`). The live URL is `https://china-arrival-guide.pages.dev/`. Set `"host"` in `config/site.json` before regenerating absolute URLs.
+The site is served by **Cloudflare Pages** via direct upload (no git build step). `python ../cf-deploy.py rest china-arrival-guide` stages the page tree (excluding `.git`, scripts, tooling and everything except `config/site.json`), hashes every asset with BLAKE3, uploads them through the Cloudflare assets API (`GET .../upload-token` → `/pages/assets/upload`) and creates the deployment from the resulting manifest (`POST /accounts/{id}/pages/projects/{name}/deployments`); it needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` environment variables (`Pages:Edit` + `Account:Read`). The live URL is `https://china-arrival-guide.pages.dev/`. Set `"host"` in `config/site.json` before regenerating absolute URLs.
 
 The whole local gate suite can run in one command (rebuild all generators → byte-reproducibility check → `check-site.py` → `check-contrast.py`; add `--runtime` to also run the interactive test and page scan):
 

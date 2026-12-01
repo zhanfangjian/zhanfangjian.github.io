@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zhanfangjian.github.io/sitemap.xml
+Sitemap: https://china-arrival-guide.pages.dev/sitemap.xml

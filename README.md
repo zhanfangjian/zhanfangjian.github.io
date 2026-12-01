@@ -117,13 +117,13 @@ key — `check-site.py` verifies both. To ping Bing/Yandex after a release:
 ```
 curl -s -o /dev/null -w '%{http_code}\n' \
   -X POST -H 'Content-Type: application/json;charset=UTF-8' \
-  -d '{"host":"zhanfangjian.github.io","key":"a28384c1faaf1f98120d554d","urlList":["https://zhanfangjian.github.io/"]}' \
+  -d '{"host":"china-arrival-guide.pages.dev","key":"a28384c1faaf1f98120d554d","urlList":["https://china-arrival-guide.pages.dev/"]}' \
   https://api.indexnow.org/indexnow      # 202 = accepted; the old form-encoded body now returns 415
 ```
 
 ## Deployment
 
-The site is served by GitHub Pages from the `main` branch (root). Push to `origin/main` and Pages rebuilds automatically (about one minute). Set `"host"` in `config/site.json` before regenerating absolute URLs.
+The site is served by **Cloudflare Pages** via direct upload (no git build step). `python ../cf-deploy.py deploy china-arrival-guide` stages the page tree (excluding `.git`, scripts, tooling and everything except `config/site.json`) and uploads it with `wrangler pages deploy`; it needs the `CLOUDFLARE_API_TOKEN` environment variable (`Pages:Edit` + `Account:Read`). The live URL is `https://china-arrival-guide.pages.dev/`. Set `"host"` in `config/site.json` before regenerating absolute URLs.
 
 The whole local gate suite can run in one command (rebuild all generators → byte-reproducibility check → `check-site.py` → `check-contrast.py`; add `--runtime` to also run the interactive test and page scan):
 

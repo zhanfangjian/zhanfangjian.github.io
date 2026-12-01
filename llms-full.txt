@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 32 pages of https://zhanfangjian.github.io, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://zhanfangjian.github.io/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 35 pages of https://zhanfangjian.github.io, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://zhanfangjian.github.io/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -22,15 +22,18 @@ This file is the plain-text edition of all 32 pages of https://zhanfangjian.gith
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://zhanfangjian.github.io/guides/arriving-at-airports/)
 - [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://zhanfangjian.github.io/guides/best-time-to-visit/)
 - [China Visa Application Guide: Types, Documents and Process](https://zhanfangjian.github.io/guides/china-visa-application/)
+- [Travelling in China with Children: Practical Planning Notes](https://zhanfangjian.github.io/guides/china-with-kids/)
 - [Getting Connected in China: SIM, eSIM and Data | China Arrival Guide](https://zhanfangjian.github.io/guides/esim-and-connectivity/)
 - [Getting Around China: Trains, Metro, Taxis | China Arrival Guide](https://zhanfangjian.github.io/guides/getting-around/)
 - [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://zhanfangjian.github.io/guides/great-wall/)
 - [Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide](https://zhanfangjian.github.io/guides/hainan-visa-free/)
 - [Language and Translation in China: Apps & VPN | China Arrival Guide](https://zhanfangjian.github.io/guides/language-and-translation/)
 - [Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide](https://zhanfangjian.github.io/guides/pay-in-china/)
+- [Staying Safe in China: Scams and Emergency Numbers](https://zhanfangjian.github.io/guides/staying-safe/)
 - [China Departure Tax Refund: Rules and Rates | China Arrival Guide](https://zhanfangjian.github.io/guides/tax-refund/)
 - [Tipping and Everyday Etiquette in China | China Arrival Guide](https://zhanfangjian.github.io/guides/tipping-and-etiquette/)
 - [China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide](https://zhanfangjian.github.io/guides/transit-visa/)
+- [Travel Insurance for China: What to Check Before You Buy](https://zhanfangjian.github.io/guides/travel-insurance/)
 - [China Travel Budget Guide: Daily Costs by City and Style](https://zhanfangjian.github.io/guides/trip-budget/)
 - [Methodology, sources and change log | China Arrival Guide](https://zhanfangjian.github.io/methodology/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://zhanfangjian.github.io/policy-log/)
@@ -1030,6 +1033,24 @@ Season by season: weather strengths, summer heat and typhoon exposure, winter bu
 
 Indicative daily costs by travel style and city tier, where the money goes, payment tips and a sample one-week planning envelope.
 ](https://zhanfangjian.github.io/guides/trip-budget/)[
+- Safety
+
+### Staying safe in China
+
+Visitor-facing scams and how to defuse them, the emergency numbers worth saving, document habits, and what consulates can do.
+](https://zhanfangjian.github.io/guides/staying-safe/)[
+- Money
+
+### Travel insurance for China
+
+The clauses that actually matter — medical limits, evacuation, exclusions, direct billing — plus the paperwork that keeps a claim painless.
+](https://zhanfangjian.github.io/guides/travel-insurance/)[
+- Family
+
+### Travelling with children
+
+Documents and child tickets, prams on rail and metro, realistic pacing, food and water basics, and where family logistics work well.
+](https://zhanfangjian.github.io/guides/china-with-kids/)[
 - Destinations
 
 ### City starter guides
@@ -1381,6 +1402,66 @@ Visitor visas are intended for the stay they were issued for. Extensions, where 
 **How far in advance should I apply?**
 
 Allow several weeks for most destinations, more in peak season, to absorb form corrections, extra documents and appointment queues. The exact processing window is set by the mission or centre handling your file.
+
+## Travelling in China with Children: Practical Planning Notes
+
+URL: https://zhanfangjian.github.io/guides/china-with-kids/
+
+# Travelling in China with children
+
+Chinese cities welcome families warmly; the logistics just need a little more planning. Notes on documents, transport, pacing and food so the trip stays easy.
+
+Planning notes — 2026-11-30
+- Ticket rules move — verify at official channels
+- Not medical advice
+
+## Documents and tickets
+
+Each child travels on their own passport and needs the same entry permission as the adults — a matching visa-free scheme or a visa in their name. On transport and at attractions, child concession rules exist but have changed over time and differ between rail, airlines and venues; check the current standard on the official ticketing channel for each operator rather than trusting a number quoted online. Keep each child's documents together with yours, since checks happen per person.
+
+## Getting around with a pram
+
+- Rail. Stations have lifts between concourse and platform; arrive early and ask staff for the accessible route rather than negotiating escalators alone.
+
+- Metro. Wide gates admit folded prams; older lines mean more stairs, so plan elevator stops in advance using the station maps.
+
+- Ride-hailing. Request a larger vehicle when travelling with luggage and a pram, and confirm car-seat policy with the driver.
+
+- Taxis. Boot space varies widely; fold the pram before hailing to avoid a refusal at the kerb.
+
+## Pacing and downtime
+
+Plan one anchor activity per day rather than a packed list: major landmarks involve long walks and queues that exhaust children faster than adults expect. Build in a quiet afternoon block at the hotel or a park, and treat the famous sights as morning energy spends. Restaurants with private rooms suit noisy family meals better than crowded open halls.
+
+## Food, water and hygiene
+
+Favour freshly cooked, served-hot food at busy stalls; choose bottled or boiled water only, and carry familiar snacks for picky days. Hand gel earns its place in the bag. For anything specific — vaccines, medication, dietary restrictions — have a travel-health appointment before departure, since this page cannot advise on individual medical questions.
+
+## Etiquette and comfort
+
+Families with children attract friendly attention, including comments and photographs from strangers. A polite nod and a request not to photograph usually ends it. Public facilities improve year by year: parent rooms appear in major malls and transport hubs, while smaller cities may have less provision, so scout the nearest facility when you arrive somewhere new.
+
+## Where family travel works well
+
+The [starter-guide cities](https://zhanfangjian.github.io/destinations/) are realistic anchors because their international hospitals, metro systems and family hotels make the logistics simple — Beijing and Shanghai for infrastructure, Chengdu and Hangzhou for a gentler pace, Guilin for a slower outdoor rhythm.
+
+Rules quoted here change; this page gives orientation, not guarantees. Verify ticket, visa and facility rules through the official channels for each operator, and take health questions to a qualified clinician.
+
+Common questions
+
+## Questions visitors ask
+
+**Do children need their own visa for China?**
+
+Children need the same entry permission as the accompanying adult: visa-free schemes apply per passport, and otherwise each child needs a visa application in their own name with their own documents. Check the visa checker for your nationality and confirm the age rules with the mission before booking flights.
+
+**Can I take a pram on high-speed rail and the metro?**
+
+Yes in most cases: stations provide lifts or staff assistance between platforms and trains, and metros allow folded prams, though older lines have more stairs. Travel off-peak, use the wide gates, and ask station staff for the lift rather than carrying a loaded pram onto an escalator.
+
+**Is Chinese street food safe for children?**
+
+Children are more sensitive to unfamiliar food and water, so favour freshly cooked, served-hot dishes at busy stalls, drink bottled or boiled water only, and carry familiar snacks for days when nothing looks appealing. A travel health appointment before departure settles the personal questions.
 
 ## Getting Connected in China: SIM, eSIM and Data | China Arrival Guide
 
@@ -1806,6 +1887,86 @@ Yes, carry some RMB as backup. ATMs with international network logos dispense ca
 
 Selected Alipay+ partner wallets from other markets can scan mainland Alipay codes directly without downloading anything new. Availability varies by wallet; check the partner list in your wallet app.
 
+## Staying Safe in China: Scams and Emergency Numbers
+
+URL: https://zhanfangjian.github.io/guides/staying-safe/
+
+# Staying safe in China
+
+The honest version: everyday China is calm, but visitor-facing cons are real. Here is what to recognise, what habits lower your risk, and which numbers to save.
+
+Checked against official sources 2026-11-30
+- Emergency numbers saved before arrival
+- Not legal advice — officials decide
+
+## The honest headline
+
+Most visitors experience China as orderly and quiet at street level, with police present in transport hubs and public spaces. The safety issues that actually reach tourists are theft in crowds and scams aimed at newcomers, not random violence. Prepare for those two, and the rest of the trip tends to look after itself.
+
+## Cons that target visitors
+
+- The tea-house trap. A friendly local invites you to a tea tasting that turns into a large bill presented as already rung up. Decline invitations from strangers in tourist zones, and check prices before sitting down anywhere.
+
+- The art students. Someone approaches with talk of an exhibition, steers you to a gallery and pressures you into buying prints. It is a sales pitch, not friendship — a short refusal ends it.
+
+- Friendly venue invitations. An invitation to a private club, karaoke room or bar that arrives with friends you just met often ends in a wildly inflated bill and pressure to pay.
+
+- Fake police approaches. Plain-clothes offenders may flash a badge and ask to see your passport or wallet. Real officers do not collect money on the spot. Ask for identification and offer to go to a police station instead.
+
+- Distraction theft. A commotion, a spilled drink or a stranger asking for help with a map while an accomplice lifts a bag. Keep bags zipped and in front in crowds.
+
+## Habits that lower your risk
+
+- Split your documents. Carry a photocopy daily, keep the passport itself in the hotel safe when you do not need it, and store digital scans offline.
+
+- Use traceable transport. Ride-hailing apps record the route and driver; unmarked taxis negotiated at the kerb are where overcharging concentrates.
+
+- Keep cards moving. Use mobile wallets for daily spending and withdraw only what a day needs, sized to the payment limits described in [paying in China](https://zhanfangjian.github.io/guides/pay-in-china/).
+
+- Mind the crowds. Pickpocketing peaks at metro doors, night markets and packed sightseeing platforms — the same rule as any big city.
+
+- Know your address in Chinese. Screenshot your hotel name and address in Chinese characters so you can show it to any driver.
+
+## Emergency numbers worth saving
+
+- 110 — police.
+
+- 120 — medical emergencies.
+
+- 119 — fire.
+
+- 12308 — the foreign ministry's consular protection and service hotline for Chinese citizens abroad.
+
+Call operators may not speak English. Keep your hotel's Chinese address on screen, and ask hotel staff or a local to place the call with you. If a crime occurs, get a police report in writing — your insurer and consulate will both ask for it later.
+
+## If something goes wrong
+
+Report theft or fraud at the nearest police station as soon as you can, then contact your embassy or consulate about replacement documents and onward travel. Consulates cannot get money back or investigate crimes, but they can list local doctors, interpreters and lawyers, and help you understand the local process.
+
+This page is practical orientation, not legal advice. Rules and hotlines change; confirm current arrangements through your consulate and the official channels listed below before travel.
+
+## Sources
+
+- [China Consular Affairs (Chinese MFA)](https://cs.mfa.gov.cn/) — consular protection notices and emergency guidance.
+
+- [Ministry of Foreign Affairs of China](https://www.mfa.gov.cn/) — traveller advisories and the consular hotline.
+
+Common questions
+
+## Questions visitors ask
+
+**Is China safe for solo travellers?**
+
+For most visitors China is calm day to day, with visible policing and low street violence. The realistic risks are petty theft in crowded places and visitor-targeted cons rather than assault, so keep the same street habits you would at home and treat over-friendly strangers offering deals with polite suspicion.
+
+**Which emergency numbers should I save?**
+
+Save 110 for police, 120 for medical emergencies and 119 for fire; the foreign ministry's consular protection hotline 12308 covers citizens abroad. Operators may not speak English, so keep your hotel address written in Chinese and ask a local to call with you.
+
+**What if someone targets me with a scam?**
+
+Decline firmly, leave the situation and do not hand over your passport or cards. Cons depend on drawing you into a venue or transaction, so walking away ends almost all of them. If money or documents are taken, report to the nearest police station and contact your consulate for the paperwork afterwards.
+
 ## China Departure Tax Refund: Rules and Rates | China Arrival Guide
 
 URL: https://zhanfangjian.github.io/guides/tax-refund/
@@ -2042,6 +2203,80 @@ No visa is required for eligible nationalities, but you must satisfy the conditi
 **Is the 240-hour transit the same as unilateral visa-free entry?**
 
 No. The unilateral visa-free scheme covers 50 countries for stays up to 30 days and does not require an onward ticket to a third country. The 240-hour transit covers 57 countries, requires transit to a third country or region, and limits the stay to 10 days. Some nationalities appear on both lists.
+
+## Travel Insurance for China: What to Check Before You Buy
+
+URL: https://zhanfangjian.github.io/guides/travel-insurance/
+
+# Travel insurance for China
+
+A good policy is decided by its fine print, not its brochure. Here are the clauses that matter most for a China trip and the habits that keep a claim painless.
+
+Editorial checklist — 2026-11-30
+- Policy wording decides, not this page
+- Buy before departure
+
+## Why bother here specifically
+
+Treatment in China's international hospitals runs at international prices, and medical evacuation out of the country is the single largest bill a traveller can face. A modest premium against those two line items is the core reason to carry a policy; everything else is secondary.
+
+## The clauses that actually matter
+
+- Medical treatment limit. The maximum the policy pays for hospital care during the trip. Check it covers intensive care, not just outpatient visits.
+
+- Emergency evacuation and repatriation. Transport home when you cannot fly commercially. Confirm who decides it and whether the insurer arranges it directly.
+
+- Direct billing versus reimbursement. Some policies pay hospitals upfront through partner networks; others expect you to settle and claim later. Reimbursement means carrying enough liquidity for a hospital stay.
+
+- Trip cancellation and interruption. What counts as a valid reason to abandon or cut short the journey — illness, family events, denied entry. Read the list rather than assuming.
+
+- Personal belongings and documents. Caps per item and in total, and what proof is needed for passports or phones.
+
+- Personal liability. Cover if you accidentally cause injury or damage, relevant when cycling or riding shared bikes.
+
+## Exclusions people discover too late
+
+- Pre-existing conditions unless declared and accepted in writing.
+
+- Activities beyond walking tours — winter sports, diving, motorbiking — often excluded unless added.
+
+- Travelling against official advice — destination advisories published by your own government can void cover.
+
+- Alcohol-related incidents and unattended belongings in public places.
+
+- Undeclared high-value items kept above the per-item cap.
+
+## Buying it well
+
+Purchase before departure, from a provider regulated where you live, and keep the policy schedule and emergency phone numbers offline. Compare policies on the clauses above, not on headline price. If you hold a multi-trip plan, confirm its per-trip duration limit suits your itinerary.
+
+## Habits that protect a claim
+
+- Report early. Call the insurer's assistance line before large treatments where the policy allows it — many require prior approval.
+
+- Keep every paper. Receipts, invoices, diagnostic reports and discharge summaries, plus a police report for any theft or loss; see [staying safe](https://zhanfangjian.github.io/guides/staying-safe/).
+
+- Photograph damage and note times and places while fresh.
+
+- Carry the schedule and the policy number in two places.
+
+This is a planning checklist, not insurance or legal advice. Whether a policy fits you depends on your health, itinerary and budget. Read the actual policy wording before buying, and treat anything summarised here as orientation only.
+
+Common questions
+
+## Questions visitors ask
+
+**Is travel insurance required to enter China?**
+
+No visa category we describe here requires an insurance certificate, but some schemes ask for proof of funds or bookings instead. Requirements differ by nationality and route, so confirm with the Chinese mission handling your application rather than relying on a general rule.
+
+**How much medical cover is sensible?**
+
+Choose a policy whose medical limit comfortably exceeds what a serious hospital stay or evacuation could cost, and read whether it pays providers directly or reimburses you after you pay. If the policy excludes pre-existing conditions, disclose them at purchase and take the written confirmation with you.
+
+**What paperwork keeps a claim simple?**
+
+Keep every receipt, invoice and diagnostic report, get a police report for theft or loss, and photograph damaged items. Notify the insurer before you incur major costs where the policy allows it, since many policies require prior approval for large treatments.
 
 ## China Travel Budget Guide: Daily Costs by City and Style
 
@@ -2330,6 +2565,8 @@ China Arrival Guide is an independent editorial project. We are not a government
 | 2026-11-30 | Added the first expansion pages under the tracked growth lever: [Applying for a Chinese visa](https://zhanfangjian.github.io/guides/china-visa-application/) (visa categories at a glance, the core document set, the step-by-step process, refusal risks and fee/timing caveats, with every figure left to official channels) and [Budgeting a China trip](https://zhanfangjian.github.io/guides/trip-budget/) (indicative daily ranges by travel style and city tier, labelled as editorial planning estimates rather than quoted prices). The site grows from 30 to 32 content pages; hub cards, llms.txt, sitemap, feeds and search index regenerate together, all six generators are byte-reproducible, and the new pages pass the full gate suite — including two injections (canonical removed, llms entry removed) that each produced exact named failures before a clean rebuild. | Content expansion; gates extended and negative-verified on real new pages
 
 | 2026-11-30 | Hardened the live baseline probe: per-URL liveness now retries once on a transient network blip and reports the retry count, so a CDN hiccup no longer writes a false failure into metrics/baseline.md. Negative-verified with an injected dead sitemap URL — the retry fired and the probe still failed exactly as it should, naming the dead link. | Measurement reliability for the tracked baseline
+
+| 2026-11-30 | Second expansion batch: [Staying safe in China](https://zhanfangjian.github.io/guides/staying-safe/) (visitor-targeted cons and how to defuse them, emergency numbers 110/120/119 and the 12308 consular hotline, document habits), [Travel insurance for China](https://zhanfangjian.github.io/guides/travel-insurance/) (medical-limit, evacuation, direct-billing and exclusion clauses plus claim paperwork) and [Travelling with children](https://zhanfangjian.github.io/guides/china-with-kids/) (documents, child tickets, prams on rail and metro, pacing and food basics). The site reaches 35 content pages; hub cards, llms.txt, sitemap, feeds and search index regenerate together, all six generators stay byte-reproducible, and a canonical/llms injection against the new safety page failed check-site exactly as designed before restore. | Content expansion, second batch; gates negative-verified again
 
 ## Measurement
 

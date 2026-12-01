@@ -13,7 +13,7 @@ Pure static site — hand-written HTML/CSS/JS, no framework, no build step, no e
 ```
 index.html                  home
 llms.txt, llms-full.txt     AI-crawler reading guide (short) + whole site as plain text
-guides/<slug>/              14 practical guides (visa application, transit, Hainan, budget, ...)
+guides/<slug>/              17 practical guides (visa application, transit, Hainan, budget, safety, ...)
 destinations/<city>/        9 city starter guides
 tools/                      visa checker, currency converter, packing checklist
 methodology/, policy-log/   method statement and dated change log

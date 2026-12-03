@@ -2,49 +2,49 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 35 pages of https://china-arrival-guide.pages.dev, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://china-arrival-guide.pages.dev/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 35 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
-- [China Arrival Guide — Practical entry information for foreign visitors](https://china-arrival-guide.pages.dev/)
-- [City Guides for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/)
-- [Beijing Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/beijing/)
-- [Chengdu Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/chengdu/)
-- [Chongqing Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/chongqing/)
-- [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/guangzhou/)
-- [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/guilin/)
-- [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/hangzhou/)
-- [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/shanghai/)
-- [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/suzhou/)
-- [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://china-arrival-guide.pages.dev/destinations/xian/)
-- [Guides for Foreign Visitors to China | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/)
-- [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)
-- [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/arriving-at-airports/)
-- [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/best-time-to-visit/)
-- [China Visa Application Guide: Types, Documents and Process](https://china-arrival-guide.pages.dev/guides/china-visa-application/)
-- [Travelling in China with Children: Practical Planning Notes](https://china-arrival-guide.pages.dev/guides/china-with-kids/)
-- [Getting Connected in China: SIM, eSIM and Data | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/)
-- [Getting Around China: Trains, Metro, Taxis | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/getting-around/)
-- [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/great-wall/)
-- [Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/hainan-visa-free/)
-- [Language and Translation in China: Apps & VPN | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/language-and-translation/)
-- [Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/pay-in-china/)
-- [Staying Safe in China: Scams and Emergency Numbers](https://china-arrival-guide.pages.dev/guides/staying-safe/)
-- [China Departure Tax Refund: Rules and Rates | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/tax-refund/)
-- [Tipping and Everyday Etiquette in China | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/tipping-and-etiquette/)
-- [China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide](https://china-arrival-guide.pages.dev/guides/transit-visa/)
-- [Travel Insurance for China: What to Check Before You Buy](https://china-arrival-guide.pages.dev/guides/travel-insurance/)
-- [China Travel Budget Guide: Daily Costs by City and Style](https://china-arrival-guide.pages.dev/guides/trip-budget/)
-- [Methodology, sources and change log | China Arrival Guide](https://china-arrival-guide.pages.dev/methodology/)
-- [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://china-arrival-guide.pages.dev/policy-log/)
-- [Search | China Arrival Guide](https://china-arrival-guide.pages.dev/search/)
-- [China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide](https://china-arrival-guide.pages.dev/tools/currency-converter/)
-- [China Packing Checklist: Documents and Apps | China Arrival Guide](https://china-arrival-guide.pages.dev/tools/packing-checklist/)
-- [China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide](https://china-arrival-guide.pages.dev/tools/visa-checker/)
+- [China Arrival Guide — Practical entry information for foreign visitors](https://chinaarrival.xyz/)
+- [City Guides for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/)
+- [Beijing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/beijing/)
+- [Chengdu Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chengdu/)
+- [Chongqing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chongqing/)
+- [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangzhou/)
+- [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guilin/)
+- [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hangzhou/)
+- [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
+- [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/suzhou/)
+- [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xian/)
+- [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
+- [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
+- [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
+- [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://chinaarrival.xyz/guides/best-time-to-visit/)
+- [China Visa Application Guide: Types, Documents and Process](https://chinaarrival.xyz/guides/china-visa-application/)
+- [Travelling in China with Children: Practical Planning Notes](https://chinaarrival.xyz/guides/china-with-kids/)
+- [Getting Connected in China: SIM, eSIM and Data | China Arrival Guide](https://chinaarrival.xyz/guides/esim-and-connectivity/)
+- [Getting Around China: Trains, Metro, Taxis | China Arrival Guide](https://chinaarrival.xyz/guides/getting-around/)
+- [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://chinaarrival.xyz/guides/great-wall/)
+- [Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide](https://chinaarrival.xyz/guides/hainan-visa-free/)
+- [Language and Translation in China: Apps & VPN | China Arrival Guide](https://chinaarrival.xyz/guides/language-and-translation/)
+- [Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide](https://chinaarrival.xyz/guides/pay-in-china/)
+- [Staying Safe in China: Scams and Emergency Numbers](https://chinaarrival.xyz/guides/staying-safe/)
+- [China Departure Tax Refund: Rules and Rates | China Arrival Guide](https://chinaarrival.xyz/guides/tax-refund/)
+- [Tipping and Everyday Etiquette in China | China Arrival Guide](https://chinaarrival.xyz/guides/tipping-and-etiquette/)
+- [China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide](https://chinaarrival.xyz/guides/transit-visa/)
+- [Travel Insurance for China: What to Check Before You Buy](https://chinaarrival.xyz/guides/travel-insurance/)
+- [China Travel Budget Guide: Daily Costs by City and Style](https://chinaarrival.xyz/guides/trip-budget/)
+- [Methodology, sources and change log | China Arrival Guide](https://chinaarrival.xyz/methodology/)
+- [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://chinaarrival.xyz/policy-log/)
+- [Search | China Arrival Guide](https://chinaarrival.xyz/search/)
+- [China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide](https://chinaarrival.xyz/tools/currency-converter/)
+- [China Packing Checklist: Documents and Apps | China Arrival Guide](https://chinaarrival.xyz/tools/packing-checklist/)
+- [China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide](https://chinaarrival.xyz/tools/visa-checker/)
 
 ## China Arrival Guide — Practical entry information for foreign visitors
 
-URL: https://china-arrival-guide.pages.dev/
+URL: https://chinaarrival.xyz/
 
 An independent field guide to entry, stay and movement
 
@@ -52,7 +52,7 @@ An independent field guide to entry, stay and movement
 
 The attractions are well documented. The parts that trip people up — entry rules, payments, connectivity, transport, registration — are scattered across agency notices and expat forums. We compile them into plain English, with every claim sourced and dated.
 
-[Check your entry eligibility →](https://china-arrival-guide.pages.dev/tools/visa-checker/)[Browse the guides](https://china-arrival-guide.pages.dev/guides/)
+[Check your entry eligibility →](https://chinaarrival.xyz/tools/visa-checker/)[Browse the guides](https://chinaarrival.xyz/guides/)
 
 - Source-linked
 - Dated on every page
@@ -79,19 +79,19 @@ Before you fly
 Five things to settle before departure. The first one takes thirty seconds.
 
 - 1
-Check your entry eligibility[Use the visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/) — 50 countries qualify for unilateral visa-free entry, 57 for 240-hour transit, 61 for Hainan.
+Check your entry eligibility[Use the visa checker](https://chinaarrival.xyz/tools/visa-checker/) — 50 countries qualify for unilateral visa-free entry, 57 for 240-hour transit, 61 for Hainan.
 
 - 2
-Sort out money before you landForeign bank cards can now be linked to Alipay and WeChat Pay, and more merchants accept overseas cards. [Payment guide](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+Sort out money before you landForeign bank cards can now be linked to Alipay and WeChat Pay, and more merchants accept overseas cards. [Payment guide](https://chinaarrival.xyz/guides/pay-in-china/).
 
 - 3
-Plan connectivityLocal SIM with a passport, travel eSIM or roaming — plus the SMS verification trap. [Connectivity guide](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/).
+Plan connectivityLocal SIM with a passport, travel eSIM or roaming — plus the SMS verification trap. [Connectivity guide](https://chinaarrival.xyz/guides/esim-and-connectivity/).
 
 - 4
-Know how to move aroundRail identity verification, metro tap-in with foreign cards in more cities, taxis and ride-hailing. [Transport guide](https://china-arrival-guide.pages.dev/guides/getting-around/).
+Know how to move aroundRail identity verification, metro tap-in with foreign cards in more cities, taxis and ride-hailing. [Transport guide](https://chinaarrival.xyz/guides/getting-around/).
 
 - 5
-Handle accommodation registrationNon-hotel stays need registration within 24 hours, now doable online nationwide. [Registration guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/).
+Handle accommodation registrationNon-hotel stays need registration within 24 hours, now doable online nationwide. [Registration guide](https://chinaarrival.xyz/guides/accommodation-registration/).
 
 Interactive
 
@@ -103,19 +103,19 @@ Interactive
 ### Visa & entry eligibility checker
 
 Instant read on unilateral visa-free, 240-hour transit, Hainan and group-entry waivers for your passport.
-](https://china-arrival-guide.pages.dev/tools/visa-checker/)[
+](https://chinaarrival.xyz/tools/visa-checker/)[
 - Estimate
 
 ### Departure tax refund estimator
 
 Enter an invoice amount and category band for an indicative refund figure, then read the full rules and airport process.
-](https://china-arrival-guide.pages.dev/guides/tax-refund/#calculator)
+](https://chinaarrival.xyz/guides/tax-refund/#calculator)
 
 Featured
 
 ## Guides
 
-Practical, current and explicit about what is fact and what is judgement. [All 13 guides →](https://china-arrival-guide.pages.dev/guides/)
+Practical, current and explicit about what is fact and what is judgement. [All 13 guides →](https://chinaarrival.xyz/guides/)
 
 [
 - Money
@@ -123,55 +123,55 @@ Practical, current and explicit about what is fact and what is judgement. [All 1
 ### Paying in China
 
 Card linking caps, direct acceptance, cash, e-CNY and the merchants that still resist foreign cards.
-](https://china-arrival-guide.pages.dev/guides/pay-in-china/)[
+](https://chinaarrival.xyz/guides/pay-in-china/)[
 - Data
 
 ### SIM cards and connectivity
 
 Operator halls, travel eSIMs, device requirements and why SMS reception decides your setup.
-](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/)[
+](https://chinaarrival.xyz/guides/esim-and-connectivity/)[
 - Transport
 
 ### Getting around
 
 12306 verification, metro tap-in rollout, taxis and ride-hailing, plus offline habits.
-](https://china-arrival-guide.pages.dev/guides/getting-around/)[
+](https://chinaarrival.xyz/guides/getting-around/)[
 - Rules
 
 ### Accommodation registration
 
 The 24-hour rule, who files, the official online channels and the exceptions.
-](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)[
+](https://chinaarrival.xyz/guides/accommodation-registration/)[
 - Entry rules
 
 ### 240-hour visa-free transit
 
 Who qualifies, the 57-country list, onward-ticket rules and how it differs from unilateral visa-free entry.
-](https://china-arrival-guide.pages.dev/guides/transit-visa/)[
+](https://chinaarrival.xyz/guides/transit-visa/)[
 - Entry rules
 
 ### Hainan 30-day visa-free
 
 The island's own waiver: 61 countries, entry and exit through Hainan only, and how it compares.
-](https://china-arrival-guide.pages.dev/guides/hainan-visa-free/)[
+](https://chinaarrival.xyz/guides/hainan-visa-free/)[
 - Shopping
 
 ### Departure tax refund
 
 Eligibility, the 200-yuan threshold, refund bands, instant refund and the airport process.
-](https://china-arrival-guide.pages.dev/guides/tax-refund/)[
+](https://chinaarrival.xyz/guides/tax-refund/)[
 - Day trip
 
 ### Visiting the Great Wall
 
 Which section suits you, official ticket channels, bus and rail routes, and the tour scams to avoid.
-](https://china-arrival-guide.pages.dev/guides/great-wall/)
+](https://chinaarrival.xyz/guides/great-wall/)
 
 Where to go
 
 ## City starter guides
 
-What to see, how to arrive, realistic day counts — with policy notes kept separate from opinion. [All nine cities →](https://china-arrival-guide.pages.dev/destinations/)
+What to see, how to arrive, realistic day counts — with policy notes kept separate from opinion. [All nine cities →](https://chinaarrival.xyz/destinations/)
 
 [
 - Capital
@@ -179,57 +179,57 @@ What to see, how to arrive, realistic day counts — with policy notes kept sepa
 ### Beijing
 
 The Forbidden City, temple calendars, hutong life and the Wall within reach.
-](https://china-arrival-guide.pages.dev/destinations/beijing/)[
+](https://chinaarrival.xyz/destinations/beijing/)[
 - Gateway
 
 ### Shanghai
 
 The Bund, French Concession lanes, museums and the fastest rail network in the country.
-](https://china-arrival-guide.pages.dev/destinations/shanghai/)[
+](https://chinaarrival.xyz/destinations/shanghai/)[
 - West
 
 ### Chengdu
 
 Giant pandas, teahouses and Sichuan food, with Dujiangyan and Qingchengshan nearby.
-](https://china-arrival-guide.pages.dev/destinations/chengdu/)[
+](https://chinaarrival.xyz/destinations/chengdu/)[
 - Northwest
 
 ### Xi'an
 
 The Terracotta Army, the intact Ming wall, Muslim Quarter food streets.
-](https://china-arrival-guide.pages.dev/destinations/xian/)[
+](https://chinaarrival.xyz/destinations/xian/)[
 - East
 
 ### Hangzhou
 
 West Lake causeways, Longjing tea villages, temples and the Grand Canal.
-](https://china-arrival-guide.pages.dev/destinations/hangzhou/)[
+](https://chinaarrival.xyz/destinations/hangzhou/)[
 - South
 
 ### Guangzhou
 
 Dim sum and old trading quarters, Pearl River skyline, rail links to Hong Kong.
-](https://china-arrival-guide.pages.dev/destinations/guangzhou/)[
+](https://chinaarrival.xyz/destinations/guangzhou/)[
 - Southwest
 
 ### Guilin & Yangshuo
 
 Karst towers along the Li River, caves and countryside cycling.
-](https://china-arrival-guide.pages.dev/destinations/guilin/)[
+](https://chinaarrival.xyz/destinations/guilin/)[
 - West
 
 ### Chongqing
 
 Hotpot, cliffside streets, riverside neon and Three Gorges cruises.
-](https://china-arrival-guide.pages.dev/destinations/chongqing/)[
+](https://chinaarrival.xyz/destinations/chongqing/)[
 - East
 
 ### Suzhou
 
 Classical gardens, canal lanes, silk heritage and water towns.
-](https://china-arrival-guide.pages.dev/destinations/suzhou/)
+](https://chinaarrival.xyz/destinations/suzhou/)
 
-How we work: every policy page carries a visible last-verified date and links back to primary sources — mainly the National Immigration Administration and the Ministry of Foreign Affairs. See the [full methodology](https://china-arrival-guide.pages.dev/methodology/) and the [change log](https://china-arrival-guide.pages.dev/methodology/#changelog), including how to report an error.
+How we work: every policy page carries a visible last-verified date and links back to primary sources — mainly the National Immigration Administration and the Ministry of Foreign Affairs. See the [full methodology](https://chinaarrival.xyz/methodology/) and the [change log](https://chinaarrival.xyz/methodology/#changelog), including how to report an error.
 
 Common questions
 
@@ -249,7 +249,7 @@ Your entry eligibility by nationality in the visa checker, the 240-hour transit 
 
 ## City Guides for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/
+URL: https://chinaarrival.xyz/destinations/
 
 Where to go
 
@@ -267,93 +267,93 @@ All city pages verified 2026-11-26
 ### Beijing
 
 The Forbidden City and the Great Wall, hutongs and imperial parks, two airports and the country's rail hub.
-](https://china-arrival-guide.pages.dev/destinations/beijing/)[
+](https://chinaarrival.xyz/destinations/beijing/)[
 - East
 
 ### Shanghai
 
 The Bund and the old city, world-class museums, two airports, and high-speed rail links along the coast.
-](https://china-arrival-guide.pages.dev/destinations/shanghai/)[
+](https://chinaarrival.xyz/destinations/shanghai/)[
 - West
 
 ### Chengdu
 
 Giant pandas, teahouses and Sichuan food, with Dujiangyan and Mount Qingcheng an hour away.
-](https://china-arrival-guide.pages.dev/destinations/chengdu/)[
+](https://chinaarrival.xyz/destinations/chengdu/)[
 - Northwest
 
 ### Xi'an
 
 The Terracotta Army, the intact Ming city wall, Muslim Quarter food streets and the start of overland routes west.
-](https://china-arrival-guide.pages.dev/destinations/xian/)[
+](https://chinaarrival.xyz/destinations/xian/)[
 - East
 
 ### Hangzhou
 
 West Lake's causeways and gardens, Longjing tea villages, temples and the Grand Canal, an easy rail hop from Shanghai.
-](https://china-arrival-guide.pages.dev/destinations/hangzhou/)[
+](https://chinaarrival.xyz/destinations/hangzhou/)[
 - South
 
 ### Guangzhou
 
 Canton's dim sum and old trading quarters, a modern skyline on the Pearl River, and high-speed rail links that reach Hong Kong.
-](https://china-arrival-guide.pages.dev/destinations/guangzhou/)[
+](https://chinaarrival.xyz/destinations/guangzhou/)[
 - Southwest
 
 ### Guilin & Yangshuo
 
 Karst towers along the Li River, cave systems and cycling through rice-field country in Guangxi.
-](https://china-arrival-guide.pages.dev/destinations/guilin/)[
+](https://chinaarrival.xyz/destinations/guilin/)[
 - West
 
 ### Chongqing
 
 A mountain megacity on two rivers: hotpot, cliffside streets, night skyline and the classic Three Gorges cruise start.
-](https://china-arrival-guide.pages.dev/destinations/chongqing/)[
+](https://chinaarrival.xyz/destinations/chongqing/)[
 - East
 
 ### Suzhou
 
 Classical gardens, canal lanes and silk heritage at the edge of Shanghai's high-speed rail network.
-](https://china-arrival-guide.pages.dev/destinations/suzhou/)
+](https://chinaarrival.xyz/destinations/suzhou/)
 
 ## The nine at a glance
 
-Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://china-arrival-guide.pages.dev/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
+Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
 | City | Days | Arriving | Known for | Season note | Pairs with
 
-| [Beijing](https://china-arrival-guide.pages.dev/destinations/beijing/) | 3 days
+| [Beijing](https://chinaarrival.xyz/destinations/beijing/) | 3 days
 4–5 with extras | Airports PEK & PKX; national high-speed rail hub | Forbidden City, Great Wall, hutongs, imperial parks | Autumn clearest; winter cold, summer hot | Xi’an · Shanghai · Inner Mongolia
 
-| [Shanghai](https://china-arrival-guide.pages.dev/destinations/shanghai/) | 2 full days
+| [Shanghai](https://chinaarrival.xyz/destinations/shanghai/) | 2 full days
 3–4 for extras | Pudong (PVG) & Hongqiao (SHA); Hongqiao is a top HSR hub | The Bund, old city, museums, food-and-architecture walks | Delta spring rain; coastal summer typhoons | Beijing · Suzhou · Hangzhou
 
-| [Chengdu](https://china-arrival-guide.pages.dev/destinations/chengdu/) | 3–4 days | Shuangliu (CTU) & Tianfu (TFU); HSR to Chongqing and Xi’an | Pandas, teahouses, Sichuan food; day trips to Dujiangyan or Qingcheng | Summer hot and humid; autumn kinder | Chongqing · Xi’an
+| [Chengdu](https://chinaarrival.xyz/destinations/chengdu/) | 3–4 days | Shuangliu (CTU) & Tianfu (TFU); HSR to Chongqing and Xi’an | Pandas, teahouses, Sichuan food; day trips to Dujiangyan or Qingcheng | Summer hot and humid; autumn kinder | Chongqing · Xi’an
 
-| [Xi’an](https://china-arrival-guide.pages.dev/destinations/xian/) | 2 days
+| [Xi’an](https://chinaarrival.xyz/destinations/xian/) | 2 days
 3 with Huashan | Xianyang International (XIY); major high-speed junction | Terracotta Army, Ming city wall, Muslim Quarter food streets | Autumn clearest; winter cold, summer hot | Beijing · Chengdu · Silk Road corridor
 
-| [Hangzhou](https://china-arrival-guide.pages.dev/destinations/hangzhou/) | 2 days
+| [Hangzhou](https://chinaarrival.xyz/destinations/hangzhou/) | 2 days
 3 with tea country | Xiaoshan International (HGH); fast HSR from Shanghai | West Lake, Longjing tea villages, temples, Grand Canal | Delta spring rain; coastal summer typhoons | Shanghai · Suzhou
 
-| [Guangzhou](https://china-arrival-guide.pages.dev/destinations/guangzhou/) | 2 days
+| [Guangzhou](https://chinaarrival.xyz/destinations/guangzhou/) | 2 days
 3 with a day trip | Baiyun International (CAN); HSR links reach Hong Kong | Dim sum, old trading quarters, Pearl River skyline | Mild damp winters; hot humid summers | Hong Kong* · Macao* · Foshan day trip
 
-| [Guilin & Yangshuo](https://china-arrival-guide.pages.dev/destinations/guilin/) | 3 comfortable
+| [Guilin & Yangshuo](https://chinaarrival.xyz/destinations/guilin/) | 3 comfortable
 2 if skipping the city | Liangjiang International (KWL); many route via Guangzhou, Shenzhen or Chongqing | Li River karst, caves, countryside cycling in Guangxi | Mild damp winters; hot humid summers | Via Guangzhou, Shenzhen or Chongqing
 
-| [Chongqing](https://china-arrival-guide.pages.dev/destinations/chongqing/) | 2 days
+| [Chongqing](https://chinaarrival.xyz/destinations/chongqing/) | 2 days
 3 with a day trip | Jiangbei International (CKG); HSR to Chengdu, Guiyang, Xi’an | Cliffside streets, hotpot, night skyline, Three Gorges cruise start | Summer hot and humid; autumn kinder | Chengdu · Yangtze cruise nights
 
-| [Suzhou](https://china-arrival-guide.pages.dev/destinations/suzhou/) | 2 days
+| [Suzhou](https://chinaarrival.xyz/destinations/suzhou/) | 2 days
 3 with a water town | No airport of its own — fly via Shanghai or Wuxi, then high-speed rail | Classical gardens, canal lanes, silk heritage beside Shanghai | Delta spring rain; coastal summer typhoons | Shanghai
 
 * Hong Kong and Macao are special administrative regions with their own entry documents — check the rules for your passport separately.
 
 ## Before you pick a city
 
-Entry permission is national policy with local details: some schemes restrict movement geographically. Check your own passport first with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/), then read [payments](https://china-arrival-guide.pages.dev/guides/pay-in-china/), [connectivity](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/), [transport](https://china-arrival-guide.pages.dev/guides/getting-around/) and [accommodation registration](https://china-arrival-guide.pages.dev/guides/accommodation-registration/).
+Entry permission is national policy with local details: some schemes restrict movement geographically. Check your own passport first with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/), then read [payments](https://chinaarrival.xyz/guides/pay-in-china/), [connectivity](https://chinaarrival.xyz/guides/esim-and-connectivity/), [transport](https://chinaarrival.xyz/guides/getting-around/) and [accommodation registration](https://chinaarrival.xyz/guides/accommodation-registration/).
 
 Common questions
 
@@ -373,7 +373,7 @@ Use the visa checker for your nationality, then read the 240-hour transit guide 
 
 ## Beijing Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/beijing/
+URL: https://chinaarrival.xyz/destinations/beijing/
 
 # Beijing: a starter guide
 
@@ -396,9 +396,9 @@ Policy notes verified 2026-11-26
 
 - Air: Beijing Capital International (PEK) and Beijing Daxing International (PKX). Both connect to the city by express rail and metro; they are far apart, so confirm which airport your ticket uses.
 
-- Rail: Beijing is the hub of the national high-speed network, with major terminals including Beijing South. Foreign passports require identity verification before ticket purchase — see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/).
+- Rail: Beijing is the hub of the national high-speed network, with major terminals including Beijing South. Foreign passports require identity verification before ticket purchase — see [getting around](https://chinaarrival.xyz/guides/getting-around/).
 
-- In the city: an extensive metro plus buses; payments as in our [payment guide](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+- In the city: an extensive metro plus buses; payments as in our [payment guide](https://chinaarrival.xyz/guides/pay-in-china/).
 
 ## How long to stay
 
@@ -410,9 +410,9 @@ Policy notes verified 2026-11-26
 
 ## Practical notes
 
-- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
-- Accommodation rules apply as elsewhere ([registration guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)).
+- Accommodation rules apply as elsewhere ([registration guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 - Winter air and summer heat both bite; plan indoor backups and carry water.
 
@@ -436,7 +436,7 @@ No. Beijing Capital International (PEK) and Beijing Daxing International (PKX) b
 
 ## Chengdu Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/chengdu/
+URL: https://chinaarrival.xyz/destinations/chengdu/
 
 # Chengdu: a starter guide
 
@@ -459,9 +459,9 @@ Policy notes verified 2026-11-26
 
 - Air: Chengdu Shuangliu (CTU) and Chengdu Tianfu (TFU). Both connect to the city by metro and airport bus; check which terminal your booking uses.
 
-- Rail: High-speed services link Chengdu with Chongqing, Xi'an and other hubs. Foreign passports need identity verification before ticket purchase — see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/).
+- Rail: High-speed services link Chengdu with Chongqing, Xi'an and other hubs. Foreign passports need identity verification before ticket purchase — see [getting around](https://chinaarrival.xyz/guides/getting-around/).
 
-- In the city: Metro, ride-hailing and taxis; payments as in our [payment guide](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+- In the city: Metro, ride-hailing and taxis; payments as in our [payment guide](https://chinaarrival.xyz/guides/pay-in-china/).
 
 ## How long to stay
 
@@ -473,11 +473,11 @@ Policy notes verified 2026-11-26
 
 ## Practical notes
 
-- Entry permission is national, but some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry permission is national, but some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
-- Accommodation rules apply as elsewhere: hotels register guests; non-hotel stays need registration within 24 hours ([details](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)).
+- Accommodation rules apply as elsewhere: hotels register guests; non-hotel stays need registration within 24 hours ([details](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
-- Airport refund counters exist for eligible purchases; see the [tax refund guide](https://china-arrival-guide.pages.dev/guides/tax-refund/).
+- Airport refund counters exist for eligible purchases; see the [tax refund guide](https://chinaarrival.xyz/guides/tax-refund/).
 
 Scope note: this page is a starter guide. Attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are the parts we verify against primary sources.
 
@@ -499,7 +499,7 @@ Chengdu has two commercial airports: Shuangliu International (CTU), closer to th
 
 ## Chongqing Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/chongqing/
+URL: https://chinaarrival.xyz/destinations/chongqing/
 
 # Chongqing: a starter guide
 
@@ -522,7 +522,7 @@ Policy notes verified 2026-11-26
 
 - Air: Chongqing Jiangbei International (CKG) by metro and airport bus.
 
-- Rail: high-speed services connect with Chengdu, Guiyang and Xi'an; see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/).
+- Rail: high-speed services connect with Chengdu, Guiyang and Xi'an; see [getting around](https://chinaarrival.xyz/guides/getting-around/).
 
 - Onward: Yangtze cruises usually embark near the city centre — confirm the pier when booking.
 
@@ -536,9 +536,9 @@ Policy notes verified 2026-11-26
 
 - Summer is hot, humid and hazy; winter is damp and mild. Dress in layers and expect stairs everywhere.
 
-- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
-- Accommodation registration applies as elsewhere ([guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)).
+- Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
@@ -560,7 +560,7 @@ Chongqing Jiangbei International Airport (CKG), linked to the city by metro and 
 
 ## Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/guangzhou/
+URL: https://chinaarrival.xyz/destinations/guangzhou/
 
 # Guangzhou: a starter guide
 
@@ -583,7 +583,7 @@ Policy notes verified 2026-11-26
 
 - Air: Guangzhou Baiyun International (CAN) by metro and airport bus.
 
-- Rail: see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/) for identity verification on Chinese trains.
+- Rail: see [getting around](https://chinaarrival.xyz/guides/getting-around/) for identity verification on Chinese trains.
 
 - Hong Kong connection: the high-speed line to West Kowloon makes a same-week pairing practical; check SAR document rules separately.
 
@@ -597,9 +597,9 @@ Policy notes verified 2026-11-26
 
 - Canton's climate is hot and humid much of the year; carry water and expect sudden heavy rain in summer.
 
-- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
-- Accommodation registration applies as elsewhere ([guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)).
+- Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
@@ -621,7 +621,7 @@ Guangzhou Baiyun International Airport (CAN), connected to the city by metro and
 
 ## Guilin Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/guilin/
+URL: https://chinaarrival.xyz/destinations/guilin/
 
 # Guilin & Yangshuo: a starter guide
 
@@ -644,7 +644,7 @@ Policy notes verified 2026-11-26
 
 - Air: Guilin Liangjiang International (KWL); many itineraries route through Guangzhou, Shenzhen or Chongqing instead.
 
-- Rail: high-speed services connect Guilin with Guangzhou and Guiyang; see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/) for passport verification.
+- Rail: high-speed services connect Guilin with Guangzhou and Guiyang; see [getting around](https://chinaarrival.xyz/guides/getting-around/) for passport verification.
 
 - River transfer: the cruise itself is the common way to reach Yangshuo, with road alternatives available.
 
@@ -660,9 +660,9 @@ Policy notes verified 2026-11-26
 
 - River views depend on weather and season; winter mist is atmospheric, summer light is clearest.
 
-- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
-- Accommodation registration applies as elsewhere ([guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)).
+- Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
@@ -684,7 +684,7 @@ Guilin Liangjiang International Airport (KWL), with high-speed rail connections 
 
 ## Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/hangzhou/
+URL: https://chinaarrival.xyz/destinations/hangzhou/
 
 # Hangzhou: a starter guide
 
@@ -707,9 +707,9 @@ Policy notes verified 2026-11-26
 
 - Air: Hangzhou Xiaoshan International (HGH), linked to the city by metro and airport bus.
 
-- Rail: fast services connect Hangzhou with Shanghai, Nanjing and Suzhou; see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/) for passport verification.
+- Rail: fast services connect Hangzhou with Shanghai, Nanjing and Suzhou; see [getting around](https://chinaarrival.xyz/guides/getting-around/) for passport verification.
 
-- In the city: a clean metro plus buses; payments as in the [payment guide](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+- In the city: a clean metro plus buses; payments as in the [payment guide](https://chinaarrival.xyz/guides/pay-in-china/).
 
 ## How long to stay
 
@@ -721,9 +721,9 @@ Policy notes verified 2026-11-26
 
 ## Practical notes
 
-- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
-- Accommodation registration applies as elsewhere ([guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)).
+- Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 - Spring and autumn are peak; holiday weeks crowd the lake shore badly — book accommodation early.
 
@@ -747,7 +747,7 @@ Hangzhou Xiaoshan International Airport (HGH), connected to the city by metro an
 
 ## Shanghai Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/shanghai/
+URL: https://chinaarrival.xyz/destinations/shanghai/
 
 # Shanghai: a starter guide
 
@@ -772,9 +772,9 @@ Policy notes verified 2026-11-26
 
 - Air: Pudong International (PVG) and Hongqiao (SHA). PVG connects by metro and the maglev; Hongqiao shares a complex with the high-speed rail station.
 
-- Rail: Hongqiao is one of the country's busiest high-speed hubs, with fast links to Beijing, Hangzhou, Suzhou and Nanjing. See [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/) for foreign-passport verification.
+- Rail: Hongqiao is one of the country's busiest high-speed hubs, with fast links to Beijing, Hangzhou, Suzhou and Nanjing. See [getting around](https://chinaarrival.xyz/guides/getting-around/) for foreign-passport verification.
 
-- Cruise: Shanghai has international cruise terminals; some tour-group entry schemes apply to cruise arrivals — check the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/) and the policy log.
+- Cruise: Shanghai has international cruise terminals; some tour-group entry schemes apply to cruise arrivals — check the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) and the policy log.
 
 ## How long to stay
 
@@ -786,11 +786,11 @@ Policy notes verified 2026-11-26
 
 ## Practical notes
 
-- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
 - Typhoon-season storms can disrupt flights in late summer; build slack into tight connections.
 
-- Accommodation registration applies as elsewhere ([guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)); payments see the [payment guide](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+- Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)); payments see the [payment guide](https://chinaarrival.xyz/guides/pay-in-china/).
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
@@ -812,7 +812,7 @@ For many visitors, yes: it has dense international flight connections, an extens
 
 ## Suzhou Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/suzhou/
+URL: https://chinaarrival.xyz/destinations/suzhou/
 
 # Suzhou: a starter guide
 
@@ -833,7 +833,7 @@ Policy notes verified 2026-11-26
 
 ## Arriving
 
-- Rail: frequent high-speed services from Shanghai and Nanjing; see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/) for passport verification.
+- Rail: frequent high-speed services from Shanghai and Nanjing; see [getting around](https://chinaarrival.xyz/guides/getting-around/) for passport verification.
 
 - Air: most visitors fly into Shanghai (SHA/PVG) or Wuxi (WUX) and continue by train.
 
@@ -849,9 +849,9 @@ Policy notes verified 2026-11-26
 
 - Garden routes can involve uneven stone paths — wear grippy shoes.
 
-- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
-- Accommodation registration applies as elsewhere ([guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)).
+- Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
@@ -873,7 +873,7 @@ Suzhou itself has no major international airport; visitors normally fly into Sha
 
 ## Xi'an Starter Guide for Foreign Visitors | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/destinations/xian/
+URL: https://chinaarrival.xyz/destinations/xian/
 
 # Xi'an: a starter guide
 
@@ -896,9 +896,9 @@ Policy notes verified 2026-11-26
 
 - Air: Xi'an Xianyang International (XIY), served by airport express services to the city.
 
-- Rail: a major high-speed junction with direct trains to Beijing, Chengdu, Luoyang and Zhengzhou; see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/) for passport verification.
+- Rail: a major high-speed junction with direct trains to Beijing, Chengdu, Luoyang and Zhengzhou; see [getting around](https://chinaarrival.xyz/guides/getting-around/) for passport verification.
 
-- In the city: metro lines connect the wall gates, stations and the Lintong direction; payments as in the [payment guide](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+- In the city: metro lines connect the wall gates, stations and the Lintong direction; payments as in the [payment guide](https://chinaarrival.xyz/guides/pay-in-china/).
 
 ## How long to stay
 
@@ -910,9 +910,9 @@ Policy notes verified 2026-11-26
 
 ## Practical notes
 
-- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry permission is national; some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
-- Accommodation registration applies as elsewhere ([guide](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)).
+- Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 - The Terracotta Army site is large and mostly uncovered; bring water and sun or rain cover depending on season.
 
@@ -936,7 +936,7 @@ Xi'an Xianyang International Airport (XIY) serves the city, connected to the urb
 
 ## Guides for Foreign Visitors to China | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/
+URL: https://chinaarrival.xyz/guides/
 
 The practical library
 
@@ -954,113 +954,113 @@ All guides verified 2026-11-26
 ### 240-hour visa-free transit
 
 The full country list, onward-ticket requirement, permitted provinces and how transit differs from the 30-day unilateral waiver.
-](https://china-arrival-guide.pages.dev/guides/transit-visa/)[
+](https://chinaarrival.xyz/guides/transit-visa/)[
 - Entry rules
 
 ### Applying for a Chinese visa
 
 Visa categories at a glance, the core document set, the step-by-step application flow, fees and timing caveats, and the refusals that trip people up.
-](https://china-arrival-guide.pages.dev/guides/china-visa-application/)[
+](https://chinaarrival.xyz/guides/china-visa-application/)[
 - Money
 
 ### Paying in China
 
 Linking overseas cards to Alipay and WeChat Pay, direct card acceptance, cash withdrawal limits, e-CNY and the caps that matter.
-](https://china-arrival-guide.pages.dev/guides/pay-in-china/)[
+](https://chinaarrival.xyz/guides/pay-in-china/)[
 - Data
 
 ### SIM cards and connectivity
 
 Local SIM at operator halls, travel eSIMs, roaming, device requirements and the SMS verification trap.
-](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/)[
+](https://chinaarrival.xyz/guides/esim-and-connectivity/)[
 - Transport
 
 ### Getting around
 
 Rail identity verification and tickets, metro tap-in with foreign cards, taxis, ride-hailing and offline planning.
-](https://china-arrival-guide.pages.dev/guides/getting-around/)[
+](https://chinaarrival.xyz/guides/getting-around/)[
 - Rules
 
 ### Accommodation registration
 
 The 24-hour rule for non-hotel stays, who must file, the official online channels and what happens if you skip it.
-](https://china-arrival-guide.pages.dev/guides/accommodation-registration/)[
+](https://chinaarrival.xyz/guides/accommodation-registration/)[
 - Shopping
 
 ### Departure tax refund
 
 Eligibility, the 200-yuan threshold, the 11%/8% bands, instant refund, 2026 process changes and an estimator.
-](https://china-arrival-guide.pages.dev/guides/tax-refund/)[
+](https://chinaarrival.xyz/guides/tax-refund/)[
 - Entry rules
 
 ### Hainan 30-day visa-free
 
 The island's own waiver: 61 countries, entry and exit through Hainan only, how it differs from the unilateral and transit schemes.
-](https://china-arrival-guide.pages.dev/guides/hainan-visa-free/)[
+](https://chinaarrival.xyz/guides/hainan-visa-free/)[
 - Day trip
 
 ### Visiting the Great Wall
 
 Which section to choose, official ticket channels, bus and rail routes, and the tour scams to avoid.
-](https://china-arrival-guide.pages.dev/guides/great-wall/)[
+](https://chinaarrival.xyz/guides/great-wall/)[
 - Arrival
 
 ### Arriving at a Chinese airport
 
 The landing sequence end to end: immigration queues, documents, customs channels and getting into the city.
-](https://china-arrival-guide.pages.dev/guides/arriving-at-airports/)[
+](https://chinaarrival.xyz/guides/arriving-at-airports/)[
 - Language
 
 ### Language and translation
 
 Camera and speech translation, whether you need a VPN, and why map apps disagree about your position.
-](https://china-arrival-guide.pages.dev/guides/language-and-translation/)[
+](https://chinaarrival.xyz/guides/language-and-translation/)[
 - Culture
 
 ### Tipping and etiquette
 
 Where tipping applies, table manners, chopstick basics and temple courtesy — custom, not law.
-](https://china-arrival-guide.pages.dev/guides/tipping-and-etiquette/)[
+](https://chinaarrival.xyz/guides/tipping-and-etiquette/)[
 - Planning
 
 ### Best time to visit
 
 Season by season: weather strengths, summer heat and typhoon exposure, winter budgets, and how holiday weeks hit crowds and prices.
-](https://china-arrival-guide.pages.dev/guides/best-time-to-visit/)[
+](https://chinaarrival.xyz/guides/best-time-to-visit/)[
 - Planning
 
 ### Budgeting a China trip
 
 Indicative daily costs by travel style and city tier, where the money goes, payment tips and a sample one-week planning envelope.
-](https://china-arrival-guide.pages.dev/guides/trip-budget/)[
+](https://chinaarrival.xyz/guides/trip-budget/)[
 - Safety
 
 ### Staying safe in China
 
 Visitor-facing scams and how to defuse them, the emergency numbers worth saving, document habits, and what consulates can do.
-](https://china-arrival-guide.pages.dev/guides/staying-safe/)[
+](https://chinaarrival.xyz/guides/staying-safe/)[
 - Money
 
 ### Travel insurance for China
 
 The clauses that actually matter — medical limits, evacuation, exclusions, direct billing — plus the paperwork that keeps a claim painless.
-](https://china-arrival-guide.pages.dev/guides/travel-insurance/)[
+](https://chinaarrival.xyz/guides/travel-insurance/)[
 - Family
 
 ### Travelling with children
 
 Documents and child tickets, prams on rail and metro, realistic pacing, food and water basics, and where family logistics work well.
-](https://china-arrival-guide.pages.dev/guides/china-with-kids/)[
+](https://chinaarrival.xyz/guides/china-with-kids/)[
 - Destinations
 
 ### City starter guides
 
 Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin, Chongqing and Suzhou — what to see, how to arrive and how long to stay, with policy notes kept separate from opinion.
-](https://china-arrival-guide.pages.dev/destinations/)
+](https://chinaarrival.xyz/destinations/)
 
 ## Where we get our facts
 
-Each guide links back to the primary source it relies on — the National Immigration Administration, tax and customs authorities, local government portals — and states how recently it was checked. Read the [full methodology](https://china-arrival-guide.pages.dev/methodology/) and the [policy change log](https://china-arrival-guide.pages.dev/policy-log/).
+Each guide links back to the primary source it relies on — the National Immigration Administration, tax and customs authorities, local government portals — and states how recently it was checked. Read the [full methodology](https://chinaarrival.xyz/methodology/) and the [policy change log](https://chinaarrival.xyz/policy-log/).
 
 Common questions
 
@@ -1080,7 +1080,7 @@ They cover how to enter, pay, move and stay. For places, see the city starter pa
 
 ## Accommodation Rules in China: 24-Hour Filing | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/accommodation-registration/
+URL: https://chinaarrival.xyz/guides/accommodation-registration/
 
 # Accommodation registration in China
 
@@ -1153,7 +1153,7 @@ Either the guest or the host can file. Because the host knows the property detai
 
 ## Arriving at a Chinese Airport: After Landing | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/arriving-at-airports/
+URL: https://chinaarrival.xyz/guides/arriving-at-airports/
 
 # Arriving at a Chinese airport
 
@@ -1178,13 +1178,13 @@ Diagram is wider than your screen — swipe sideways to see all five steps.
 
 ## Documents to keep handy
 
-- Passport (with valid entry permission where required — see the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/)).
+- Passport (with valid entry permission where required — see the [visa checker](https://chinaarrival.xyz/tools/visa-checker/)).
 
 - Hotel booking confirmation, ideally with the property's Chinese name and address.
 
 - Return or onward ticket details if your scheme requires proof of onward travel.
 
-- A payment method that works locally — see [paying in China](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+- A payment method that works locally — see [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
 
 ## Getting in
 
@@ -1192,9 +1192,9 @@ Diagram is wider than your screen — swipe sideways to see all five steps.
 
 - Official taxis: use the ranked stand, not touts inside the hall; the meter should run.
 
-- Ride-hailing: apps work once you are connected — see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/).
+- Ride-hailing: apps work once you are connected — see [getting around](https://chinaarrival.xyz/guides/getting-around/).
 
-- SIM and Wi-Fi: see [connectivity](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/).
+- SIM and Wi-Fi: see [connectivity](https://chinaarrival.xyz/guides/esim-and-connectivity/).
 
 Scope note: this is general visitor guidance, not a statement of legal procedure. Entry, customs and health formalities change with little notice; verify the current rules for your nationality and arrival airport on official channels before travel.
 
@@ -1202,7 +1202,7 @@ Scope note: this is general visitor guidance, not a statement of legal procedure
 
 - [National Immigration Administration](https://www.nia.gov.cn/) — entry and exit formalities.
 
-- Entry-permission figures elsewhere on this site come from the NIA publications listed in our [methodology](https://china-arrival-guide.pages.dev/methodology/); check your own case with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry-permission figures elsewhere on this site come from the NIA publications listed in our [methodology](https://chinaarrival.xyz/methodology/); check your own case with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
 Common questions
 
@@ -1222,7 +1222,7 @@ Major airports connect by metro or airport express rail, official taxi ranks and
 
 ## Best Time to Visit China: Seasons & Crowds | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/best-time-to-visit/
+URL: https://chinaarrival.xyz/guides/best-time-to-visit/
 
 # Best time to visit
 
@@ -1267,7 +1267,7 @@ Scope note: seasonal patterns and holiday effects are general guidance compiled 
 
 - [China Meteorological Administration](https://www.cma.gov.cn/) — authoritative weather and climate reference.
 
-- Entry-permission and visa-free content elsewhere on this site is sourced separately; see our [methodology](https://china-arrival-guide.pages.dev/methodology/) and [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry-permission and visa-free content elsewhere on this site is sourced separately; see our [methodology](https://chinaarrival.xyz/methodology/) and [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
 Common questions
 
@@ -1287,7 +1287,7 @@ Southern and central cities can be very hot and humid from June to August, while
 
 ## China Visa Application Guide: Types, Documents and Process
 
-URL: https://china-arrival-guide.pages.dev/guides/china-visa-application/
+URL: https://chinaarrival.xyz/guides/china-visa-application/
 
 # Applying for a Chinese visa
 
@@ -1299,11 +1299,11 @@ Checked against official sources 2026-11-30
 
 ## First: check whether you need one
 
-China's visa-free arrangements cover many passports for ordinary tourism — the unilateral 30-day waiver, Hainan's own scheme, and the 240-hour transit. If any of them matches your nationality and route, no visa application is needed. Start with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/), then read the matching scheme page:
+China's visa-free arrangements cover many passports for ordinary tourism — the unilateral 30-day waiver, Hainan's own scheme, and the 240-hour transit. If any of them matches your nationality and route, no visa application is needed. Start with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/), then read the matching scheme page:
 
-- [240-hour visa-free transit](https://china-arrival-guide.pages.dev/guides/transit-visa/) — passing through China en route elsewhere.
+- [240-hour visa-free transit](https://chinaarrival.xyz/guides/transit-visa/) — passing through China en route elsewhere.
 
-- [Hainan 30-day visa-free](https://china-arrival-guide.pages.dev/guides/hainan-visa-free/) — trips confined to the island.
+- [Hainan 30-day visa-free](https://chinaarrival.xyz/guides/hainan-visa-free/) — trips confined to the island.
 
 When none applies — wrong nationality, longer stay, work or study, or a purpose the waivers exclude — you apply for a visa before travel.
 
@@ -1405,7 +1405,7 @@ Allow several weeks for most destinations, more in peak season, to absorb form c
 
 ## Travelling in China with Children: Practical Planning Notes
 
-URL: https://china-arrival-guide.pages.dev/guides/china-with-kids/
+URL: https://chinaarrival.xyz/guides/china-with-kids/
 
 # Travelling in China with children
 
@@ -1443,7 +1443,7 @@ Families with children attract friendly attention, including comments and photog
 
 ## Where family travel works well
 
-The [starter-guide cities](https://china-arrival-guide.pages.dev/destinations/) are realistic anchors because their international hospitals, metro systems and family hotels make the logistics simple — Beijing and Shanghai for infrastructure, Chengdu and Hangzhou for a gentler pace, Guilin for a slower outdoor rhythm.
+The [starter-guide cities](https://chinaarrival.xyz/destinations/) are realistic anchors because their international hospitals, metro systems and family hotels make the logistics simple — Beijing and Shanghai for infrastructure, Chengdu and Hangzhou for a gentler pace, Guilin for a slower outdoor rhythm.
 
 Rules quoted here change; this page gives orientation, not guarantees. Verify ticket, visa and facility rules through the official channels for each operator, and take health questions to a qualified clinician.
 
@@ -1465,7 +1465,7 @@ Children are more sensitive to unfamiliar food and water, so favour freshly cook
 
 ## Getting Connected in China: SIM, eSIM and Data | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/
+URL: https://chinaarrival.xyz/guides/esim-and-connectivity/
 
 # Getting connected in China
 
@@ -1536,7 +1536,7 @@ Alipay, WeChat, rail ticketing and ride-hailing all typically verify accounts by
 
 ## Getting Around China: Trains, Metro, Taxis | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/getting-around/
+URL: https://chinaarrival.xyz/guides/getting-around/
 
 # Getting around China
 
@@ -1573,11 +1573,11 @@ Shenzhen completed tap-entry with international bank cards across all fare gates
 
 - Save your hotel address in Chinese characters on your phone, and screenshot bookings — drivers and staff read Chinese faster than pinyin.
 
-- Download offline map packs before heading to areas with weaker coverage (see [connectivity guide](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/)).
+- Download offline map packs before heading to areas with weaker coverage (see [connectivity guide](https://chinaarrival.xyz/guides/esim-and-connectivity/)).
 
 - Long-distance trains sell out around public holidays; book as soon as your dates are firm.
 
-- If your itinerary crosses a port of entry, check whether your entry permission covers the whole route — see the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/) and each policy's geographic scope.
+- If your itinerary crosses a port of entry, check whether your entry permission covers the whole route — see the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) and each policy's geographic scope.
 
 Check the geographic scope of your entry permission. Some visa-free arrangements restrict movement to particular provinces or require you to enter and leave through designated ports. Rail travel is unrestricted once you are legally in the country, but the entry terms are not.
 
@@ -1607,7 +1607,7 @@ Ride-hailing apps work once you have connectivity and a working payment method, 
 
 ## Visiting the Great Wall: Sections and Transport | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/great-wall/
+URL: https://chinaarrival.xyz/guides/great-wall/
 
 # Visiting the Great Wall
 
@@ -1664,7 +1664,7 @@ Scope note: section characterisations and transport suggestions are editorial ju
 
 - [Beijing Municipal Government English portal](https://english.beijing.gov.cn/) — visitor information and official links for the capital's attractions.
 
-- Entry-permission notes on this page follow the national policy dataset in [our methodology](https://china-arrival-guide.pages.dev/methodology/); check your own case with the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/).
+- Entry-permission notes on this page follow the national policy dataset in [our methodology](https://chinaarrival.xyz/methodology/); check your own case with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
 Common questions
 
@@ -1684,7 +1684,7 @@ Most major sections sell tickets through their own official channels (official W
 
 ## Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/hainan-visa-free/
+URL: https://chinaarrival.xyz/guides/hainan-visa-free/
 
 # Hainan 30-day visa-free entry
 
@@ -1725,9 +1725,9 @@ Diagram is wider than your screen — swipe sideways to read every rule.
 
 | Onward ticket | Not required | Not required | Required
 
-Use the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/) to see every scheme that matches your passport at once.
+Use the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) to see every scheme that matches your passport at once.
 
-Confirm before you rely on it. Visa-free access is an eligibility, not a guarantee of entry; border officers decide at the desk. Check the NIA publications linked below shortly before travel, and see our [methodology](https://china-arrival-guide.pages.dev/methodology/).
+Confirm before you rely on it. Visa-free access is an eligibility, not a guarantee of entry; border officers decide at the desk. Check the NIA publications linked below shortly before travel, and see our [methodology](https://chinaarrival.xyz/methodology/).
 
 ## Sources
 
@@ -1753,7 +1753,7 @@ No. Hainan covers 61 countries with entry and exit through Hainan only; the 240-
 
 ## Language and Translation in China: Apps & VPN | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/language-and-translation/
+URL: https://chinaarrival.xyz/guides/language-and-translation/
 
 # Language and translation
 
@@ -1780,7 +1780,7 @@ Diagram is wider than your screen — swipe sideways to read every panel.
 
 - Arrange a working VPN before you land; testing and installing one inside China is harder.
 
-- Local substitutes handle messaging (WeChat), maps (Amap), taxi hailing (Didi) and payments ([Alipay / WeChat Pay](https://china-arrival-guide.pages.dev/guides/pay-in-china/)), so a trip can run fully on domestic apps.
+- Local substitutes handle messaging (WeChat), maps (Amap), taxi hailing (Didi) and payments ([Alipay / WeChat Pay](https://chinaarrival.xyz/guides/pay-in-china/)), so a trip can run fully on domestic apps.
 
 ## Maps
 
@@ -1792,7 +1792,7 @@ Diagram is wider than your screen — swipe sideways to read every panel.
 
 - Save destinations by their Chinese names, and keep a screenshot of your hotel's booking page in both languages.
 
-Scope note: availability of foreign services changes with regulation and is reported here as general guidance for the 2026–27 period; test your own setup on arrival and see [our methodology](https://china-arrival-guide.pages.dev/methodology/).
+Scope note: availability of foreign services changes with regulation and is reported here as general guidance for the 2026–27 period; test your own setup on arrival and see [our methodology](https://chinaarrival.xyz/methodology/).
 
 Common questions
 
@@ -1812,7 +1812,7 @@ Domestic apps such as Amap (Gaode) match local addressing and transit data and a
 
 ## Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/pay-in-china/
+URL: https://chinaarrival.xyz/guides/pay-in-china/
 
 # Paying in China as a foreign visitor
 
@@ -1857,11 +1857,11 @@ Diagram is wider than your screen — swipe sideways to see both routes.
 
 - Taxis. Card acceptance in taxis is inconsistent even in big cities; ride-hailing apps or cash are more reliable.
 
-- App-level signup. You generally need a working phone number to receive verification codes when registering Alipay or WeChat — see our [connectivity guide](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/).
+- App-level signup. You generally need a working phone number to receive verification codes when registering Alipay or WeChat — see our [connectivity guide](https://chinaarrival.xyz/guides/esim-and-connectivity/).
 
 ## Before you rely on this
 
-This guide summarises publicly published information and is not financial or legal advice. Limits, supported networks and merchant coverage change; confirm current terms inside the Alipay and WeChat apps, with your card issuer, and with the merchant before paying. See our [methodology and source grading](https://china-arrival-guide.pages.dev/methodology/).
+This guide summarises publicly published information and is not financial or legal advice. Limits, supported networks and merchant coverage change; confirm current terms inside the Alipay and WeChat apps, with your card issuer, and with the merchant before paying. See our [methodology and source grading](https://chinaarrival.xyz/methodology/).
 
 ## Sources
 
@@ -1869,7 +1869,7 @@ This guide summarises publicly published information and is not financial or leg
 
 - Beijing Chaoyang District Government, ["Overseas bank cards accepted by Weixin Pay and Alipay"](https://english.bjchy.gov.cn/overseas-bank-cards-accepted-weixin-pay-and-alipay) — binding steps and supported card networks.
 
-- State Taxation Administration policy database, departure tax refund notices (see the [tax refund guide](https://china-arrival-guide.pages.dev/guides/tax-refund/)).
+- State Taxation Administration policy database, departure tax refund notices (see the [tax refund guide](https://chinaarrival.xyz/guides/tax-refund/)).
 
 Common questions
 
@@ -1889,7 +1889,7 @@ Selected Alipay+ partner wallets from other markets can scan mainland Alipay cod
 
 ## Staying Safe in China: Scams and Emergency Numbers
 
-URL: https://china-arrival-guide.pages.dev/guides/staying-safe/
+URL: https://chinaarrival.xyz/guides/staying-safe/
 
 # Staying safe in China
 
@@ -1921,7 +1921,7 @@ Most visitors experience China as orderly and quiet at street level, with police
 
 - Use traceable transport. Ride-hailing apps record the route and driver; unmarked taxis negotiated at the kerb are where overcharging concentrates.
 
-- Keep cards moving. Use mobile wallets for daily spending and withdraw only what a day needs, sized to the payment limits described in [paying in China](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+- Keep cards moving. Use mobile wallets for daily spending and withdraw only what a day needs, sized to the payment limits described in [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
 
 - Mind the crowds. Pickpocketing peaks at metro doors, night markets and packed sightseeing platforms — the same rule as any big city.
 
@@ -1969,7 +1969,7 @@ Decline firmly, leave the situation and do not hand over your passport or cards.
 
 ## China Departure Tax Refund: Rules and Rates | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/tax-refund/
+URL: https://chinaarrival.xyz/guides/tax-refund/
 
 # China's departure tax refund, explained
 
@@ -2038,7 +2038,7 @@ Since 2026 the process supports fully paperless handling, and instant-refund app
 
 - Leaving from a port without a refund counter for your channel; check before you plan the route.
 
-Not financial advice. Rates, caps and inspection practice are set by the tax and customs authorities and are adjusted from time to time. Confirm the current figures at the refund counter or with the agency (whose signage appears in refund stores and airports). See our [source grading](https://china-arrival-guide.pages.dev/methodology/).
+Not financial advice. Rates, caps and inspection practice are set by the tax and customs authorities and are adjusted from time to time. Confirm the current figures at the refund counter or with the agency (whose signage appears in refund stores and airports). See our [source grading](https://chinaarrival.xyz/methodology/).
 
 ## Sources
 
@@ -2068,7 +2068,7 @@ From 1 July 2026, applications under 10,000 yuan are spot-checked rather than ph
 
 ## Tipping and Everyday Etiquette in China | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/tipping-and-etiquette/
+URL: https://chinaarrival.xyz/guides/tipping-and-etiquette/
 
 # Tipping and etiquette
 
@@ -2133,7 +2133,7 @@ Do not stick chopsticks upright in a bowl of rice, do not point them at people, 
 
 ## China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/guides/transit-visa/
+URL: https://chinaarrival.xyz/guides/transit-visa/
 
 # China's 240-hour visa-free transit
 
@@ -2166,7 +2166,7 @@ Ordinary passports of the following nationalities are covered (rendered from our
 
 | Movement scope | 24 provinces | Nationwide
 
-Some nationalities appear on both lists. Use the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/) to see everything that matches your passport at once.
+Some nationalities appear on both lists. Use the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) to see everything that matches your passport at once.
 
 ## Planning checklist
 
@@ -2180,7 +2180,7 @@ Some nationalities appear on both lists. Use the [visa checker](https://china-ar
 
 - Carry proof of funds and bookings in case border officers ask — the same preparation as any visa-free entry.
 
-Rules change frequently. This page renders its figures from our dataset, last verified 2026-11-26, which in turn tracks National Immigration Administration publications. Confirm your specific route on the NIA site or with your airline before travel. See our [methodology](https://china-arrival-guide.pages.dev/methodology/).
+Rules change frequently. This page renders its figures from our dataset, last verified 2026-11-26, which in turn tracks National Immigration Administration publications. Confirm your specific route on the NIA site or with your airline before travel. See our [methodology](https://chinaarrival.xyz/methodology/).
 
 ## Sources
 
@@ -2206,7 +2206,7 @@ No. The unilateral visa-free scheme covers 50 countries for stays up to 30 days 
 
 ## Travel Insurance for China: What to Check Before You Buy
 
-URL: https://china-arrival-guide.pages.dev/guides/travel-insurance/
+URL: https://chinaarrival.xyz/guides/travel-insurance/
 
 # Travel insurance for China
 
@@ -2254,7 +2254,7 @@ Purchase before departure, from a provider regulated where you live, and keep th
 
 - Report early. Call the insurer's assistance line before large treatments where the policy allows it — many require prior approval.
 
-- Keep every paper. Receipts, invoices, diagnostic reports and discharge summaries, plus a police report for any theft or loss; see [staying safe](https://china-arrival-guide.pages.dev/guides/staying-safe/).
+- Keep every paper. Receipts, invoices, diagnostic reports and discharge summaries, plus a police report for any theft or loss; see [staying safe](https://chinaarrival.xyz/guides/staying-safe/).
 
 - Photograph damage and note times and places while fresh.
 
@@ -2280,7 +2280,7 @@ Keep every receipt, invoice and diagnostic report, get a police report for theft
 
 ## China Travel Budget Guide: Daily Costs by City and Style
 
-URL: https://china-arrival-guide.pages.dev/guides/trip-budget/
+URL: https://chinaarrival.xyz/guides/trip-budget/
 
 # Budgeting a China trip
 
@@ -2312,17 +2312,17 @@ Two people sharing a room usually land below the per-person sum because lodging 
 
 - Lodging. The largest lever. Big cities command big premiums; the same room class drops sharply one tier down.
 
-- Intercity transport. High-speed rail second class is priced consistently and is often cheaper than flying once airport time counts; see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/).
+- Intercity transport. High-speed rail second class is priced consistently and is often cheaper than flying once airport time counts; see [getting around](https://chinaarrival.xyz/guides/getting-around/).
 
 - Food. Local breakfasts, noodle shops and canteen-style lunches anchor the budget end; hotel breakfasts and imported menus anchor the other.
 
 - Attractions and tickets. Major landmarks charge admission, some require timed online booking; many museums, parks and temple grounds are free or cheap.
 
-- Connectivity and incidentals. A travel eSIM or local SIM is a minor line item with outsized convenience — see [connectivity](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/).
+- Connectivity and incidentals. A travel eSIM or local SIM is a minor line item with outsized convenience — see [connectivity](https://chinaarrival.xyz/guides/esim-and-connectivity/).
 
 ## City tiers at a glance
 
-The nine [starter-guide cities](https://china-arrival-guide.pages.dev/destinations/) are useful anchors for pricing:
+The nine [starter-guide cities](https://chinaarrival.xyz/destinations/) are useful anchors for pricing:
 
 | Tier | Cities | Budget note
 
@@ -2342,7 +2342,7 @@ For two travellers at the mid-range band — say four nights in one major city, 
 
 - Eat where the queues are local. Meal costs fall sharply away from hotel strips.
 
-- Use mobile wallets with the right link. A correctly linked overseas card avoids repeated ATM trips and their per-withdrawal limits — see [paying in China](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+- Use mobile wallets with the right link. A correctly linked overseas card avoids repeated ATM trips and their per-withdrawal limits — see [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
 
 - Time around the holiday calendar. Even a few days either side of peak weeks changes airfare and hotel rates far more than any discount code.
 
@@ -2366,7 +2366,7 @@ A common planning envelope for two mid-range travellers runs from roughly six to
 
 ## Methodology, sources and change log | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/methodology/
+URL: https://chinaarrival.xyz/methodology/
 
 Trust & sources
 
@@ -2416,7 +2416,7 @@ China Arrival Guide is an independent editorial project. We are not a government
 
 | 2026-11-26 | Initial publication of the visa / entry eligibility dataset: unilateral visa-free list (50 countries, as published 2026-02-17), 240-hour transit list (57 countries, as published 2026-08-20), Hainan 30-day list (61 countries) and the other regional group waivers. | NIA policy pages c1731154 / c1731205 / c1699641
 
-| 2026-11-26 | Published five practical guides (payments, connectivity, transport, accommodation registration, departure tax refund) and the Chengdu starter page, each with a visible verification date and primary-source links. Added the standalone [policy change log](https://china-arrival-guide.pages.dev/policy-log/). | Shanghai / Beijing government portals; NIA c1806139 & c1771613; STA 商消费发〔2026〕74号; Shenzhen Daily via PBOC Shenzhen Branch
+| 2026-11-26 | Published five practical guides (payments, connectivity, transport, accommodation registration, departure tax refund) and the Chengdu starter page, each with a visible verification date and primary-source links. Added the standalone [policy change log](https://chinaarrival.xyz/policy-log/). | Shanghai / Beijing government portals; NIA c1806139 & c1771613; STA 商消费发〔2026〕74号; Shenzhen Daily via PBOC Shenzhen Branch
 
 | 2026-11-26 | Added city starter pages (Beijing, Shanghai, Xi'an, Hangzhou), entry-rule deep dives (240-hour transit, Hainan 30-day visa-free) rendered from the single policy dataset, a 404 page, and a site-wide FAQPage structured-data layer. All figures on these pages derive from assets/data/policy.json rather than being typed into HTML. | NIA policy pages (c1731154 / c1731205 / c1699641); editorial city content marked as recommendation, not policy
 
@@ -2460,37 +2460,37 @@ China Arrival Guide is an independent editorial project. We are not a government
 
 | 2026-11-27 | Responsive image delivery: every photograph now has a WebP source plus a 500px small variant, wired through <picture>/srcset/sizes so phones fetch roughly 15–30 KB instead of the 1000px file; the hero was resized to its actual display width (960px) and preloaded with fetchpriority=high. Added a print stylesheet that hides navigation, actions, FAQ and footer, strips card chrome and appends outbound URLs, so guides export cleanly to PDF. | Performance and utility; verified by desktop/mobile screenshots and a rendered PDF
 
-| 2026-11-27 | Added a currency converter tool ([/tools/currency-converter/](https://china-arrival-guide.pages.dev/tools/currency-converter/)) driven by a dated reference-rate dataset (assets/data/rates.json — European Central Bank rates republished via Frankfurter, dated 2026-11-26) with an embedded fallback so it keeps working if the fetch fails. The page shows the result inline, the unit rate, the dataset date and source, plus a disclaimer linking to the payments guide; it carries the standard FAQPage block and was added to navigation and footer link lists on all other pages. | Utility tool; reference rates only, not live market data
+| 2026-11-27 | Added a currency converter tool ([/tools/currency-converter/](https://chinaarrival.xyz/tools/currency-converter/)) driven by a dated reference-rate dataset (assets/data/rates.json — European Central Bank rates republished via Frankfurter, dated 2026-11-26) with an embedded fallback so it keeps working if the fetch fails. The page shows the result inline, the unit rate, the dataset date and source, plus a disclaimer linking to the payments guide; it carries the standard FAQPage block and was added to navigation and footer link lists on all other pages. | Utility tool; reference rates only, not live market data
 
 | 2026-11-27 | Extended structured data to all 12 guides and 9 city pages with an Article block whose headline, description, dateModified and mainEntityOfPage are generated from each page's own title, meta description, verification date and canonical link. Added scripts/inject-article-schema.py (idempotent), taught the deployment finisher to absolutise mainEntityOfPage, and extended scripts/check-site.py to fail if a guide or city page lacks exactly one consistent Article block. | Schema.org structured data; internal consistency audit
 
-| 2026-11-27 | Added two self-drawn process diagrams as inline SVG, styled with our own design tokens so they follow light/dark themes and print: a payment-route diagram on [paying in China](https://china-arrival-guide.pages.dev/guides/pay-in-china/) (mobile-wallet default vs card/cash fallbacks) and an eligibility-pipeline diagram on [240-hour transit](https://china-arrival-guide.pages.dev/guides/transit-visa/) (four conditions plus the overstay warning). Each carries a descriptive <title>; on narrow screens the diagrams scroll horizontally with a hint, so text stays legible instead of shrinking. | Editorial visualisation; no third-party assets, verified by desktop and mobile screenshots
+| 2026-11-27 | Added two self-drawn process diagrams as inline SVG, styled with our own design tokens so they follow light/dark themes and print: a payment-route diagram on [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) (mobile-wallet default vs card/cash fallbacks) and an eligibility-pipeline diagram on [240-hour transit](https://chinaarrival.xyz/guides/transit-visa/) (four conditions plus the overstay warning). Each carries a descriptive <title>; on narrow screens the diagrams scroll horizontally with a hint, so text stays legible instead of shrinking. | Editorial visualisation; no third-party assets, verified by desktop and mobile screenshots
 
-| 2026-11-27 | Added an interactive [packing checklist](https://china-arrival-guide.pages.dev/tools/packing-checklist/) tool: 18 items across documents & money, connectivity & apps and pre-flight tasks, each linking to the relevant guide, with a progress bar and ticks remembered on the device only (localStorage, nothing transmitted). The page carries the standard FAQPage block, and the tool was added to navigation and footer link lists on all other pages. | Utility tool; planning aid, not legal or entry advice
+| 2026-11-27 | Added an interactive [packing checklist](https://chinaarrival.xyz/tools/packing-checklist/) tool: 18 items across documents & money, connectivity & apps and pre-flight tasks, each linking to the relevant guide, with a progress bar and ticks remembered on the device only (localStorage, nothing transmitted). The page carries the standard FAQPage block, and the tool was added to navigation and footer link lists on all other pages. | Utility tool; planning aid, not legal or entry advice
 
 | 2026-11-27 | Full dark-theme visual re-verification across the home page, two guides with diagrams, one city page and all three tools, rendered with the dark palette forced on a throwaway copy of the tree (headless Chrome cannot be switched by flag reliably). One real defect found and fixed: input[type="number"] fields (currency converter, tax-refund estimator) were outside the form styling rule and rendered as bright white boxes in dark mode; they now share the same surface, border and focus styles as text inputs and selects. No other contrast, overflow or unreadable-text issues observed. | Dark-mode fidelity; verified by screenshots of 8 representative pages
 
-| 2026-11-27 | Added three more self-drawn SVG diagrams in the same token-styled, print-safe, horizontally scrollable pattern: a data-choice decision tree on [getting connected](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/) (mainland-SMS question first, then trip length), a five-step arrival pipeline on [arriving at airports](https://china-arrival-guide.pages.dev/guides/arriving-at-airports/), and an intercity-plus-city transport overview on [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/). Each carries a descriptive <title> and a mobile swipe hint, and was checked on desktop and narrow widths plus once in the forced-dark render. | Editorial visualisation; no third-party assets, verified by screenshots
+| 2026-11-27 | Added three more self-drawn SVG diagrams in the same token-styled, print-safe, horizontally scrollable pattern: a data-choice decision tree on [getting connected](https://chinaarrival.xyz/guides/esim-and-connectivity/) (mainland-SMS question first, then trip length), a five-step arrival pipeline on [arriving at airports](https://chinaarrival.xyz/guides/arriving-at-airports/), and an intercity-plus-city transport overview on [getting around](https://chinaarrival.xyz/guides/getting-around/). Each carries a descriptive <title> and a mobile swipe hint, and was checked on desktop and narrow widths plus once in the forced-dark render. | Editorial visualisation; no third-party assets, verified by screenshots
 
-| 2026-11-27 | Added a nine-city comparison matrix to the [destinations hub](https://china-arrival-guide.pages.dev/destinations/) — realistic day counts, air/rail gateways and "known for" notes per city, with every figure drawn from the city pages themselves. Also published llms.txt at the site root: an AI-crawler reading guide that groups the guides, tools, cities and trust pages, states which claims are sourced versus editorial, surfaces verification dates and warns that entry-rule figures change — aimed at generative engines (ChatGPT, Perplexity and similar) quoting this site. | Practical comparison content; GEO discoverability
+| 2026-11-27 | Added a nine-city comparison matrix to the [destinations hub](https://chinaarrival.xyz/destinations/) — realistic day counts, air/rail gateways and "known for" notes per city, with every figure drawn from the city pages themselves. Also published llms.txt at the site root: an AI-crawler reading guide that groups the guides, tools, cities and trust pages, states which claims are sourced versus editorial, surfaces verification dates and warns that entry-rule figures change — aimed at generative engines (ChatGPT, Perplexity and similar) quoting this site. | Practical comparison content; GEO discoverability
 
-| 2026-11-27 | Two more self-drawn SVG diagrams in the same token-styled pattern: an accommodation-registration responsibility flow on [accommodation registration](https://china-arrival-guide.pages.dev/guides/accommodation-registration/) (hotel reports vs 24-hour filing elsewhere, with the official channels), and a Great Wall section spectrum on [the Great Wall](https://china-arrival-guide.pages.dev/guides/great-wall/) placing Badaling through Jiankou from restored-and-busy to wild-and-quiet. Both verified on desktop and narrow widths; overlapping labels and a clipped caption found in review were fixed before sign-off. | Editorial visualisation; no third-party assets, verified by screenshots
+| 2026-11-27 | Two more self-drawn SVG diagrams in the same token-styled pattern: an accommodation-registration responsibility flow on [accommodation registration](https://chinaarrival.xyz/guides/accommodation-registration/) (hotel reports vs 24-hour filing elsewhere, with the official channels), and a Great Wall section spectrum on [the Great Wall](https://chinaarrival.xyz/guides/great-wall/) placing Badaling through Jiankou from restored-and-busy to wild-and-quiet. Both verified on desktop and narrow widths; overlapping labels and a clipped caption found in review were fixed before sign-off. | Editorial visualisation; no third-party assets, verified by screenshots
 
-| 2026-11-27 | Added a four-season overview diagram to [best time to visit](https://china-arrival-guide.pages.dev/guides/best-time-to-visit/) — spring, summer, autumn and winter cards with their trade-offs, autumn marked as the widely preferred window and a caption flagging that holiday surges outweigh weather in their weeks. Same token-styled, print-safe, horizontally scrollable SVG pattern; verified on desktop and narrow widths. | Editorial visualisation; no third-party assets, verified by screenshots
+| 2026-11-27 | Added a four-season overview diagram to [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) — spring, summer, autumn and winter cards with their trade-offs, autumn marked as the widely preferred window and a caption flagging that holiday surges outweigh weather in their weeks. Same token-styled, print-safe, horizontally scrollable SVG pattern; verified on desktop and narrow widths. | Editorial visualisation; no third-party assets, verified by screenshots
 
 | 2026-11-27 | Hardened scripts/check-site.py with accessibility and structure invariants: exactly one <h1> per page, no heading-level skips inside <main>, every <img> needs a non-empty alt plus explicit width/height, and no link may render empty text. Six pages had real h1→h3 skips (hub card grids, checklist categories); fixed with visually-hidden section headings and by promoting the hidden data-error notice titles to <h2>. The site now reports problems=0 under the extended checks. | Accessibility and long-term maintainability
 
-| 2026-11-27 | Completed the guide illustration set with four more self-drawn SVG diagrams in the same token-styled, print-safe pattern: a three-layer language plan on [language and translation](https://china-arrival-guide.pages.dev/guides/language-and-translation/) (prepare before landing · camera / speech / written in the moment · domestic-app substitutes), a three-setting tipping overview on [tipping and etiquette](https://china-arrival-guide.pages.dev/guides/tipping-and-etiquette/) (everyday not expected · hotels optional · tours customary), the three boundaries of the [Hainan visa-free](https://china-arrival-guide.pages.dev/guides/hainan-visa-free/) waiver beside its 30-day core, and a four-step process on [departure tax refund](https://china-arrival-guide.pages.dev/guides/tax-refund/). Every one of the 12 guides now carries at least one diagram; each was verified on desktop and narrow widths, and one long line inside the refund process boxes was shortened to keep text inside the card borders. | Editorial visualisation; full guide coverage, no third-party assets
+| 2026-11-27 | Completed the guide illustration set with four more self-drawn SVG diagrams in the same token-styled, print-safe pattern: a three-layer language plan on [language and translation](https://chinaarrival.xyz/guides/language-and-translation/) (prepare before landing · camera / speech / written in the moment · domestic-app substitutes), a three-setting tipping overview on [tipping and etiquette](https://chinaarrival.xyz/guides/tipping-and-etiquette/) (everyday not expected · hotels optional · tours customary), the three boundaries of the [Hainan visa-free](https://chinaarrival.xyz/guides/hainan-visa-free/) waiver beside its 30-day core, and a four-step process on [departure tax refund](https://chinaarrival.xyz/guides/tax-refund/). Every one of the 12 guides now carries at least one diagram; each was verified on desktop and narrow widths, and one long line inside the refund process boxes was shortened to keep text inside the card borders. | Editorial visualisation; full guide coverage, no third-party assets
 
-| 2026-11-27 | Expanded the [destinations hub](https://china-arrival-guide.pages.dev/destinations/) comparison matrix from four to six columns: each city now also carries a regional season note (generalised from the [best time to visit](https://china-arrival-guide.pages.dev/guides/best-time-to-visit/) guide) and a “pairs with” suggestion that follows the gateway and high-speed-rail facts on the city pages, plus a footnote reminding visitors that Hong Kong and Macao are SARs with separate entry documents. The sourcing note above the table was rewritten to say where each column comes from. Verified on desktop and narrow widths. | Practical comparison content; every cell traceable to an existing page
+| 2026-11-27 | Expanded the [destinations hub](https://chinaarrival.xyz/destinations/) comparison matrix from four to six columns: each city now also carries a regional season note (generalised from the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide) and a “pairs with” suggestion that follows the gateway and high-speed-rail facts on the city pages, plus a footnote reminding visitors that Hong Kong and Macao are SARs with separate entry documents. The sourcing note above the table was rewritten to say where each column comes from. Verified on desktop and narrow widths. | Practical comparison content; every cell traceable to an existing page
 
-| 2026-11-27 | Fixed a real print defect on every diagram: @media print inherited the screen rules overflow-x:auto and min-width:760px, so printed pages clipped the right side of each SVG and even printed a scrollbar track. The print block now resets both properties so diagrams scale to the full text width. Verified by rendering two guides with wide diagrams ([best time to visit](https://china-arrival-guide.pages.dev/guides/best-time-to-visit/), [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/)) to PDF with headless Chrome and inspecting every page image: all cards, arrows and captions now print complete, with no regression to screen layouts. | Print fidelity; verified by rendered PDF page images
+| 2026-11-27 | Fixed a real print defect on every diagram: @media print inherited the screen rules overflow-x:auto and min-width:760px, so printed pages clipped the right side of each SVG and even printed a scrollbar track. The print block now resets both properties so diagrams scale to the full text width. Verified by rendering two guides with wide diagrams ([best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/), [getting around](https://chinaarrival.xyz/guides/getting-around/)) to PDF with headless Chrome and inspecting every page image: all cards, arrows and captions now print complete, with no regression to screen layouts. | Print fidelity; verified by rendered PDF page images
 
-| 2026-11-27 | Hardened the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/) failure path: if the policy dataset fails to load, submitting the form previously cleared the “data unavailable” warning and then threw on the missing data, leaving a blank result. assets/js/visa-checker.js now guards render() on the loaded dataset and re-shows the warning with an explanatory message. Verified by serving a throwaway copy of the site with policy.json removed and auto-submitting “Japan”: the warning persists in the DOM after the submit attempt, and the normal data-loaded path is unchanged. | Tool robustness; verified against a dataset-less copy
+| 2026-11-27 | Hardened the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) failure path: if the policy dataset fails to load, submitting the form previously cleared the “data unavailable” warning and then threw on the missing data, leaving a blank result. assets/js/visa-checker.js now guards render() on the loaded dataset and re-shows the warning with an explanatory message. Verified by serving a throwaway copy of the site with policy.json removed and auto-submitting “Japan”: the warning persists in the DOM after the submit attempt, and the normal data-loaded path is unchanged. | Tool robustness; verified against a dataset-less copy
 
 | 2026-11-27 | Extended scripts/check-site.py with a data-parity rule: the converter’s embedded FALLBACK (used when rates.json cannot be fetched) must match the dataset in both date and every exchange rate, so the offline path can no longer silently serve stale reference rates. Verified by temporarily altering the fallback date — the check fails with a clear FALLBACK date=… != rates.json date=… message — then restoring the file to a clean run. | Data integrity; drift between duplicated datasets now caught by CI-style check
 
-| 2026-11-27 | Extended scripts/check-site.py with a second data-parity rule covering every place the policy figures are hand-copied: the pill spans and "Countries" rows on the [Hainan](https://china-arrival-guide.pages.dev/guides/hainan-visa-free/) and [240-hour transit](https://china-arrival-guide.pages.dev/guides/transit-visa/) guides, the baseline entry of the [policy change log](https://china-arrival-guide.pages.dev/policy-log/) (50 / 57+65+24 / 61), and the two inline figures on the [Chengdu](https://china-arrival-guide.pages.dev/destinations/chengdu/) page ("up to 30 days", "10-day allowance") — all must equal assets/data/policy.json. Verified by drifting the Hainan country count, the transit open-port count and the unilateral day count: each injection was flagged at every affected location, then restored to a clean run. | Data integrity; drift between page copy and the policy dataset now caught by CI-style check
+| 2026-11-27 | Extended scripts/check-site.py with a second data-parity rule covering every place the policy figures are hand-copied: the pill spans and "Countries" rows on the [Hainan](https://chinaarrival.xyz/guides/hainan-visa-free/) and [240-hour transit](https://chinaarrival.xyz/guides/transit-visa/) guides, the baseline entry of the [policy change log](https://chinaarrival.xyz/policy-log/) (50 / 57+65+24 / 61), and the two inline figures on the [Chengdu](https://chinaarrival.xyz/destinations/chengdu/) page ("up to 30 days", "10-day allowance") — all must equal assets/data/policy.json. Verified by drifting the Hainan country count, the transit open-port count and the unilateral day count: each injection was flagged at every affected location, then restored to a clean run. | Data integrity; drift between page copy and the policy dataset now caught by CI-style check
 
 | 2026-11-27 | Extended scripts/check-site.py's accessibility invariants: exactly one <main> landmark per page, every skip-link's #target must resolve to an existing element id, and <html> must carry a non-empty lang attribute (currently en on all 30 pages). Verified by temporarily stripping the lang attribute from the home page and pointing a guide's skip-link at a missing anchor — each injected defect was flagged, then restored to a clean run. | Accessibility and long-term maintainability; verified by injection tests
 
@@ -2502,37 +2502,37 @@ China Arrival Guide is an independent editorial project. We are not a government
 
 | 2026-11-27 | Brought every page's search copy inside SERP-safe lengths and added the invariant to scripts/check-site.py: title must be 10–72 characters, description 70–165, and the Open Graph / Twitter copies must equal the canonical title and description. The first run flagged 13 titles (up to 104 chars) and 26 descriptions (up to 264 chars); all were rewritten with the key entities kept, and the og:/twitter: meta values were re-synced to entity-safe equivalents of the new text. Final state: 30 pages at title 36–72 and description 137–165, problems=0. | Search presentation; prevents SERP truncation and keeps social cards in sync
 
-| 2026-11-28 | Published the site to GitHub Pages under zhanfangjian/china-arrival-guide.pages.dev (user site, branch source main / root, HTTPS enforced). config/site.json now carries the production host; scripts/build-sitemap.py rewrote every canonical / og:url / JSON-LD url to absolute https://china-arrival-guide.pages.dev URLs and emitted robots.txt plus a 29-URL sitemap.xml. Verified live: home page, a guide page, CSS / JS / policy dataset / hero image all return HTTP 200, missing paths return the styled 404, and the served canonical tag is the absolute URL. | Deployment; the validated tree is now publicly reachable
+| 2026-11-28 | Published the site to GitHub Pages under zhanfangjian/chinaarrival.xyz (user site, branch source main / root, HTTPS enforced). config/site.json now carries the production host; scripts/build-sitemap.py rewrote every canonical / og:url / JSON-LD url to absolute https://chinaarrival.xyz URLs and emitted robots.txt plus a 29-URL sitemap.xml. Verified live: home page, a guide page, CSS / JS / policy dataset / hero image all return HTTP 200, missing paths return the styled 404, and the served canonical tag is the absolute URL. | Deployment; the validated tree is now publicly reachable
 
-| 2026-11-28 | Fixed a social-sharing defect found by audit: no page carried an og:image, so link previews on X, Facebook, LinkedIn and messaging apps rendered without a thumbnail. Every page now declares an absolute https://china-arrival-guide.pages.dev/assets/img/… image (the city photo on destination pages, the hero elsewhere) with an alt text, and the Twitter card was upgraded from summary to summary_large_image. scripts/check-site.py now enforces presence of an absolute og:image under the configured host, its file existence, and the large-image card; an injected deletion was flagged and restored. Also added README.md documenting stack, checks and deployment. | Social preview integrity; link unfurls now show the intended image
+| 2026-11-28 | Fixed a social-sharing defect found by audit: no page carried an og:image, so link previews on X, Facebook, LinkedIn and messaging apps rendered without a thumbnail. Every page now declares an absolute https://chinaarrival.xyz/assets/img/… image (the city photo on destination pages, the hero elsewhere) with an alt text, and the Twitter card was upgraded from summary to summary_large_image. scripts/check-site.py now enforces presence of an absolute og:image under the configured host, its file existence, and the large-image card; an injected deletion was flagged and restored. Also added README.md documenting stack, checks and deployment. | Social preview integrity; link unfurls now show the intended image
 
 | 2026-11-28 | Added llms-full.txt: the entire site as one plain-text document, regenerated by scripts/build-llms-full.py from the HTML pages. Breadcrumb trails and hidden fallback blocks are stripped, verification dates are filled from each page's metadata and policy figures from assets/data/policy.json, so no "loading…" or bare-dash placeholder survives in the text edition. llms.txt now links the file, and check-site.py fails if it is missing, lacks any content page's canonical URL, carries a broken internal link, or is not linked from llms.txt. Verified by two injections (a page URL removed; the cross-link removed), each flagged, then restored to a clean run. | GEO discoverability; one-file quoting for generative engines
 
 | 2026-11-29 | Raised the visual standard to an editorial system: self-hosted variable fonts (Fraunces for display, Inter for text; OFL licences, roughly 113 KB of latin subsets served from assets/fonts/ with font-display: swap, so no third-party request is made), a larger hero headline on a quiet paper-tone background, a short rule above the hero eyebrow, and a magazine-style statistics band with hairline dividers instead of three cards. Cards, checklists, FAQ rows and tool panels lose their idle shadows (depth returns on hover), the sticky header drops its blur pass, corner radii tighten from 16 to 14 px, section spacing opens up, and the main navigation keeps to one line at desktop widths. Verified by rendered screenshots in light and dark schemes at desktop and 390 px mobile viewports. | Visual standard; editorial typography and layout polish
 
-| 2026-11-29 | A self-test pass over the deployed site found and fixed two polish defects. First, in the [change log](https://china-arrival-guide.pages.dev/policy-log/) table the date column wrapped dates such as 2026-11-26 onto two lines because the column shared the table's fluid width; the log table now keeps its first column on one line (white-space: nowrap on table.log), verified by re-rendering the page at desktop width. Second, sitemap.xml gave every URL the same lastmod (the single value from config/site.json); scripts/build-sitemap.py now reads each page's last commit date via git log -1 --format=%as and falls back to the configured date only when Git cannot answer, so the sitemap carries truthful per-page modification dates (28 pages at 2026-11-28, the methodology page at 2026-11-29 after the v2.0 changelog edit). Both fixes pass check-site.py (problems=0) and check-contrast.py (failures=0), and the regenerated sitemap parses as valid XML. | Presentation detail; per-page modification dates for crawlers
+| 2026-11-29 | A self-test pass over the deployed site found and fixed two polish defects. First, in the [change log](https://chinaarrival.xyz/policy-log/) table the date column wrapped dates such as 2026-11-26 onto two lines because the column shared the table's fluid width; the log table now keeps its first column on one line (white-space: nowrap on table.log), verified by re-rendering the page at desktop width. Second, sitemap.xml gave every URL the same lastmod (the single value from config/site.json); scripts/build-sitemap.py now reads each page's last commit date via git log -1 --format=%as and falls back to the configured date only when Git cannot answer, so the sitemap carries truthful per-page modification dates (28 pages at 2026-11-28, the methodology page at 2026-11-29 after the v2.0 changelog edit). Both fixes pass check-site.py (problems=0) and check-contrast.py (failures=0), and the regenerated sitemap parses as valid XML. | Presentation detail; per-page modification dates for crawlers
 
-| 2026-11-29 | The three interactive tools were exercised in a scripted browser — the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/) (country matching including the USA alias and an unknown country, the transit and tour-group toggles, live-as-you-type mode), the [currency converter](https://china-arrival-guide.pages.dev/tools/currency-converter/) (CNY/USD/EUR/JPY conversions, amount changes, submit path) and the [packing checklist](https://china-arrival-guide.pages.dev/tools/packing-checklist/) (ticks, tick-all, reset, state surviving a reload). One real defect surfaced: with the amount set to 0 the converter displayed 1 CNY = 0 EUR because the unit rate was derived from the converted amount. The unit rate is now computed directly from the currency pair (rTo / rFrom) and stays truthful at any amount; all 22 scripted assertions pass after the fix. Tool pages continue to read their data only from assets/data/*.json. | Interactive tool correctness; one-line converter fix verified by scripted tests
+| 2026-11-29 | The three interactive tools were exercised in a scripted browser — the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) (country matching including the USA alias and an unknown country, the transit and tour-group toggles, live-as-you-type mode), the [currency converter](https://chinaarrival.xyz/tools/currency-converter/) (CNY/USD/EUR/JPY conversions, amount changes, submit path) and the [packing checklist](https://chinaarrival.xyz/tools/packing-checklist/) (ticks, tick-all, reset, state surviving a reload). One real defect surfaced: with the amount set to 0 the converter displayed 1 CNY = 0 EUR because the unit rate was derived from the converted amount. The unit rate is now computed directly from the currency pair (rTo / rFrom) and stays truthful at any amount; all 22 scripted assertions pass after the fix. Tool pages continue to read their data only from assets/data/*.json. | Interactive tool correctness; one-line converter fix verified by scripted tests
 
 | 2026-11-29 | Turned the ad-hoc browser checks into a permanent gate: scripts/selftest.mjs runs 35 assertions in headless Chrome over CDP, serving the site itself with Node's built-in HTTP module (no Python dependency). Coverage: the three tools end to end (country matching incl. aliases and unknown states, live mode, conversions across four currencies, checklist persistence), adversarial inputs (markup payloads render as text with no script execution, 200-character input, case/space variants, non-numeric/negative/huge amounts, corrupted and forged localStorage entries), a horizontal-overflow scan at eight breakpoints from 390 px to 1440 px, reduced-motion behaviour (no-motion flag, zero reveal blocks) and print-media rules (navigation and footer hidden). The adversarial round surfaced no further defects; all 35 assertions pass. | Testing infrastructure; repeatable interactive quality gate
 
 | 2026-11-29 | Extended scripts/selftest.mjs with a scan subcommand that loads every page once (all 29 content pages plus the styled 404) and fails on any console error, uncaught exception, failed request, or broken page chrome (missing or duplicated h1, missing navigation or footer, an absent or non-date #last-verified stamp). The first pass used a fixed 1.7-second wait and produced four false anomalies — a change-log page seen mid-navigation as having no h1/footer, and three tool pages caught while their data scripts were still fetching (last-verified still reading "loading…"). A targeted re-check with longer waits showed all four pages healthy, so the scan now waits for document.readyState === 'complete' (polled up to 4 s) plus a 500 ms settle beat before judging a page. Final state: 30 of 30 pages clean, zero console errors, zero failed requests; the interactive suite remains at 35/35 assertions. | Runtime health coverage; wait strategy corrected after measurement artefacts were ruled out
 
-| 2026-11-29 | Added an [Atom feed](https://china-arrival-guide.pages.dev/atom.xml) for the whole site: scripts/build-atom.py reads each page's title, description and canonical link, stamps entries with per-page Git commit dates (newest first), writes atom.xml, and idempotently inserts the <link rel="alternate" type="application/atom+xml"> tag into all 29 content pages' heads. check-site.py now fails if the feed is missing, unparsable, out of sync with any page's canonical/title/description, duplicated or short an entry; an injected summary drift was flagged (problems=1) and a clean rebuild passed (problems=0). Interactive suite still 35/35, scan still 30/30 pages clean. | GEO discoverability; a standard feed for aggregators and generative engines
+| 2026-11-29 | Added an [Atom feed](https://chinaarrival.xyz/atom.xml) for the whole site: scripts/build-atom.py reads each page's title, description and canonical link, stamps entries with per-page Git commit dates (newest first), writes atom.xml, and idempotently inserts the <link rel="alternate" type="application/atom+xml"> tag into all 29 content pages' heads. check-site.py now fails if the feed is missing, unparsable, out of sync with any page's canonical/title/description, duplicated or short an entry; an injected summary drift was flagged (problems=1) and a clean rebuild passed (problems=0). Interactive suite still 35/35, scan still 30/30 pages clean. | GEO discoverability; a standard feed for aggregators and generative engines
 
-| 2026-11-29 | The scan subcommand can now verify a deployed copy instead of only the local tree: node scripts/selftest.mjs scan --base https://china-arrival-guide.pages.dev/ keeps taking its page list from the repository, navigates the live site with browser caching disabled (so a stale CDN edge cannot mask a bad deploy), and fails on any main document that does not return HTTP 200 in addition to the existing console / network / page-chrome checks. Verified against the production host after the Atom feed release: all 30 pages clean, zero console errors, zero failed requests; local scan and the 35-assertion interactive suite still pass unchanged. | Deployment verification; runtime health check for the live site
+| 2026-11-29 | The scan subcommand can now verify a deployed copy instead of only the local tree: node scripts/selftest.mjs scan --base https://chinaarrival.xyz/ keeps taking its page list from the repository, navigates the live site with browser caching disabled (so a stale CDN edge cannot mask a bad deploy), and fails on any main document that does not return HTTP 200 in addition to the existing console / network / page-chrome checks. Verified against the production host after the Atom feed release: all 30 pages clean, zero console errors, zero failed requests; local scan and the 35-assertion interactive suite still pass unchanged. | Deployment verification; runtime health check for the live site
 
 | 2026-11-29 | Hardened the scan subcommand after remote runs on a machine shared with many concurrent Chrome instances showed intermittent harness failures that had nothing to do with the site: the CDP port and local http port are now checked for squatters before Chrome starts (fail fast with exit code 2 instead of a confusing JSON parse error), DevTools discovery waits up to 60 seconds for a slow cold start, every CDP command carries a 30-second timeout so a wedged socket cannot hang the run forever, each page is judged only after its network requests go quiet (kills spurious ERR_ABORTED font noise from navigating away mid-load) and tool pages get an extra grace beat if a data fetch is still in flight, and scan mode no longer fetches the rates fixture at all (a flaky CDN edge response once aborted a deployment check). A negative control against https://example.com/ correctly fails (30 flagged pages), while production stays clean. | Test-harness reliability; separate real site defects from machine contention
 
 | 2026-11-29 | Enabled [IndexNow](https://www.indexnow.org/) instant indexing: a generated 24-character key was stored in config/site.json (indexnow_key) with the matching <key>.txt file at the site root, and check-site.py now fails if the file is missing or its content drifts from the configured key (an injected wrong key was flagged, a restored file passed). New releases can ping Bing/Yandex with one curl to api.indexnow.org instead of waiting for recrawl, which matters for a site whose entry-rule pages change frequently. The key file went live at the domain root (HTTP 200, exact content); a first ping with the legacy form-encoded body returned 415, while the current JSON host/key/urlList body was accepted — single URL 202, six-URL batch 200. | GEO discoverability; faster indexing of new and updated pages
 
-| 2026-11-29 | Added on-device site search: a new [Search page](https://china-arrival-guide.pages.dev/search/) with a generated index (assets/data/search-index.json, rebuilt by scripts/build-search-index.py, which also injects the nav entry into every page) and a dependency-free script that ranks title hits above descriptions above body text, caps results at ten, builds results through DOM APIs so queries cannot inject markup, and reports no-match states. The interactive suite gained four assertions (index endpoint, ranked results, no-match message, injection safety) and now passes 39/39. While wiring it up we found and fixed a real defect in all three generators: sitemap.xml, atom.xml and the search index listed directory pages as /destinations instead of /destinations/ (canonical form), now corrected and regenerated. | Navigation and findability; canonical URL consistency across all generators
+| 2026-11-29 | Added on-device site search: a new [Search page](https://chinaarrival.xyz/search/) with a generated index (assets/data/search-index.json, rebuilt by scripts/build-search-index.py, which also injects the nav entry into every page) and a dependency-free script that ranks title hits above descriptions above body text, caps results at ten, builds results through DOM APIs so queries cannot inject markup, and reports no-match states. The interactive suite gained four assertions (index endpoint, ranked results, no-match message, injection safety) and now passes 39/39. While wiring it up we found and fixed a real defect in all three generators: sitemap.xml, atom.xml and the search index listed directory pages as /destinations instead of /destinations/ (canonical form), now corrected and regenerated. | Navigation and findability; canonical URL consistency across all generators
 
 | 2026-11-29 | Closed the generator-freshness gap in check-site.py: sitemap.xml's URL set must now equal the page inventory and every <lastmod> must match that page's last Git commit date (an immediately detected stale /search/ entry forced a rebuild), and llms-full.txt must contain every page title. Tampering with a sitemap date is flagged (problems=1) and restoring it returns to zero. The runtime scan additionally asserts each served page advertises the Atom feed via link[type="application/atom+xml"] (the styled 404 is exempt); removing the link from the home page flipped the scan to 0/1 passed, restoring it returned to 1/1. | Drift detection for all generated artifacts, not just content
 
 | 2026-11-29 | Added an internal-link audit to check-site.py: every <a href> on all 31 pages must resolve to a real file (759 links verified, 30 external mailto/tel/web links skipped), and same-page anchors must have a matching element id. First run found zero dead links across the inventory; a deliberately broken /search/ reference was flagged (problems=2) and the restore returned to zero. This closes the last silent-failure mode for moves or renames. | Link integrity; no orphan references after restructuring
 
-| 2026-11-29 | Added an [RSS 2.0 feed](https://china-arrival-guide.pages.dev/rss.xml) alongside the existing Atom feed for readers and aggregators that only understand RSS: scripts/build-rss.py reuses the same page inventory, per-page Git commit dates (rendered as RFC 822 pubDates, newest first) and canonical links, writes rss.xml, and idempotently inserts the <link rel="alternate" type="application/rss+xml"> tag into all 30 content pages' heads. check-site.py now fails if the feed is missing, unparsable, short an item, duplicated, or drifted from any page's canonical/title/description/date, or if a page's head lacks the RSS link; tampering with a guid was flagged (problems=2) and removing the head link from one page was flagged (problems=1), both restorations returned to zero. The interactive suite grew to 41/41 with two new assertions (head advertises the feed; RSS item count equals the sitemap URL count). | GEO discoverability; one more standard subscription surface
+| 2026-11-29 | Added an [RSS 2.0 feed](https://chinaarrival.xyz/rss.xml) alongside the existing Atom feed for readers and aggregators that only understand RSS: scripts/build-rss.py reuses the same page inventory, per-page Git commit dates (rendered as RFC 822 pubDates, newest first) and canonical links, writes rss.xml, and idempotently inserts the <link rel="alternate" type="application/rss+xml"> tag into all 30 content pages' heads. check-site.py now fails if the feed is missing, unparsable, short an item, duplicated, or drifted from any page's canonical/title/description/date, or if a page's head lacks the RSS link; tampering with a guid was flagged (problems=2) and removing the head link from one page was flagged (problems=1), both restorations returned to zero. The interactive suite grew to 41/41 with two new assertions (head advertises the feed; RSS item count equals the sitemap URL count). | GEO discoverability; one more standard subscription surface
 
 | 2026-11-29 | Closed the last date-drift gap in the generated feeds: check_feed_dates() now requires every atom <updated> and rss <pubDate> to equal that page's last Git commit date, and each feed's top-level <updated>/<lastBuildDate> to be the newest page date. Previously a feed rebuilt from stale metadata could carry dates that no longer matched the repository while still passing all checks. Negative controls: an entry date moved to 2026-01-01 was flagged (problems=1), a wrong rss pubDate was flagged (problems=1), and bogus feed-level dates in both files were flagged (problems=2); rebuilding both feeds returned to zero. | Drift detection for feed dates, matching the sitemap freshness guarantee
 
@@ -2562,11 +2562,11 @@ China Arrival Guide is an independent editorial project. We are not a government
 
 | 2026-11-30 | Added performance hints as a gated part of the build: build-perf.py idempotently injects a font preload pair for the self-hosted variable fonts and decoding="async" on every image, and check-perf-hints.py (wired into preflight.py) fails when a page misses either font preload, any image lacks async decoding, or a preload target does not exist on disk. Both directions were negative-verified: removing one font preload line and stripping one image's decoding each produced an exact named failure with a non-zero exit. | First-visit text rendering and image decode stay off the critical path, and CI keeps it that way
 
-| 2026-11-30 | Added the first expansion pages under the tracked growth lever: [Applying for a Chinese visa](https://china-arrival-guide.pages.dev/guides/china-visa-application/) (visa categories at a glance, the core document set, the step-by-step process, refusal risks and fee/timing caveats, with every figure left to official channels) and [Budgeting a China trip](https://china-arrival-guide.pages.dev/guides/trip-budget/) (indicative daily ranges by travel style and city tier, labelled as editorial planning estimates rather than quoted prices). The site grows from 30 to 32 content pages; hub cards, llms.txt, sitemap, feeds and search index regenerate together, all six generators are byte-reproducible, and the new pages pass the full gate suite — including two injections (canonical removed, llms entry removed) that each produced exact named failures before a clean rebuild. | Content expansion; gates extended and negative-verified on real new pages
+| 2026-11-30 | Added the first expansion pages under the tracked growth lever: [Applying for a Chinese visa](https://chinaarrival.xyz/guides/china-visa-application/) (visa categories at a glance, the core document set, the step-by-step process, refusal risks and fee/timing caveats, with every figure left to official channels) and [Budgeting a China trip](https://chinaarrival.xyz/guides/trip-budget/) (indicative daily ranges by travel style and city tier, labelled as editorial planning estimates rather than quoted prices). The site grows from 30 to 32 content pages; hub cards, llms.txt, sitemap, feeds and search index regenerate together, all six generators are byte-reproducible, and the new pages pass the full gate suite — including two injections (canonical removed, llms entry removed) that each produced exact named failures before a clean rebuild. | Content expansion; gates extended and negative-verified on real new pages
 
 | 2026-11-30 | Hardened the live baseline probe: per-URL liveness now retries once on a transient network blip and reports the retry count, so a CDN hiccup no longer writes a false failure into metrics/baseline.md. Negative-verified with an injected dead sitemap URL — the retry fired and the probe still failed exactly as it should, naming the dead link. | Measurement reliability for the tracked baseline
 
-| 2026-11-30 | Second expansion batch: [Staying safe in China](https://china-arrival-guide.pages.dev/guides/staying-safe/) (visitor-targeted cons and how to defuse them, emergency numbers 110/120/119 and the 12308 consular hotline, document habits), [Travel insurance for China](https://china-arrival-guide.pages.dev/guides/travel-insurance/) (medical-limit, evacuation, direct-billing and exclusion clauses plus claim paperwork) and [Travelling with children](https://china-arrival-guide.pages.dev/guides/china-with-kids/) (documents, child tickets, prams on rail and metro, pacing and food basics). The site reaches 35 content pages; hub cards, llms.txt, sitemap, feeds and search index regenerate together, all six generators stay byte-reproducible, and a canonical/llms injection against the new safety page failed check-site exactly as designed before restore. | Content expansion, second batch; gates negative-verified again
+| 2026-11-30 | Second expansion batch: [Staying safe in China](https://chinaarrival.xyz/guides/staying-safe/) (visitor-targeted cons and how to defuse them, emergency numbers 110/120/119 and the 12308 consular hotline, document habits), [Travel insurance for China](https://chinaarrival.xyz/guides/travel-insurance/) (medical-limit, evacuation, direct-billing and exclusion clauses plus claim paperwork) and [Travelling with children](https://chinaarrival.xyz/guides/china-with-kids/) (documents, child tickets, prams on rail and metro, pacing and food basics). The site reaches 35 content pages; hub cards, llms.txt, sitemap, feeds and search index regenerate together, all six generators stay byte-reproducible, and a canonical/llms injection against the new safety page failed check-site exactly as designed before restore. | Content expansion, second batch; gates negative-verified again
 
 | 2026-12-01 | Moved hosting from GitHub Pages to Cloudflare Pages (direct upload, no git build step): this site and the nine sister sites in the cluster now serve from <project>.pages.dev, with canonical / og:url / JSON-LD / sitemap / robots / feeds / search index repointed to the new host in one mapping run. The move removes the external constraints that had been blocking publication (repository creation plus account email verification) and shortens the publish path to a single deploy command. A custom domain remains a later switch, and the old GitHub Pages address is retired once the Cloudflare deployment verifies clean. | Hosting change; publication is no longer gated on external platform state
 
@@ -2598,7 +2598,7 @@ Use the contact link in the footer with a link to the official source. Correctio
 
 ## Policy Change Log — Entry Rules and Measures | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/policy-log/
+URL: https://chinaarrival.xyz/policy-log/
 
 What changed and why
 
@@ -2612,19 +2612,19 @@ Baseline verified 2026-11-26
 
 | Date | Change | What it affects | Source
 
-| 2026-11-26 | Site baseline published: unilateral visa-free list (50 countries), 240-hour transit (57 countries, 65 ports, 24 provinces) and Hainan 30-day waiver (61 countries) verified against NIA publications. | [Visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/), all guides | [National Immigration Administration](https://www.nia.gov.cn/)
+| 2026-11-26 | Site baseline published: unilateral visa-free list (50 countries), 240-hour transit (57 countries, 65 ports, 24 provinces) and Hainan 30-day waiver (61 countries) verified against NIA publications. | [Visa checker](https://chinaarrival.xyz/tools/visa-checker/), all guides | [National Immigration Administration](https://www.nia.gov.cn/)
 
-| 2026-09-21 | NIA interpretation of online registration for non-hotel accommodation: nationwide rollout, equal legal effect to in-person filing. | [Accommodation registration](https://china-arrival-guide.pages.dev/guides/accommodation-registration/) | [NIA 政策解读](https://www.nia.gov.cn/n741440/n741577/c1806139/content.html)
+| 2026-09-21 | NIA interpretation of online registration for non-hotel accommodation: nationwide rollout, equal legal effect to in-person filing. | [Accommodation registration](https://chinaarrival.xyz/guides/accommodation-registration/) | [NIA 政策解读](https://www.nia.gov.cn/n741440/n741577/c1806139/content.html)
 
-| 2026-09-10 | Shenzhen metro completes tap-entry with international bank cards at all fare gates of 17 lines / 432 stations (UnionPay, Visa, Mastercard, Amex, JCB). | [Getting around](https://china-arrival-guide.pages.dev/guides/getting-around/) | [Shenzhen Daily via PBOC Shenzhen Branch](https://mp.weixin.qq.com/s?__biz=MjM5MDc5NzY4MQ==&mid=2652538910&idx=2&sn=1975fc14b8ca980f7f5a975807bd8080)
+| 2026-09-10 | Shenzhen metro completes tap-entry with international bank cards at all fare gates of 17 lines / 432 stations (UnionPay, Visa, Mastercard, Amex, JCB). | [Getting around](https://chinaarrival.xyz/guides/getting-around/) | [Shenzhen Daily via PBOC Shenzhen Branch](https://mp.weixin.qq.com/s?__biz=MjM5MDc5NzY4MQ==&mid=2652538910&idx=2&sn=1975fc14b8ca980f7f5a975807bd8080)
 
-| 2026-07-01 | Departure tax refund optimisation takes effect: spot checks under 10,000 yuan, paperless processing, instant-refund departure window extended to 28 days with cross-region recognition. | [Departure tax refund](https://china-arrival-guide.pages.dev/guides/tax-refund/) | [商消费发〔2026〕74号](https://fgk.chinatax.gov.cn/zcfgk/c100013/c5249785/content.html)
+| 2026-07-01 | Departure tax refund optimisation takes effect: spot checks under 10,000 yuan, paperless processing, instant-refund departure window extended to 28 days with cross-region recognition. | [Departure tax refund](https://chinaarrival.xyz/guides/tax-refund/) | [商消费发〔2026〕74号](https://fgk.chinatax.gov.cn/zcfgk/c100013/c5249785/content.html)
 
-| 2026-05-12 | Six-ministry notice on further optimising the departure tax refund scheme published (measures effective 1 July 2026). | [Departure tax refund](https://china-arrival-guide.pages.dev/guides/tax-refund/) | [Six-ministry notice](https://fgk.chinatax.gov.cn/zcfgk/c100013/c5249785/content.html)
+| 2026-05-12 | Six-ministry notice on further optimising the departure tax refund scheme published (measures effective 1 July 2026). | [Departure tax refund](https://chinaarrival.xyz/guides/tax-refund/) | [Six-ministry notice](https://fgk.chinatax.gov.cn/zcfgk/c100013/c5249785/content.html)
 
-| 2026-03-20 | NIA publishes the official channels for online non-hotel accommodation registration (website, 12367 app, WeChat and Alipay mini-programs). | [Accommodation registration](https://china-arrival-guide.pages.dev/guides/accommodation-registration/) | [NIA channel notice](https://www.nia.gov.cn/n741440/n741577/c1771613/content.html)
+| 2026-03-20 | NIA publishes the official channels for online non-hotel accommodation registration (website, 12367 app, WeChat and Alipay mini-programs). | [Accommodation registration](https://chinaarrival.xyz/guides/accommodation-registration/) | [NIA channel notice](https://www.nia.gov.cn/n741440/n741577/c1771613/content.html)
 
-| 2025-04-27 | Tax authorities amend the refund management measures: threshold cut from 500 to 200 yuan per store per day; cash refund cap raised to 20,000 yuan; rate bands applied by category. | [Departure tax refund](https://china-arrival-guide.pages.dev/guides/tax-refund/) | [STA amendment announcement](http://chongqing.chinatax.gov.cn/cqtax/zt/fzjyjd/zcfg/fgft/202504/t20250427_372268.html)
+| 2025-04-27 | Tax authorities amend the refund management measures: threshold cut from 500 to 200 yuan per store per day; cash refund cap raised to 20,000 yuan; rate bands applied by category. | [Departure tax refund](https://chinaarrival.xyz/guides/tax-refund/) | [STA amendment announcement](http://chongqing.chinatax.gov.cn/cqtax/zt/fzjyjd/zcfg/fgft/202504/t20250427_372268.html)
 
 ## Known gaps
 
@@ -2634,7 +2634,7 @@ Baseline verified 2026-11-26
 
 ## Report a change
 
-If you spot an error or a newer official notice, tell us with a link — see the [methodology page](https://china-arrival-guide.pages.dev/methodology/) for the correction process and how entries are added to this log.
+If you spot an error or a newer official notice, tell us with a link — see the [methodology page](https://chinaarrival.xyz/methodology/) for the correction process and how entries are added to this log.
 
 Common questions
 
@@ -2654,7 +2654,7 @@ When an official source changes. Routine checks happen weekly; corrections flagg
 
 ## Search | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/search/
+URL: https://chinaarrival.xyz/search/
 
 Find a page
 
@@ -2670,7 +2670,7 @@ Search
 
 ## China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/tools/currency-converter/
+URL: https://chinaarrival.xyz/tools/currency-converter/
 
 Interactive tool
 
@@ -2730,7 +2730,7 @@ To
 
 Convert
 
-Before you rely on this: these are dated European Central Bank reference rates republished by [Frankfurter](https://api.frankfurter.app/), useful for budgeting — not live interbank, airport or merchant rates. Cards and exchange counters add their own margins. See our [paying in China guide](https://china-arrival-guide.pages.dev/guides/pay-in-china/) for what actually works on the ground.
+Before you rely on this: these are dated European Central Bank reference rates republished by [Frankfurter](https://api.frankfurter.app/), useful for budgeting — not live interbank, airport or merchant rates. Cards and exchange counters add their own margins. See our [paying in China guide](https://chinaarrival.xyz/guides/pay-in-china/) for what actually works on the ground.
 
 Common questions
 
@@ -2750,7 +2750,7 @@ Yes, carry some yuan notes. Mobile payment dominates cities, yet cash remains le
 
 ## China Packing Checklist: Documents and Apps | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/tools/packing-checklist/
+URL: https://chinaarrival.xyz/tools/packing-checklist/
 
 Interactive tool
 
@@ -2770,39 +2770,39 @@ Data last verified 2026-11-26
 
 Passport valid for your whole stayCheck the expiry rules of your route before booking.
 
-Entry eligibility confirmed for your nationalityRun the [visa checker](https://china-arrival-guide.pages.dev/tools/visa-checker/) before you book.
+Entry eligibility confirmed for your nationalityRun the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) before you book.
 
-Printed onward ticket if transiting ChinaRequired for the [240-hour visa-free transit](https://china-arrival-guide.pages.dev/guides/transit-visa/).
+Printed onward ticket if transiting ChinaRequired for the [240-hour visa-free transit](https://chinaarrival.xyz/guides/transit-visa/).
 
 First hotel address saved offlineIn Chinese and English, for taxi drivers and check-in.
 
-Some yuan cash plus one foreign cardSee the [currency converter](https://china-arrival-guide.pages.dev/tools/currency-converter/) for reference rates.
+Some yuan cash plus one foreign cardSee the [currency converter](https://chinaarrival.xyz/tools/currency-converter/) for reference rates.
 
 Travel insurance details and emergency numberKeep the policy number in your phone and on paper.
 
 ### Connectivity & apps
 
-eSIM or roaming plan arrangedOur [connectivity guide](https://china-arrival-guide.pages.dev/guides/esim-and-connectivity/) compares options.
+eSIM or roaming plan arrangedOur [connectivity guide](https://chinaarrival.xyz/guides/esim-and-connectivity/) compares options.
 
 Offline maps downloaded for your first cityDo it on home Wi-Fi before departure.
 
-Translation app installed with language packMenus and signs: see the [language guide](https://china-arrival-guide.pages.dev/guides/language-and-translation/).
+Translation app installed with language packMenus and signs: see the [language guide](https://chinaarrival.xyz/guides/language-and-translation/).
 
-Alipay or WeChat Pay set up with an overseas cardThe practical default — steps in [paying in China](https://china-arrival-guide.pages.dev/guides/pay-in-china/).
+Alipay or WeChat Pay set up with an overseas cardThe practical default — steps in [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
 
-Ride-hailing app installedFor taxis and DiDi-style rides; see [getting around](https://china-arrival-guide.pages.dev/guides/getting-around/).
+Ride-hailing app installedFor taxis and DiDi-style rides; see [getting around](https://chinaarrival.xyz/guides/getting-around/).
 
 VPN arranged before arrival if you need itMuch easier to set up at home than after landing.
 
 ### Before you fly
 
-Weather and season checked for your routeSeasonal guidance in [best time to visit](https://china-arrival-guide.pages.dev/guides/best-time-to-visit/).
+Weather and season checked for your routeSeasonal guidance in [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
 
 Prescriptions and medication in carry-onWith their original labels and a copy of the prescription.
 
-Arrival transport from the airport plannedStep-by-step in [arriving at airports](https://china-arrival-guide.pages.dev/guides/arriving-at-airports/).
+Arrival transport from the airport plannedStep-by-step in [arriving at airports](https://chinaarrival.xyz/guides/arriving-at-airports/).
 
-Tax refund rules understood if you plan to shopSee the [departure tax refund guide](https://china-arrival-guide.pages.dev/guides/tax-refund/).
+Tax refund rules understood if you plan to shopSee the [departure tax refund guide](https://chinaarrival.xyz/guides/tax-refund/).
 
 Emergency numbers and your embassy contact savedOffline, in case your phone or network fails.
 
@@ -2810,7 +2810,7 @@ A travel adapter packedMainland sockets are Type A, C or I at 220 V.
 
 Tick allReset
 
-Before you rely on this: the checklist is a planning aid built from our guides — not legal or entry advice. Requirements change and depend on your nationality and route. Confirm everything with official sources (for example the National Immigration Administration or your Chinese embassy) and see our [verification methodology](https://china-arrival-guide.pages.dev/methodology/).
+Before you rely on this: the checklist is a planning aid built from our guides — not legal or entry advice. Requirements change and depend on your nationality and route. Confirm everything with official sources (for example the National Immigration Administration or your Chinese embassy) and see our [verification methodology](https://chinaarrival.xyz/methodology/).
 
 Common questions
 
@@ -2830,7 +2830,7 @@ Enough yuan for a day or two of taxis, stalls and small shops, plus at least one
 
 ## China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide
 
-URL: https://china-arrival-guide.pages.dev/tools/visa-checker/
+URL: https://chinaarrival.xyz/tools/visa-checker/
 
 Interactive tool
 
@@ -2870,7 +2870,7 @@ Adds regional group-entry options such as cruises and ASEAN tour groups. Eligibi
 Check my eligibility
 Update as I type
 
-Before you rely on this: the checker is an editorial summary, not legal advice. Entry decisions rest with border officers, and policies change. Always confirm with the [National Immigration Administration](https://www.nia.gov.cn/) or your Chinese embassy. Read our [verification methodology](https://china-arrival-guide.pages.dev/methodology/).
+Before you rely on this: the checker is an editorial summary, not legal advice. Entry decisions rest with border officers, and policies change. Always confirm with the [National Immigration Administration](https://www.nia.gov.cn/) or your Chinese embassy. Read our [verification methodology](https://chinaarrival.xyz/methodology/).
 
 Common questions
 

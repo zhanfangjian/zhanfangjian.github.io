@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://china-arrival-guide.pages.dev/sitemap.xml
+Sitemap: https://chinaarrival.xyz/sitemap.xml

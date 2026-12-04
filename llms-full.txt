@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 69 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 70 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -64,6 +64,7 @@ This file is the plain-text edition of all 69 pages of https://chinaarrival.xyz,
 - [Guilin, Yangshuo and Beihai in 8 Days: River to Coast](https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/)
 - [Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/)
 - [Methodology, sources and change log | China Arrival Guide](https://chinaarrival.xyz/methodology/)
+- [e-CNY in China: Digital Yuan for Foreign Visitors](https://chinaarrival.xyz/pay/ecny/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://chinaarrival.xyz/policy-log/)
 - [Airport Rail Links in China: Trains from Major Airports](https://chinaarrival.xyz/rail/airport-rail-links/)
 - [Buying China Train Tickets: 12306, Payment and Changes](https://chinaarrival.xyz/rail/buying-tickets/)
@@ -2433,6 +2434,12 @@ Tapping foreign bank cards at gates in Beijing, Shanghai and Shenzhen, city tran
 
 Booking DiDi in English with an overseas number, paying by wallet or overseas card, and street-taxi fallbacks.
 ](https://chinaarrival.xyz/faq/taxi-didi/)[
+- Payments
+
+### e-CNY digital yuan
+
+Opening a wallet with an overseas number, topping up with Visa or Mastercard, and where the digital yuan is accepted.
+](https://chinaarrival.xyz/pay/ecny/)[
 - Destinations
 
 ### Chengdu Panda Base
@@ -2570,7 +2577,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, e-CNY digital yuan wallets, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -3921,6 +3928,8 @@ Last verified 2026-11-26
 
 | Cash (RMB) | Withdraw from ATMs carrying your network logo, or exchange at banks and licensed counters. | Typical ATM single-withdrawal limit around 3,000 yuan; check your issuer's own overseas caps.
 
+e-CNY is covered end to end in our [digital yuan guide](https://chinaarrival.xyz/pay/ecny/).
+
 Diagram is wider than your screen — swipe sideways to see both routes.
 
 ## Where payments still go wrong
@@ -4963,6 +4972,83 @@ The more specific and more recent primary source wins, and the page says which o
 **How do I report an error?**
 
 Use the contact link in the footer with a link to the official source. Corrections that change a country's status or a monetary figure are treated as priority and updated within one working day.
+
+## e-CNY in China: Digital Yuan for Foreign Visitors
+
+URL: https://chinaarrival.xyz/pay/ecny/
+
+# China's digital yuan, explained for visitors
+
+e-CNY is cash in digital form — and unlike most payment apps it can be set up with just an overseas phone number and topped up with your own bank card.
+
+Guide verified 2026-12-04
+- Keep another payment method too
+
+## What e-CNY actually is
+
+- e-CNY is money, not an app. It is digital legal tender issued by the People's Bank of China, equal in value to physical yuan and accepted wherever the e-CNY mark is displayed.
+
+- It runs on a two-tier system: the central bank issues the currency, and commercial banks and payment institutions offer wallets to the public. Trials began in late 2019 in Shenzhen, Suzhou, Xiong'an and Chengdu, and usage has spread across many regions and scenarios including retail, dining, culture, tourism and transport.
+
+- It is separate from Alipay and WeChat Pay: those are payment platforms and QR-code tools, while e-CNY is the underlying digital cash. Merchants still need to accept it explicitly.
+
+## Opening a wallet with an overseas number
+
+- Download the official e-CNY (pilot version) app from your app store and register with your overseas mobile phone number — a mainland number is not required for a basic wallet.
+
+- Pick a wallet tier: lower tiers ask for little information but cap balances and transactions; higher tiers require more identity checks. Limits are shown inside the app.
+
+- Top up with Visa, Mastercard and other overseas bank cards. According to the payment guides published by the People's Bank of China's local branches, any remaining balance can be transferred back to your overseas card.
+
+- Hong Kong visitors have a shortcut: CCB (Hong Kong) lets you open an e-CNY wallet with a Hong Kong mobile number and top up instantly through FPS or a credit card in the bank's own app.
+
+- The e-CNY app itself notes that no Chinese bank account is needed to open a small-value wallet — useful when every other option demands one.
+
+## Where you can spend it
+
+- Look for the e-CNY acceptance mark at checkout, ticket machines and on turnstiles; coverage is strongest in pilot cities and at chain retailers, malls, attractions and hotels.
+
+- In transport, Shanghai's metro network accepts bank cards and digital-yuan hard wallets at the gates — see our [metro cards and payment](https://chinaarrival.xyz/faq/metro-cards/) page for that rollout.
+
+- Small street stalls and market vendors often remain QR-only, so treat e-CNY as a backup rather than your only option.
+
+## Do you really need it?
+
+- If linking an overseas card to Alipay or WeChat Pay works smoothly for you (see our [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) guide), e-CNY is optional rather than essential.
+
+- It earns its place when wallets fail, when a merchant takes e-CNY but not your card network, or when you want a state-backed digital cash you can refill straight from a Visa or Mastercard.
+
+- Keep only modest amounts loaded, download the app only from official stores, and note that wallet rules and limits are set by the operators and change over time.
+
+Scope note: e-CNY is a pilot-stage system whose wallet tiers, limits and merchant coverage are adjusted regularly. Figures here come from central-bank branch payment guides and operator documentation up to the verification date; always read the current terms inside the app.
+
+## Sources
+
+- [Shenyang Municipal Government (PBOC Liaoning payment guide) — using e-CNY with an overseas number and card](https://www.shenyang.gov.cn/english/policiesanddocuments/202406/t20240606_4654293.html) (registration, Visa/Mastercard top-up, refunds to the overseas card).
+
+- [People's Bank of China — payment service guide for overseas visitors in Dalian](https://www.pbc.gov.cn/redianzhuanti/118742/5275415/5275419/5326409/index.html) (bank cards, cash, mobile payment, bank accounts and e-CNY in one document).
+
+- [Bank of Communications — overseas mobile numbers can now register an e-CNY wallet](http://mp.weixin.qq.com/s?__biz=MzA4OTU3OTY4MQ==&mid=2455416916&idx=1&sn=5864dc2ea62da4ff3fa051ef012b5060).
+
+- [CCB Hong Kong — e-CNY wallet setup and top-up via FPS or credit card](https://mo.ccb.com/hongkong/personal/banking_channels/promotions/e-CNY/index.html).
+
+- Related guides: [paying in China](https://chinaarrival.xyz/guides/pay-in-china/), [metro cards and payment](https://chinaarrival.xyz/faq/metro-cards/), [taxis and ride-hailing](https://chinaarrival.xyz/faq/taxi-didi/).
+
+Common questions
+
+## Questions visitors ask
+
+**What is e-CNY and do I actually need it as a visitor?**
+
+e-CNY is China's digital legal tender, issued by the People's Bank of China and worth exactly the same as physical yuan. It is optional: Alipay, WeChat Pay and overseas bank cards already cover most situations, but e-CNY can be topped up with Visa or Mastercard without a Chinese bank account and unused balances go back to your card.
+
+**How does a foreign visitor open and top up an e-CNY wallet?**
+
+Download the official e-CNY app from your app store, register with an overseas mobile phone number, and choose a wallet tier — basic tiers need little information but carry low limits. Top up with Visa, Mastercard and other overseas bank cards; leftover funds can be transferred back to that card. No mainland bank account is required.
+
+**Where can I spend e-CNY, and what are the limits?**
+
+At merchants, ticket machines and transport services that display the e-CNY acceptance mark — covering malls, chain restaurants, attractions and city transport pilots such as Shanghai's metro hard-wallet gate tap-in. Wallet balance and transaction limits depend on the tier you choose, so check the current figures inside the app before relying on it.
 
 ## Policy Change Log — Entry Rules and Measures | China Arrival Guide
 

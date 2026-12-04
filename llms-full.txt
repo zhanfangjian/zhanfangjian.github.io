@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 68 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 69 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -32,6 +32,7 @@ This file is the plain-text edition of all 68 pages of https://chinaarrival.xyz,
 - [Yangshuo Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yangshuo/)
 - [Yunnan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yunnan/)
 - [China Metro Cards and Foreign Bank Cards at the Gate](https://chinaarrival.xyz/faq/metro-cards/)
+- [Using Didi and Taxis in China as a Foreign Visitor](https://chinaarrival.xyz/faq/taxi-didi/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
@@ -2252,6 +2253,87 @@ Buy a single-journey token or ticket at the station machine (many accept cash an
 
 Fares are distance-based and charged automatically by card or QR code; you tap once on entry and once on exit. One ticket or card covers one person, children's concessions follow each city's rules, and operators publish first and last train times per station.
 
+## Using Didi and Taxis in China as a Foreign Visitor
+
+URL: https://chinaarrival.xyz/faq/taxi-didi/
+
+# Booking a cab in China
+
+You do not need a Chinese phone number or fluent Mandarin to get a car. The DiDi app runs in English, wallets and overseas cards work, and ordinary taxis are adapting too.
+
+Guide verified 2026-12-04
+- Carry some cash as backup
+
+## Booking a ride with DiDi in English
+
+- Download the DiDi (滴滴出行) app and switch the interface to English under the profile/settings language options; you can also search for the DiDi mini-program inside Alipay or WeChat and book the entire trip in English there.
+
+- Register with your own mobile number — DiDi states that inbound users may sign up with their own overseas number, so a Chinese SIM is not required.
+
+- Enter pickup and destination in English or Chinese, review the fare estimate and vehicle options, then confirm; the driver sees the same pinned location.
+
+- At busy hubs such as Guangzhou's airport and high-speed station during the Canton Fair, DiDi has stationed bilingual volunteers and signed pickup points to help foreign riders complete the first booking.
+
+## Paying for your trip
+
+- In the app: the English DiDi service supports Alipay, WeChat and international credit cards. Linking Alipay or WeChat is usually simplest — setup steps are in our [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) guide.
+
+- Street taxis: Shanghai began fitting Dazhong and Qiangsheng cabs with POS terminals in April 2024 that accept overseas cards, contactless payment and QR codes, targeting more than 2,000 vehicles ahead of the 7th Import Expo; every taxi also carries a change purse for cash.
+
+- Cash remains universal but carry small notes — drivers may not break large bills late at night, and some ranks and smaller cities still run on cash only.
+
+- Avoid unmetered offers touting at hubs; use the app or the official taxi rank where prices and routes are recorded.
+
+## Street taxis and city hailing apps
+
+- Hail a taxi at the roadside where it is allowed, queue at the official rank outside airports and stations, or ask your hotel front desk to call one for you.
+
+- Several cities fold taxis into their transit super-apps. Shanghai's SH MaaS (随申行) English app includes one-tap taxi hailing alongside metro, bus, maglev and ferry QR codes, and was built into the Easy Go (入境通) entry-service platform for foreign visitors.
+
+- Metered fares apply in licensed taxis; check the meter starts when you set off and ask for a printed receipt (fapiao) if you need one for expenses.
+
+## If something goes wrong
+
+- Message the driver through the app instead of calling — the built-in real-time translation handles Chinese and English messages both ways.
+
+- Watch the route on your screen and speak up early if it looks wrong; keep the trip details until you have left the car safely.
+
+- For fare or route disputes use the in-app complaint channel — DiDi provides 24-hour in-app English customer service — and quote the licence plate and receipt if you need to follow up.
+
+Scope note: app features and taxi payment hardware change quickly and vary by city; the dates and figures above come from operator announcements and official media up to the verification date. Carry a second payment method.
+
+## Sources
+
+- [Guangzhou foreign-affairs office (bilingual) — three steps to DiDi English](https://mp.weixin.qq.com/s?__biz=MzA4MTc5MzAyNw==&mid=2654378875&idx=2&sn=9260b5fccd1aa801fa6a678cd09d4c98) (English interface, overseas-number registration, international cards, wallet mini-programs).
+
+- [DiDi English service at the Canton Fair](https://baijiahao.baidu.com/s?id=1846583236791318038) (payment methods, rider-driver message translation, 24-hour English support, language switch path).
+
+- [gov.cn — Import Expo transport upgrades with foreign-card taxi POS](https://www.gov.cn/yaowen/liebiao/202410/content_6978558.htm) (Dazhong rollout scale and timeline).
+
+- [China News via the Shanghai transport commission — taxi POS terminals and change purses](https://www.chinanews.com.cn/cj/2024/10-05/10297415.shtml) (Dazhong/Qiangsheng hardware and cash coverage).
+
+- [Xinmin Evening News — SH MaaS English version](https://news.xinmin.cn/2023/12/25/32553153.html) (overseas-number sign-up, wallet binding, one-code travel).
+
+- [Jiefang Daily — SH MaaS integrated into the Easy Go entry platform](https://www.jfdaily.com/wx/detail.do?id=932640) (one-tap taxi hailing within the inbound service app).
+
+- Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [paying in China](https://chinaarrival.xyz/guides/pay-in-china/), [metro cards and payment](https://chinaarrival.xyz/faq/metro-cards/), [airport rail links](https://chinaarrival.xyz/rail/airport-rail-links/).
+
+Common questions
+
+## Questions visitors ask
+
+**Can a foreigner use DiDi in China without a Chinese phone number?**
+
+Yes. Download the DiDi app and switch the interface to English in the settings menu, then register with your own mobile number — overseas numbers are accepted. If you already use Alipay or WeChat, you can also open the DiDi mini-program there and book the whole trip in English.
+
+**How do you pay for a ride, and can you use an overseas card?**
+
+The English DiDi service accepts Alipay, WeChat and international credit cards; linking a wallet is usually the easiest option. Many Shanghai taxis carry POS terminals that accept overseas cards, fitted from April 2024 with thousands of vehicles converted, and drivers keep a change purse for cash.
+
+**What if the driver cannot understand me or the ride goes wrong?**
+
+Use the in-app real-time message translation to chat with the driver in English and Chinese, and pin your destination inside the app so the route is clear. For street taxis show the address written in Chinese or a map screenshot. Keep the trip details and receipt, and contact the platform's 24-hour in-app English support if anything is wrong.
+
 ## Guides for Foreign Visitors to China | China Arrival Guide
 
 URL: https://chinaarrival.xyz/guides/
@@ -2345,6 +2427,12 @@ Which airports connect straight to the rail network, plus express and maglev opt
 
 Tapping foreign bank cards at gates in Beijing, Shanghai and Shenzhen, city transit apps, tickets and fallbacks.
 ](https://chinaarrival.xyz/faq/metro-cards/)[
+- City transport
+
+### Taxis and ride-hailing
+
+Booking DiDi in English with an overseas number, paying by wallet or overseas card, and street-taxi fallbacks.
+](https://chinaarrival.xyz/faq/taxi-didi/)[
 - Destinations
 
 ### Chengdu Panda Base
@@ -2482,7 +2570,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -3418,6 +3506,8 @@ Shenzhen completed tap-entry with international bank cards across all fare gates
 - Licensed street taxis are metered. Card acceptance is not guaranteed, especially outside major cities; carry cash and confirm the payment method before departing.
 
 - Airport transfers: airport rail links exist at many hub airports; otherwise use the official taxi queue or a booked car, and be wary of unlicensed touts inside arrivals.
+
+- Step by step: booking DiDi in English with an overseas number, paying by wallet or overseas card, and street-taxi card terminals are covered in our [taxis and ride-hailing](https://chinaarrival.xyz/faq/taxi-didi/) guide.
 
 ## Practical habits that save time
 

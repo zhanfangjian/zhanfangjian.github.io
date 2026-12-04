@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 44 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 45 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -16,6 +16,7 @@ This file is the plain-text edition of all 44 pages of https://chinaarrival.xyz,
 - [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guilin/)
 - [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hangzhou/)
 - [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
+- [Shenzhen Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shenzhen/)
 - [Sichuan and Chongqing Starter Guide | China Arrival Guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/)
 - [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/suzhou/)
 - [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xian/)
@@ -342,9 +343,15 @@ Chengdu's pandas and hotpot, Leshan's giant Buddha, Mount Emei trails and Chongq
 ### Guangxi
 
 The Li River karst around Guilin and Yangshuo, countryside cycling, plus Beihai and Weizhou Island on the south coast.
-](https://chinaarrival.xyz/destinations/guangxi/)
+](https://chinaarrival.xyz/destinations/guangxi/)[
+- South
 
-## The twelve at a glance
+### Shenzhen
+
+Electronics markets, theme parks and a young skyline beside Hong Kong, with high-speed rail between the two cities.
+](https://chinaarrival.xyz/destinations/shenzhen/)
+
+## The thirteen at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -385,6 +392,9 @@ Days and arrival notes are summarised from each city page; season notes generali
 | [Guangxi](https://chinaarrival.xyz/destinations/guangxi/) | 5–7 days
 +2–3 for Beihai coast | Guilin Liangjiang (KWL); Nanning (NNG) for the southern coast; HSR from Guangzhou or Chongqing | Li River karst, Yangshuo countryside, Longsheng terraces, Beihai and Weizhou Island | Apr–Oct warm and lush; Nov–Mar milder and cheaper | Via Guilin from Guangzhou, Shenzhen or Chongqing
 
+| [Shenzhen](https://chinaarrival.xyz/destinations/shenzhen/) | 2–3 days
+1 if brief | Bao'an International (SZX); HSR from Guangzhou, and rail or border crossings to Hong Kong | Huaqiangbei electronics, theme parks, design districts, bay coastline | Oct–Dec clearest; hot humid summers, mild grey winters | Hong Kong* · Guangzhou
+
 * Hong Kong and Macao are special administrative regions with their own entry documents — check the rules for your passport separately.
 
 ## Before you pick a city
@@ -397,7 +407,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Twelve starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin and Yangshuo, Chongqing, Suzhou, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Thirteen starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -499,6 +509,8 @@ Policy notes verified 2026-11-26
 
 - In the city: Metro, ride-hailing and taxis; payments as in our [payment guide](https://chinaarrival.xyz/guides/pay-in-china/).
 
+- Wider circuit: Leshan, Mount Emei and Chongqing combine into one route — see the [Sichuan & Chongqing region guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
+
 ## How long to stay
 
 - 3 days: panda base, historic core, one evening hot pot, one nearby day trip.
@@ -561,6 +573,8 @@ Policy notes verified 2026-11-26
 - Rail: high-speed services connect with Chengdu, Guiyang and Xi'an; see [getting around](https://chinaarrival.xyz/guides/getting-around/).
 
 - Onward: Yangtze cruises usually embark near the city centre — confirm the pier when booking.
+
+- Wider circuit: pair the city with Chengdu, Leshan and Mount Emei — see the [Sichuan & Chongqing region guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
 
 ## How long to stay
 
@@ -692,6 +706,8 @@ Policy notes verified 2026-11-26
 
 - Hong Kong connection: the high-speed line to West Kowloon makes a same-week pairing practical; check SAR document rules separately.
 
+- Next door: Shenzhen sits on the same rail corridor — see the [Shenzhen starter guide](https://chinaarrival.xyz/destinations/shenzhen/).
+
 ## How long to stay
 
 - 2 days: old quarters, one proper dim sum lunch, riverfront at night.
@@ -752,6 +768,8 @@ Policy notes verified 2026-11-26
 - Rail: high-speed services connect Guilin with Guangzhou and Guiyang; see [getting around](https://chinaarrival.xyz/guides/getting-around/) for passport verification.
 
 - River transfer: the cruise itself is the common way to reach Yangshuo, with road alternatives available.
+
+- Wider region: Longsheng terraces and the Beihai coast extend a Guilin trip — see the [Guangxi region guide](https://chinaarrival.xyz/destinations/guangxi/).
 
 ## How long to stay
 
@@ -914,6 +932,85 @@ Pudong International (PVG) handles most long-haul flights and connects to the ci
 **Is Shanghai good as a first stop in China?**
 
 For many visitors, yes: it has dense international flight connections, an extensive English-friendly metro, and a mix of historic and modern sights that needs no visa-side explanation. It also works well paired with Beijing, Suzhou or Hangzhou on one trip.
+
+## Shenzhen Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/shenzhen/
+
+# Shenzhen: a starter guide
+
+The hardware-and-software city beside Hong Kong: electronics markets, theme parks, a young skyline and an easy border hop west.
+
+Guide verified 2026-12-04
+- Hong Kong has its own entry rules — check before crossing
+
+## What draws people here
+
+- Huaqiangbei: dense electronics markets where components, accessories and gadgets are sold by the aisle; most stalls take mobile payment, and bargaining is normal but less expected than in old tourist streets.
+
+- Theme parks: Window of the World, Happy Valley, Splendid China and the OCT area cater to families and groups; buy tickets ahead during weekends and holidays.
+
+- Design and coffee: OCT Loft, Nanshan and Shekou host galleries, design shops and a strong café scene, much of it expat-visible.
+
+- Coast and hills: Dapeng peninsula, Xichong beach and the Shenzhen Bay promenade give the city its outdoor edge; some beaches need advance reservation in peak season.
+
+- Hong Kong link: high-speed trains run from Futian and Shenzhen North to Hong Kong West Kowloon, alongside several land border crossings.
+
+## A realistic two-to-three-day plan
+
+- Day one: Huaqiangbei in the morning, then a design district or Shekou's seafront in the afternoon.
+
+- Day two: pick one major theme park, or combine a museum with the Shenzhen Bay walk at sunset.
+
+- Day three: cross to Hong Kong, or head to Dapeng for hiking and a beach day.
+
+- Short visit: a single day works if the goal is the markets plus one evening on the bay.
+
+## Getting there and around
+
+- Arrive: Shenzhen Bao'an International (SZX) connects to regional and domestic routes; many visitors also arrive by high-speed rail from Guangzhou, and through Hong Kong by rail or land border.
+
+- Metro: the network is extensive and English-friendly; tap-in with a foreign card or mobile wallet follows the guidance in our [getting around](https://chinaarrival.xyz/guides/getting-around/) guide.
+
+- Taxis and ride-hailing: widely available, with apps working best once local payments are set up.
+
+- To Hong Kong: check current service patterns before travelling; rail requires a valid mainland permit and the border crossing adds time either way.
+
+## Season and budget
+
+- Season: October–December is clearest; summers are hot, humid and typhoon-exposed, winters mild but grey.
+
+- Money: costs sit close to Guangzhou levels, with hotels pricier near Futian and the tech districts; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Booking: weekend theme-park tickets and holiday-period hotels sell out early; see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: market stalls, park opening status and border-crossing arrangements change frequently. Verify each venue's current rules and check Hong Kong's own entry requirements before adding a crossing to the itinerary.
+
+## Sources
+
+- [Shenzhen Municipal People's Government](https://www.sz.gov.cn/) — official city notices, including reservation requirements for scenic areas.
+
+- [MTR Corporation](https://www.mtr.com.hk/) — operator information for the Hong Kong section of the high-speed rail link.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [high-speed rail](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/).
+
+- Neighbouring destinations: [Guangzhou](https://chinaarrival.xyz/destinations/guangzhou/) and, across the border, Hong Kong — whose own entry rules apply.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days should I spend in Shenzhen?**
+
+Two to three days covers the electronics markets, a theme park or two and the bay coastline; many visitors add it as a side trip from Hong Kong using the high-speed rail link.
+
+**Can I travel between Shenzhen and Hong Kong easily?**
+
+Yes — land border crossings and high-speed trains from Futian and Shenzhen North to Hong Kong West Kowloon both connect them; entry permission depends on your passport, so check Hong Kong's requirements separately.
+
+**Is Shenzhen worth visiting beyond business?**
+
+For most travellers, yes when the interest is technology, design, food and coast; the city is compact and moves well by metro, though it offers little of the old-city heritage found elsewhere in China.
 
 ## Sichuan and Chongqing Starter Guide | China Arrival Guide
 

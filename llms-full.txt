@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 48 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 50 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -16,6 +16,7 @@ This file is the plain-text edition of all 48 pages of https://chinaarrival.xyz,
 - [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangzhou/)
 - [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guilin/)
 - [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hangzhou/)
+- [Kunming Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/kunming/)
 - [Lijiang Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/lijiang/)
 - [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
 - [Shangri-La Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shangri-la/)
@@ -23,6 +24,7 @@ This file is the plain-text edition of all 48 pages of https://chinaarrival.xyz,
 - [Sichuan and Chongqing Starter Guide | China Arrival Guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/)
 - [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/suzhou/)
 - [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xian/)
+- [Xishuangbanna Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xishuangbanna/)
 - [Yunnan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yunnan/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
@@ -355,6 +357,18 @@ A Tibetan plateau town of monasteries and whitewashed houses near 3,300 m, reach
 ](https://chinaarrival.xyz/destinations/shangri-la/)[
 - Southwest
 
+### Xishuangbanna
+
+Rainforest parks, Dai culture and the Mekong riverfront at Yunnan's far southern border with Laos and Myanmar.
+](https://chinaarrival.xyz/destinations/xishuangbanna/)[
+- Southwest
+
+### Kunming
+
+The mild Spring City gateway to Yunnan, with Stone Forest day trips and high-speed rail west toward Dali and Lijiang.
+](https://chinaarrival.xyz/destinations/kunming/)[
+- Southwest
+
 ### Sichuan & Chongqing
 
 Chengdu's pandas and hotpot, Leshan's giant Buddha, Mount Emei trails and Chongqing's stacked river city on one five-to-seven-day circuit.
@@ -372,7 +386,7 @@ The Li River karst around Guilin and Yangshuo, countryside cycling, plus Beihai 
 Electronics markets, theme parks and a young skyline beside Hong Kong, with high-speed rail between the two cities.
 ](https://chinaarrival.xyz/destinations/shenzhen/)
 
-## The sixteen at a glance
+## The eighteen at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -416,6 +430,12 @@ Days and arrival notes are summarised from each city page; season notes generali
 | [Shangri-La](https://chinaarrival.xyz/destinations/shangri-la/) | 2–3 days
 +1 slow arrival | Diqing Airport (DIG) domestic flights; mountain road from Lijiang ~3–4 h | Songzanlin Monastery, Dukezong Old Town, Pudacuo National Park, Napa Lake | May–Oct greenest; winter dry, clear and very cold | Lijiang · Dali · Meili Snow Mountain
 
+| [Xishuangbanna](https://chinaarrival.xyz/destinations/xishuangbanna/) | 3–4 days
++1 festival visit | Gasa Airport (JHG) flights from Kunming; overnight bus alternative | Menglun Botanical Garden, Wild Elephant Valley, Dai villages, Jinghong night market | Nov–Apr dry & pleasant; May–Oct hot, heavy rain | Kunming · Menglun
+
+| [Kunming](https://chinaarrival.xyz/destinations/kunming/) | 2 nights
++1 Stone Forest | Changshui International (KMG); HSR west to Dali (~2 h) and Lijiang | Stone Forest, Dianchi Lake, Green Lake Park, Western Hills cableway | Mild most of the year; Jun–Aug rain, dry bright winter | Dali · Lijiang · Xishuangbanna
+
 | [Sichuan & Chongqing](https://chinaarrival.xyz/destinations/sichuan-chongqing/) | 5–7 days
 +2 for Jiuzhaigou | Chengdu Tianfu/Shuangliu, Chongqing Jiangbei; dense HSR between the two cities | Pandas, teahouses, Leshan Giant Buddha, Mount Emei temples, river-city Chongqing | Spring & autumn kindest; summers hot and humid | Chengdu · Chongqing · Yangtze cruise
 
@@ -437,7 +457,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Sixteen starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, Dali, Lijiang, Shangri-La, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Eighteen starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, Kunming, Dali, Lijiang, Shangri-La, Xishuangbanna, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -975,6 +995,83 @@ High-speed rail makes it technically possible, but West Lake deserves a slower p
 
 Hangzhou Xiaoshan International Airport (HGH), connected to the city by metro and airport bus. The high-speed rail station links Hangzhou with Shanghai, Nanjing and other Yangtze Delta cities.
 
+## Kunming Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/kunming/
+
+# Kunming: a starter guide
+
+The mild "Spring City" that most visitors use as the gateway to Yunnan — with a famous stone forest and lakefront walks of its own.
+
+Guide verified 2026-12-04
+- Sits near 1,900 m — a gentle first stop from Beijing or Shanghai
+
+## What draws people here
+
+- Stone Forest (Shilin): the UNESCO-listed karst landscape about ninety minutes away, usually done as a guided or private day trip.
+
+- Dianchi Lake: the broad lake at the city's edge, with a lakeside park and a cableway across to the Western Hills viewpoint.
+
+- Green Lake Park: a leafy central park popular for morning exercise, locals and winter black-headed gulls.
+
+- Yunnan Nationalities Village: a large park presenting the province's ethnic groups, architecture and performances in one place.
+
+- Food streets: crossing-the-bridge noodles and other Yunnan dishes make the old town lanes worth an evening.
+
+## A realistic two-to-three-day plan
+
+- Day one: arrive by air or rail, settle in and walk Green Lake and the nearby old-town lanes.
+
+- Day two: Stone Forest as a full-day trip, returning for a Yunnan dinner.
+
+- Day three (optional): Dianchi lakefront and the Western Hills cableway, then onward by train to Dali or Lijiang.
+
+- In transit: Kunming is the natural entry point for a Yunnan loop — see the [Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+## Getting there and around
+
+- Air: Kunming Changshui International (KMG) has international services plus dense domestic links; the airport connects to the city by metro and bus.
+
+- Rail: high-speed trains cover Kunming–Dali and continue toward Lijiang; foreign passports need identity verification first — see [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+- In the city: metro, taxis and buses serve the main sights; Stone Forest trips usually arrange their own transport.
+
+- Onward south: buses and flights connect Kunming with Xishuangbanna when the tropical extension fits the itinerary.
+
+## Season and budget
+
+- Season: the "Spring City" climate stays mild most of the year; June–August brings rain, winter is dry and bright.
+
+- Money: hotels and food run below tier-one prices; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Holidays: Spring Festival and National Day week fill transport and hotels — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: day-trip schedules, cableway operating times and park entry rules change seasonally; verify each through its official mini-program or site notices before travelling.
+
+## Sources
+
+- [Yunnan Provincial People's Government](https://www.yn.gov.cn/) — official regional notices and heritage-area updates.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+- Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days should I spend in Kunming?**
+
+Two nights is enough for the city itself, with the Stone Forest as a full-day trip; many visitors use Kunming as an arrival or departure base and add a night before or after a Dali or Lijiang leg.
+
+**Do I need to adjust to altitude in Kunming?**
+
+The city sits near 1,900 metres. Most visitors feel little at first, but take the first day easy if you fly in from sea level, and drink more water than usual.
+
+**How do I get from Kunming to Dali and Lijiang?**
+
+High-speed trains run from Kunming to Dali in roughly two hours and continue toward Lijiang; foreign passports need identity verification before travel — see our getting around guide.
+
 ## Lijiang Starter Guide for Foreign Visitors | China Arrival Guide
 
 URL: https://chinaarrival.xyz/destinations/lijiang/
@@ -1469,6 +1566,85 @@ No. The mausoleum complex is on the city's northeastern outskirts in Lintong Dis
 **Which airport serves Xi'an?**
 
 Xi'an Xianyang International Airport (XIY) serves the city, connected to the urban area by airport express bus and intercity rail. The high-speed rail network also links Xi'an directly with Beijing, Chengdu, Luoyang and Zhengzhou.
+
+## Xishuangbanna Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/xishuangbanna/
+
+# Xishuangbanna: a starter guide
+
+Tropical rainforest, Buddhist pagodas and Dai villages at the far southern edge of Yunnan — a different China from the northern plains.
+
+Guide verified 2026-12-04
+- Border areas have extra permit rules — check before planning
+
+## What draws people here
+
+- Jinghong: the region's capital, with the night market along the Mekong, Dai restaurants and a slow riverside pace.
+
+- Menglun Botanical Garden: the large Chinese Academy of Sciences garden with tropical forest trails, famous for its giant water lilies and canopy walks.
+
+- Wild Elephant Valley: the best-known reserve for Asian elephants, with boardwalks and viewing platforms; sightings depend on season and animal movements.
+
+- Dai villages and pagodas: Theravada temples and stilted houses around the region, especially in the Lancang river corridor.
+
+- Manting Park: a central park with peacocks, traditional dance shows and lantern evenings, easy on a first day.
+
+## A realistic three-to-four-day plan
+
+- Day one: arrive and walk Jinghong's riverfront and night market; keep the afternoon gentle.
+
+- Day two: full day at Menglun Botanical Garden, with lunch at a nearby Dai restaurant.
+
+- Day three: Wild Elephant Valley or a forest park, then an evening performance or riverside meal.
+
+- Day four (optional): a Dai village homestay or a relaxed morning before flying back toward Kunming.
+
+- In transit: treat Xishuangbanna as its own extension after the Kunming–Dali–Lijiang loop — see the [Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+## Getting there and around
+
+- Air: Xishuangbanna Gasa Airport (JHG) links Jinghong with Kunming and several major cities; flights save hours over road travel.
+
+- Road: long-distance buses connect Kunming and Jinghong overnight; mountain routes take longer than the timetable suggests in rain.
+
+- In the region: tourist shuttles and private drivers cover the gardens and parks; local minibuses serve villages.
+
+- Border note: the region borders Laos and Myanmar — border-crossing tours carry extra permit requirements that change.
+
+## Season and budget
+
+- Season: November–April is dry and pleasant; May–October is hot with strong afternoon rain; April's Water Splashing Festival draws the biggest crowds.
+
+- Money: food and guesthouses cost less than in Kunming's core districts; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Holidays: the festival weeks and national holidays fill flights and hotels — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: this page summarises the main tourist circuit around Jinghong. Areas near the international borders require additional permits for foreign travellers and rules change; confirm with local authorities before adding such stops.
+
+## Sources
+
+- [Yunnan Provincial People's Government](https://www.yn.gov.cn/) — official regional notices, including border-adjacent travel rules.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+- Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days should I spend in Xishuangbanna?**
+
+Three to four nights covers Jinghong, the Menglun Botanical Garden and one wildlife or forest park; add another day if you include a Dai village homestay or a Mekong riverside evening.
+
+**When is the best season to visit?**
+
+November to April is dry and comfortable; May to October brings heat, heavy afternoon rain and fuller forest, with April's Water Splashing Festival the busiest, most colourful time.
+
+**How do I get there from Kunming?**
+
+Domestic flights from Kunming to Xishuangbanna Gasa Airport (JHG) are the fastest option; overnight buses also run, and foreign-passport booking follows the same rules as elsewhere — see our getting around guide.
 
 ## Yunnan Starter Guide for Foreign Visitors | China Arrival Guide
 

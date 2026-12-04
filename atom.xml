@@ -78,11 +78,39 @@
     <summary>Shenzhen travel guide: Huaqiangbei electronics markets, theme parks, bay walks and the rail link to Hong Kong — with days and seasons. Last verified 2026-12-04.</summary>
   </entry>
   <entry>
+    <title>Guilin Starter Guide for Foreign Visitors | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/destinations/guilin/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/guilin/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>A starter guide to Guilin and Yangshuo: Li River karst, countryside cycling and caves, arrival by air or rail, how many days to spend. Last verified 2026-11-26.</summary>
+  </entry>
+  <entry>
+    <title>Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/destinations/guangzhou/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/guangzhou/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>A starter guide to Guangzhou: dim sum, the Pearl River and old quarters, arrival by air or high-speed rail, how many days to spend. Last verified 2026-11-26.</summary>
+  </entry>
+  <entry>
     <title>Guangxi Starter Guide for Foreign Visitors | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/destinations/guangxi/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/guangxi/"/>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Guangxi travel guide: Li River karst around Guilin and Yangshuo, Beihai and Weizhou Island beaches, plus seasons and transport. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
+    <title>Chongqing Starter Guide for Foreign Visitors | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/destinations/chongqing/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/chongqing/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>A starter guide to Chongqing: hotpot, hillside streets, river views and nearby gorges, arrival by air or rail, how many days to spend. Last verified 2026-11-26.</summary>
+  </entry>
+  <entry>
+    <title>Chengdu Starter Guide for Foreign Visitors | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/destinations/chengdu/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/chengdu/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>A starter guide to Chengdu: pandas, teahouses, old streets and nearby UNESCO sites, arrival by air and rail, how long to stay. Last verified 2026-11-26.</summary>
   </entry>
   <entry>
     <title>City Guides for Foreign Visitors | China Arrival Guide</title>
@@ -281,34 +309,6 @@
     <summary>A starter guide to Hangzhou: West Lake, Longjing tea villages and the Grand Canal, arrival by air or rail, how many days to spend. Last verified 2026-11-26.</summary>
   </entry>
   <entry>
-    <title>Guilin Starter Guide for Foreign Visitors | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/destinations/guilin/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/guilin/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>A starter guide to Guilin and Yangshuo: Li River karst, countryside cycling and caves, arrival by air or rail, how many days to spend. Last verified 2026-11-26.</summary>
-  </entry>
-  <entry>
-    <title>Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/destinations/guangzhou/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/guangzhou/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>A starter guide to Guangzhou: dim sum, the Pearl River and old quarters, arrival by air or high-speed rail, how many days to spend. Last verified 2026-11-26.</summary>
-  </entry>
-  <entry>
-    <title>Chongqing Starter Guide for Foreign Visitors | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/destinations/chongqing/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/chongqing/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>A starter guide to Chongqing: hotpot, hillside streets, river views and nearby gorges, arrival by air or rail, how many days to spend. Last verified 2026-11-26.</summary>
-  </entry>
-  <entry>
-    <title>Chengdu Starter Guide for Foreign Visitors | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/destinations/chengdu/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/chengdu/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>A starter guide to Chengdu: pandas, teahouses, old streets and nearby UNESCO sites, arrival by air and rail, how long to stay. Last verified 2026-11-26.</summary>
-  </entry>
-  <entry>
     <title>Beijing Starter Guide for Foreign Visitors | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/destinations/beijing/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/beijing/"/>
@@ -321,5 +321,12 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/"/>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Source-linked guides to China's entry rules and practical travel: visa-free eligibility, payments, connectivity, transport and accommodation, kept current.</summary>
+  </entry>
+  <entry>
+    <title>Lijiang Starter Guide for Foreign Visitors | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/destinations/lijiang/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/lijiang/"/>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Lijiang travel guide: the old town's canals and lanes, Jade Dragon Snow Mountain and day trips from Dali, plus altitude and seasons. Last verified 2026-12-04.</summary>
   </entry>
 </feed>

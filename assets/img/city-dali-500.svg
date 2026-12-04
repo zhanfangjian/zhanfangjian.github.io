@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#edf5f4"/>
+      <stop offset="1" stop-color="#d2e7e2"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8aa8a0"/>
+      <stop offset="1" stop-color="#5c8078"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f7a6e"/>
+      <stop offset="1" stop-color="#33554b"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="118" cy="82" r="30" fill="#f5e9cd"/>
+  <path d="M0,210 L84,120 L148,180 L232,84 L326,198 L392,134 L500,226 L500,333 L0,333 Z" fill="url(#ridge)" opacity="0.88"/>
+  <path d="M0,262 L78,206 L150,258 L222,190 L306,268 L386,214 L500,286 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#172822" letter-spacing="5">DALI</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#435e55" letter-spacing="2">OLD TOWN · ERHAI LAKE · XIZHOU · SHAXI</text>
+</svg>

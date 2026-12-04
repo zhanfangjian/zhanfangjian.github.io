@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 45 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 46 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -15,6 +15,7 @@ This file is the plain-text edition of all 45 pages of https://chinaarrival.xyz,
 - [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangzhou/)
 - [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guilin/)
 - [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hangzhou/)
+- [Lijiang Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/lijiang/)
 - [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
 - [Shenzhen Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shenzhen/)
 - [Sichuan and Chongqing Starter Guide | China Arrival Guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/)
@@ -334,6 +335,12 @@ The Kunming–Dali–Lijiang–Shangri-La plateau loop plus tropical Xishuangban
 ](https://chinaarrival.xyz/destinations/yunnan/)[
 - Southwest
 
+### Lijiang
+
+Canal lanes and timber houses in the old town, with Jade Dragon Snow Mountain cable cars and Baisha murals as day trips.
+](https://chinaarrival.xyz/destinations/lijiang/)[
+- Southwest
+
 ### Sichuan & Chongqing
 
 Chengdu's pandas and hotpot, Leshan's giant Buddha, Mount Emei trails and Chongqing's stacked river city on one five-to-seven-day circuit.
@@ -351,7 +358,7 @@ The Li River karst around Guilin and Yangshuo, countryside cycling, plus Beihai 
 Electronics markets, theme parks and a young skyline beside Hong Kong, with high-speed rail between the two cities.
 ](https://chinaarrival.xyz/destinations/shenzhen/)
 
-## The thirteen at a glance
+## The fourteen at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -386,6 +393,9 @@ Days and arrival notes are summarised from each city page; season notes generali
 | [Yunnan](https://chinaarrival.xyz/destinations/yunnan/) | 7–8 days
 +3–4 for Xishuangbanna | Kunming Changshui (KMG); HSR Kunming–Dali–Lijiang, flights onward | Plateau old towns, Tibetan scenery near Shangri-La (~3,300 m), tropical Xishuangbanna | Mar–May & Sep–Nov clearest; Jun–Aug rain | Via Kunming from Beijing, Shanghai, Guangzhou
 
+| [Lijiang](https://chinaarrival.xyz/destinations/lijiang/) | 2–3 days
++1 for Baisha/Shuhe | Sanyi International (LJG); HSR from Kunming (~3 h) or Dali (~2 h) | Old Town canals, Jade Dragon Snow Mountain, Black Dragon Pool, Naxi culture | Spring & autumn clearest; summer rain, cold sunny winter | Dali · Shangri-La · Kunming
+
 | [Sichuan & Chongqing](https://chinaarrival.xyz/destinations/sichuan-chongqing/) | 5–7 days
 +2 for Jiuzhaigou | Chengdu Tianfu/Shuangliu, Chongqing Jiangbei; dense HSR between the two cities | Pandas, teahouses, Leshan Giant Buddha, Mount Emei temples, river-city Chongqing | Spring & autumn kindest; summers hot and humid | Chengdu · Chongqing · Yangtze cruise
 
@@ -407,7 +417,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Thirteen starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Fourteen starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, Lijiang, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -867,6 +877,85 @@ High-speed rail makes it technically possible, but West Lake deserves a slower p
 **Which airport serves Hangzhou?**
 
 Hangzhou Xiaoshan International Airport (HGH), connected to the city by metro and airport bus. The high-speed rail station links Hangzhou with Shanghai, Nanjing and other Yangtze Delta cities.
+
+## Lijiang Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/lijiang/
+
+# Lijiang: a starter guide
+
+A canal-laced old town under a snow-capped horizon — usually reached as the second stop of a Yunnan loop after Kunming or Dali.
+
+Guide verified 2026-12-04
+- Old town sits near 2,400 m — pace the first day
+
+## What draws people here
+
+- Old Town (Dayan): timber houses, stone bridges and narrow lanes threaded by canals, busy by day and lantern-lit at night; it is a UNESCO World Heritage component.
+
+- Jade Dragon Snow Mountain: the city's backdrop, with cable cars to glacier viewpoints and easier meadow walks lower down; tickets are capacity-managed, so book ahead in peak season.
+
+- Black Dragon Pool: the classic postcard angle of the mountain framed over a pond, best in the morning.
+
+- Baisha and Shuhe: quieter former trading-town neighbourhoods with murals and craft workshops, good for a half-day away from the crowds.
+
+- Food and markets: Naxi dishes, grilled fish and roadside snacks; the old-town edges host the better-value kitchens.
+
+## A realistic two-to-three-day plan
+
+- Day one: arrive, walk the old town and canal lanes at an unhurried pace; save the mountain for clear weather.
+
+- Day two: Jade Dragon Snow Mountain with cable car, then Black Dragon Pool at sunset.
+
+- Day three (optional): Baisha murals, Shuhe old town, or a village homestay nearby.
+
+- In transit: Lijiang fits between Dali and Shangri-La on the classic Yunnan loop — see the [Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+## Getting there and around
+
+- Rail: high-speed trains run from Kunming (roughly three hours) and Dali (about two hours); foreign passports need identity verification first — see [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+- Air: Lijiang Sanyi International (LJG) serves domestic routes including Kunming and major hubs.
+
+- In town: the old town core is pedestrian; taxis and ride-hailing cover hotels outside the centre.
+
+- To the mountain: tourist buses and chartered cars leave from the old-town edge; check whether your ticket bundle includes transport.
+
+## Altitude, season and budget
+
+- Altitude: the old town ~2,400 m, the cable-car upper station much higher; take it slowly on day one and skip alcohol if you feel light-headed.
+
+- Season: spring and autumn are clearest; summer brings rain and cloud over the peak; winter is cold, dry and often sunny.
+
+- Money: mid-range stays and meals sit below tier-one city prices; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Holidays: National Day week packs the old town and the mountain cable car queue — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: mountain cable-car capacity, old-town conservation rules and shuttle schedules change by season; verify each through official channels before setting connections.
+
+## Sources
+
+- [Yunnan Provincial People's Government](https://www.yn.gov.cn/) — official regional notices and heritage-area updates.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+- Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days should I spend in Lijiang?**
+
+Two to three days covers the old town, Black Dragon Pool and a day on Jade Dragon Snow Mountain; add a night if you want Baisha or Shuhe without rushing.
+
+**Do I need to worry about altitude?**
+
+The old town sits near 2,400 metres. Take the first afternoon easy, drink more water than usual, and descend if headaches or breathlessness persist.
+
+**How do I get to Lijiang?**
+
+High-speed rail runs from Kunming (roughly three hours) and Dali (about two hours); see our getting around guide for foreign-passport booking.
 
 ## Shanghai Starter Guide for Foreign Visitors | China Arrival Guide
 

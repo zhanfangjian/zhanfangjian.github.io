@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef5fa"/>
+      <stop offset="1" stop-color="#d4e6f0"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ba7b5"/>
+      <stop offset="1" stop-color="#5d7f8f"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5c6f60"/>
+      <stop offset="1" stop-color="#39473c"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="392" cy="76" r="32" fill="#f4e5bb"/>
+  <path d="M0,212 L86,124 L146,182 L228,82 L322,198 L388,136 L500,228 L500,333 L0,333 Z" fill="url(#ridge)" opacity="0.88"/>
+  <path d="M0,264 L76,208 L146,260 L220,192 L304,270 L384,216 L500,288 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1a2733" letter-spacing="5">LIJIANG</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#465e6d" letter-spacing="2">OLD TOWN · JADE DRAGON SNOW MOUNTAIN · BAISHA</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef4ef"/>
+      <stop offset="1" stop-color="#d4e6da"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fc2bd"/>
+      <stop offset="1" stop-color="#3f8f8c"/>
+    </linearGradient>
+    <linearGradient id="island" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ba06a"/>
+      <stop offset="1" stop-color="#44683f"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2d2a4"/>
+      <stop offset="1" stop-color="#b8a476"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="392" cy="72" r="26" fill="#f2e2b2"/>
+  <path d="M60,190 Q150,96 260,180 T470,176 L470,236 L60,236 Z" fill="url(#island)" opacity="0.9"/>
+  <path d="M60,236 Q220,214 500,232 L500,300 L60,300 Z" fill="url(#sea)"/>
+  <path d="M0,300 Q140,282 260,300 T500,296 L500,333 L0,333 Z" fill="url(#front)"/>
+  <path d="M150,250 q28,-12 60,0" stroke="#f0f6f2" stroke-width="4" fill="none" opacity="0.8"/>
+  <path d="M250,262 q30,-12 62,0" stroke="#f0f6f2" stroke-width="4" fill="none" opacity="0.7"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#173326" letter-spacing="3">BEIHAI &amp; WEIZHOU</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#3d5c46" letter-spacing="2">CROCODILE HILL · NANWAN WHALES · SILVER BEACH · OLD STREET</text>
+</svg>

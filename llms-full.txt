@@ -2,12 +2,13 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 55 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 60 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
 - [China Arrival Guide — Practical entry information for foreign visitors](https://chinaarrival.xyz/)
 - [City Guides for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/)
+- [Beihai and Weizhou Island Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/beihai-weizhou/)
 - [Beijing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/beijing/)
 - [Chengdu Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chengdu/)
 - [Chongqing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chongqing/)
@@ -35,11 +36,13 @@ This file is the plain-text edition of all 55 pages of https://chinaarrival.xyz,
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
 - [Beijing–Shanghai High-Speed Rail Guide | China Arrival Guide](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/)
 - [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://chinaarrival.xyz/guides/best-time-to-visit/)
+- [Chengdu Hot Pot Guide: Ordering, Spice Levels and Costs](https://chinaarrival.xyz/guides/chengdu-hotpot/)
 - [Chengdu Panda Base Guide: Tickets, Booking and Hours](https://chinaarrival.xyz/guides/chengdu-panda-base/)
 - [China Customs on Arrival: Red vs Green Channel | China Arrival Guide](https://chinaarrival.xyz/guides/china-customs-declaration/)
 - [China Festival Calendar: Holidays and Travel | China Arrival Guide](https://chinaarrival.xyz/guides/china-festival-calendar/)
 - [China Visa Application Guide: Types, Documents and Process](https://chinaarrival.xyz/guides/china-visa-application/)
 - [Travelling in China with Children: Practical Planning Notes](https://chinaarrival.xyz/guides/china-with-kids/)
+- [Chongqing Hongya Cave Guide: Lights, Views and Entry](https://chinaarrival.xyz/guides/chongqing-hongya-cave/)
 - [Getting Connected in China: SIM, eSIM and Data | China Arrival Guide](https://chinaarrival.xyz/guides/esim-and-connectivity/)
 - [Getting Around China: Trains, Metro, Taxis | China Arrival Guide](https://chinaarrival.xyz/guides/getting-around/)
 - [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://chinaarrival.xyz/guides/great-wall/)
@@ -55,6 +58,8 @@ This file is the plain-text edition of all 55 pages of https://chinaarrival.xyz,
 - [China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide](https://chinaarrival.xyz/guides/transit-visa/)
 - [Travel Insurance for China: What to Check Before You Buy](https://chinaarrival.xyz/guides/travel-insurance/)
 - [China Travel Budget Guide: Daily Costs by City and Style](https://chinaarrival.xyz/guides/trip-budget/)
+- [Chengdu and Chongqing in 5 Days: Rail, Highlights and Order](https://chinaarrival.xyz/loops/chengdu-chongqing-5d/)
+- [Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/)
 - [Methodology, sources and change log | China Arrival Guide](https://chinaarrival.xyz/methodology/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://chinaarrival.xyz/policy-log/)
 - [Search | China Arrival Guide](https://chinaarrival.xyz/search/)
@@ -330,6 +335,12 @@ Karst towers along the Li River, cave systems and cycling through rice-field cou
 
 The Li River bend from the twenty-yuan note, countryside cycling loops and the Impression evening show.
 ](https://chinaarrival.xyz/destinations/yangshuo/)[
+- South
+
+### Beihai & Weizhou Island
+
+Volcanic basalt coast, Crocodile Hill lava park and ferry crossings from Beihai's passenger port.
+](https://chinaarrival.xyz/destinations/beihai-weizhou/)[
 - West
 
 ### Chongqing
@@ -415,7 +426,7 @@ The Li River karst around Guilin and Yangshuo, countryside cycling, plus Beihai 
 Electronics markets, theme parks and a young skyline beside Hong Kong, with high-speed rail between the two cities.
 ](https://chinaarrival.xyz/destinations/shenzhen/)
 
-## The twenty-two at a glance
+## The twenty-three at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -483,6 +494,9 @@ Days and arrival notes are summarised from each city page; season notes generali
 | [Guangxi](https://chinaarrival.xyz/destinations/guangxi/) | 5–7 days
 +2–3 for Beihai coast | Guilin Liangjiang (KWL); Nanning (NNG) for the southern coast; HSR from Guangzhou or Chongqing | Li River karst, Yangshuo countryside, Longsheng terraces, Beihai and Weizhou Island | Apr–Oct warm and lush; Nov–Mar milder and cheaper | Via Guilin from Guangzhou, Shenzhen or Chongqing
 
+| [Beihai & Weizhou Island](https://chinaarrival.xyz/destinations/beihai-weizhou/) | 2 nights
++1 ferry buffer day | Beihai Fucheng Airport (BHY); ferries only from Beihai International Passenger Port | Crocodile Hill volcanic park, basalt coast, Nanwan whale waters, Peda Street | Oct–Apr dry and calm; Jul–Sep typhoon risk | Guilin · Yangshuo · Hainan
+
 | [Shenzhen](https://chinaarrival.xyz/destinations/shenzhen/) | 2–3 days
 1 if brief | Bao'an International (SZX); HSR from Guangzhou, and rail or border crossings to Hong Kong | Huaqiangbei electronics, theme parks, design districts, bay coastline | Oct–Dec clearest; hot humid summers, mild grey winters | Hong Kong* · Guangzhou
 
@@ -498,7 +512,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Twenty-two starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Yangshuo, Chongqing, Suzhou, Kunming, Dali, Lijiang, Shangri-La, Xishuangbanna, Hainan, Jiuzhaigou, Leshan & Mount Emei, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Twenty-three starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Yangshuo, Beihai & Weizhou Island, Chongqing, Suzhou, Kunming, Dali, Lijiang, Shangri-La, Xishuangbanna, Hainan, Jiuzhaigou, Leshan & Mount Emei, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -507,6 +521,91 @@ No. Attraction notes, food suggestions and day counts are editorial judgement, a
 **Where do I check whether I can enter China?**
 
 Use the visa checker for your nationality, then read the 240-hour transit guide or the Hainan 30-day waiver guide if either applies to your route.
+
+## Beihai and Weizhou Island Starter Guide for Foreign Visitors
+
+URL: https://chinaarrival.xyz/destinations/beihai-weizhou/
+
+# Beihai & Weizhou Island: a starter guide
+
+A subtropical coastal city and a volcanic island an hour and a half out to sea — the south coast's slow option, with one decisive booking step.
+
+Guide verified 2026-12-04
+- Boat ticket and island pass are separate purchases
+
+## What draws people here
+
+- Weizhou Island: China's largest volcanic island, with basalt cliffs, sea-eroded arches and a fishing-village rhythm; most visitors base themselves near the pier or Nanwan.
+
+- Crocodile Hill volcanic park: the island's signature 5A-rated area, where boardwalks cross lava platforms and volcanic craters — the island pass is checked here.
+
+- Sea life: Bryde's whales are regularly seen in the waters off Nanwan; local operators run whale-watching trips when weather allows, under strict no-chasing rules.
+
+- Beihai old town: Peda Street's arcaded shophouses and the nearby harbour give a low-key evening walk before or after the ferry.
+
+- Silver Beach: a broad city beach south of Beihai, popular for sunsets and families.
+
+## The ferry is the whole trip
+
+- Weizhou is reached only by sea, from Beihai International Passenger Port to the island's Xijiao pier. The crossing takes roughly seventy to ninety minutes.
+
+- Two separate payments apply: the boat ticket (shipping company) and the island entry pass (scenic-area management), the latter checked at sites such as Crocodile Hill.
+
+- Book through the official ferry channels — the operator's WeChat booking service and website, or the authorised platforms they name — and carry the original passport used at booking. Children need age or height-based tickets under the same notice.
+
+- Online sales usually close thirty minutes before sailing and window sales fifteen minutes before; sold-out days are common in school holidays and public-holiday weeks.
+
+- Ferries stop in heavy weather and during typhoon warnings; keep a flexible return day if your schedule is tight.
+
+## Tickets and costs
+
+- Indicative published fares: ordinary-class ferry about 150 yuan one-way (round trip roughly 300), business class about 180, upper VIP class higher still.
+
+- The island entry pass is about 98 yuan; the Crocodile Hill sightseeing bus adds about 20 yuan and saves a long walk on a hot day.
+
+- Fares change with cabin class and season — confirm the current price in the official booking channel rather than relying on reseller quotes.
+
+## Days, stays and getting around
+
+- Two nights on the island is comfortable: one full day for Crocodile Hill and the coast road, a second for Nanwan, the Catholic church at Shengtang and the beach.
+
+- Accommodation runs from guesthouses near the pier to resort hotels; book well ahead for public-holiday weekends.
+
+- On land, scooters and taxis cover the island slowly; walking the coast road between sites is possible but hilly.
+
+## Season and budget
+
+- Best: October to April — drier air, mild water and calmer crossings. July to September is the typhoon-risk stretch with possible cancellations.
+
+- Money: the island runs cheaper than Sanya for food and stays; ferry and passes are fixed costs. See the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide for envelopes.
+
+- Context: this is the southern half of the [Guangxi coastal route](https://chinaarrival.xyz/destinations/guangxi/), paired naturally with Guilin and Yangshuo inland.
+
+Scope note: ferry schedules, fares, island-pass rules and weather suspensions change by season and operator notice. Re-read the current passenger notice in the official booking channel before setting connections.
+
+## Sources
+
+- [Beihai–Weizhou ferry passenger notice (operator)](https://www.laiu8.cn/help/detail/id/23) — routes, documents accepted, sales cut-off times and ticket classes.
+
+- [Guangxi Department of Culture and Tourism](http://wlt.gxzf.gov.cn/zwdt/gzdt/t27350116.shtml) — Weizhou ecology, whale population and island-tourism updates.
+
+- Practical context cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Guangxi region guide](https://chinaarrival.xyz/destinations/guangxi/).
+
+Common questions
+
+## Questions visitors ask
+
+**How do I get to Weizhou Island?**
+
+Only by ferry from Beihai International Passenger Port to the island's Xijiao pier, roughly seventy to ninety minutes each way. Buy the boat ticket and the island pass separately, and book ahead in peak season.
+
+**How much does it cost?**
+
+Indicative published fares: ordinary-class ferry about 150 yuan one-way, business class about 180 yuan; the island entry pass is 98 yuan and the Crocodile Hill sightseeing bus about 20 yuan.
+
+**When is the best time to visit?**
+
+October to April is dry and mild with the calmest seas. July to September brings heat, heavy rain and typhoon risk, when ferries can be suspended for days.
 
 ## Beijing Starter Guide for Foreign Visitors | China Arrival Guide
 
@@ -588,7 +687,7 @@ Policy notes verified 2026-11-26
 
 - Old streets and teahouses. Kuanzhai Alley (Wide and Narrow Alleys), Jinli Street and the People's Park teahouse show the slower, tea-drinking side of the city.
 
-- Sichuan food. Hot pot, mapo tofu and street snacks are a draw in themselves; spice tolerance varies, so ask before ordering.
+- Sichuan food. Hot pot, mapo tofu and street snacks are a draw in themselves; spice tolerance varies, so ask before ordering — our [Chengdu hot pot guide](https://chinaarrival.xyz/guides/chengdu-hotpot/) covers broths, spice grades, classic plates and costs.
 
 - Nearby UNESCO sites. The Dujiangyan irrigation system and Mount Qingcheng were jointly inscribed as a World Heritage property, and sit roughly an hour from the city.
 
@@ -649,7 +748,7 @@ Policy notes verified 2026-11-26
 
 ## Why people come
 
-- The confluence skyline. Where the Jialing meets the Yangtze, the peninsula's towers and stilted walkways light up in layers — best seen from the river or across it at night.
+- The confluence skyline. Where the Jialing meets the Yangtze, the peninsula's towers and stilted walkways light up in layers — best seen from the river or across it at night; our [Hongya Cave guide](https://chinaarrival.xyz/guides/chongqing-hongya-cave/) covers entry, light times and photo spots.
 
 - Hotpot culture. Chongqing-style hotpot is the city's signature meal; ordering a split pot lets you control the pepper heat.
 
@@ -1661,6 +1760,8 @@ Guide verified 2026-12-04
 
 ## A classic five-to-seven-day shape
 
+Our [five-day Chengdu–Chongqing itinerary](https://chinaarrival.xyz/loops/chengdu-chongqing-5d/) plans the core two-city route day by day.
+
 - Chengdu (2–3 nights): the panda base outside town, old teahouses, hotpot and easy street life; most international flights land here.
 
 - Leshan (day trip from Chengdu): the 71-metre Giant Buddha carved into the cliff where rivers meet; reachable by high-speed rail in about an hour.
@@ -2012,6 +2113,8 @@ Guide verified 2026-12-04
 
 ## The classic loop
 
+The full day-by-day plan lives in our [Kunming–Dali–Lijiang–Shangri-La itinerary](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/); the stops below are the short version.
+
 - Kunming (2 nights): the spring-city gateway; use it to arrive, adjust and add a day trip to the Stone Forest if time allows.
 
 - Dali (2 nights): old town and Erhai lake; high-speed rail from Kunming takes roughly two hours.
@@ -2125,6 +2228,18 @@ Journey times on the flagship corridor, which stations to use in each city, fare
 
 Ticket prices, real-name booking up to fourteen days ahead, opening hours and how foreign passports are handled at the gate.
 ](https://chinaarrival.xyz/guides/chengdu-panda-base/)[
+- Food
+
+### Chengdu hot pot
+
+Beef-tallow broths and spice grades, a half-and-half pot for mixed groups, classic offal plates, dipping sauce and per-person costs.
+](https://chinaarrival.xyz/guides/chengdu-hotpot/)[
+- Destinations
+
+### Chongqing Hongya Cave
+
+Free entry and evening light times, the bridge and riverside viewpoints, and what is actually inside the lit-up stilted complex.
+](https://chinaarrival.xyz/guides/chongqing-hongya-cave/)[
 - Rules
 
 ### Accommodation registration
@@ -2244,7 +2359,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -2525,6 +2640,85 @@ If you can, yes. National Day in early October and the Lunar New Year period pro
 **How hot is China in summer, and is it stormy?**
 
 Southern and central cities can be very hot and humid from June to August, while the southeast coast carries typhoon risk mainly from July to September. Summer is nevertheless the prime season for high-altitude regions such as Yunnan and Qinghai and for the far northeast.
+
+## Chengdu Hot Pot Guide: Ordering, Spice Levels and Costs
+
+URL: https://chinaarrival.xyz/guides/chengdu-hotpot/
+
+# Chengdu hot pot: a starter guide
+
+The city's signature meal is a social event — a bubbling pot, a dozen small plates and a sesame-oil dip. Here is how to order without guessing.
+
+Guide verified 2026-12-04
+- Spice tolerance varies — ask for a half-and-half pot
+
+## What makes Chengdu hot pot different
+
+- Chengdu style leans on a beef-tallow red broth built from chilli and Sichuan peppercorn; it is fragrant and numbing rather than as bluntly fiery as the Chongqing version.
+
+- The meal is a shared pot at the table: you pick a broth, order raw plates by the dish, cook them yourself in the pot, then dip. Servings are small — four to six plates for two people is a normal start.
+
+- It is a late, slow dinner. Popular restaurants fill by 19:00 and stay loud past 21:00, especially on weekends.
+
+## Broths and spice levels
+
+- Red broth (红锅): the classic beef-tallow spicy pot. Spice grades run 微辣 (mild), 中辣 (medium) and 特辣 (extra); mild is still a real chilli level for most visitors.
+
+- Mandarin-duck pot (鸳鸯锅): one pot split between red broth and a clear mushroom or tomato broth — the safe default for mixed groups and first-timers.
+
+- Clear pots (清汤 / 菌汤): mushroom, tomato or medicinal-herb broths for anyone avoiding spice entirely; they cost about the same.
+
+- Sichuan peppercorn (花椒) gives the characteristic mala numbness — it is not chilli heat, and it lingers. Tell staff if you want it reduced.
+
+## Classic plates to order
+
+- Beef tripe (毛肚), duck intestine (鸭肠), yellow throat (黄喉): the offal trio; blanch briefly — a few seconds for tripe and intestine, longer for throat.
+
+- Sliced beef and lamb, fresh liver, brain: thin-cut meats cook in seconds; liver and brain need full cooking.
+
+- Crispy pork (酥肉), meatballs, shrimp paste: filling standbys, often eaten straight as well as cooked.
+
+- Greens, lotus root, potato, tofu and noodles: order vegetables last — they soak up the chilli oil quickly.
+
+## Dipping sauce, queues and payment
+
+- The standard dip is sesame oil with crushed garlic, often topped with coriander, oyster sauce or chopped scallion; the oil cools the food and softens the heat.
+
+- Busy restaurants use a queue-number system: take a ticket in the Dianping or Meituan app and wait for your number, or go before 18:00. Many places scan a QR code at the table to order.
+
+- Pay by mobile wallet at the table or counter; cards and cash are accepted in most mid-range and chain restaurants. Splitting the bill is normal.
+
+Scope note: spice grades, dish names and price ranges below are practical guidance compiled from widely reported local practice, not official tariff data. Menus differ by restaurant and district — check the listed prices as you order.
+
+## Costs and planning
+
+- Expect roughly 80–150 yuan per person at popular local chains including a couple of drinks; premium brands, scenic locations and tourist streets run higher.
+
+- Skewer-style hot pot (串串) charges by the stick and usually comes in lower per head; it is a good second-night option.
+
+- Hot pot suits a group dinner on any Chengdu evening — see the [Chengdu starter guide](https://chinaarrival.xyz/destinations/chengdu/) for where it fits in a three- or four-day plan.
+
+## Sources
+
+- [Chengdu hotpot culture month (Wenlv Chengdu)](https://mp.weixin.qq.com/s?__biz=MzA3MTQwMzgxMQ==&mid=2650486943&idx=1&sn=356f0ab8d963a200553b14f19e8b6c7d) — municipal commerce authorities' guide to the city's hotpot festivals and dining scene.
+
+- Related guides: [Chengdu](https://chinaarrival.xyz/destinations/chengdu/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [Chongqing](https://chinaarrival.xyz/destinations/chongqing/).
+
+Common questions
+
+## Questions visitors ask
+
+**Do I need to book a table at a Chengdu hot pot restaurant?**
+
+Most restaurants take walk-ins. At busy local chains the queue is the system: take a number on Dianping or Meituan and wait, or arrive before about 18:00. Few places accept overseas-phone reservations, so do not count on calling ahead.
+
+**How spicy is Chengdu hot pot, and can I ask for less?**
+
+Chengdu uses a beef-tallow red broth that is aromatic rather than as harsh as Chongqing's; even mild (微辣) means real chilli heat for most visitors. Order a mandarin-duck pot (鸳鸯锅) — half spicy, half clear mushroom or tomato — if you are unsure.
+
+**What does a meal cost per person?**
+
+Local chains typically run 80–150 yuan per person including drinks; premium brands and tourist-street locations run higher, while skewer-style meals (串串) come in lower. Menus list per-plate prices, so keep track of what you order.
 
 ## Chengdu Panda Base Guide: Tickets, Booking and Hours
 
@@ -2920,6 +3114,81 @@ Yes in most cases: stations provide lifts or staff assistance between platforms 
 **Is Chinese street food safe for children?**
 
 Children are more sensitive to unfamiliar food and water, so favour freshly cooked, served-hot dishes at busy stalls, drink bottled or boiled water only, and carry familiar snacks for days when nothing looks appealing. A travel health appointment before departure settles the personal questions.
+
+## Chongqing Hongya Cave Guide: Lights, Views and Entry
+
+URL: https://chinaarrival.xyz/guides/chongqing-hongya-cave/
+
+# Hongya Cave: seeing the famous lit-up cliffs
+
+Eleven floors of stilted buildings stacked above the Jialing River — free to visit, spectacular after dark, and best photographed from across the water.
+
+Guide verified 2026-12-04
+- Free entry; lights usually until about 23:00
+
+## What it actually is
+
+- Hongya Cave (洪崖洞) is an eleven-storey stilted-building complex on the Jialing River bank in Yuzhong District, at 88 Binjiang Road. Because the city rises steeply here, both the 1st floor and the 11th floor can open onto a street — the top and bottom levels are at different roads.
+
+- The illuminated facade is a recreation of traditional Bayu-style wooden houses, not an ancient district. The interior is mainly shops, snack stalls, restaurants and viewing terraces.
+
+- It is free to walk through and photograph; you pay only for what you buy inside. Expect dense crowds at night, especially on weekends and holidays.
+
+## Entry and hours
+
+- Opening hours are commonly quoted as 09:00–23:00; entry itself is free.
+
+- At major holiday peaks the site has used free timed-entry reservations via its official WeChat mini-program or the Meituan app. Outside those periods you can normally just walk in — check current notices before setting out.
+
+- The facade lights typically come on around dusk (about 18:00–19:00) and stay lit until roughly 23:00. Switch times vary by season and event, so treat the evening window as approximate.
+
+- Arrive before 23:00 and leave a buffer for the crowd: the last minutes before closing can be shoulder-to-shoulder on the lower floors.
+
+## Where to take the view from
+
+- Qiansimen Bridge (千厮门大桥): walking across gives the classic elevated shot of the whole complex against the river.
+
+- Riverside below Jiangbei Grand Theatre: on the opposite bank, reached from Daxiatang metro area, this is the postcard angle with the bridge and skyline.
+
+- Jialing Riverside (嘉滨路) side paths: close-up facade views along the water on the Hongya Cave side.
+
+- River cruise: Chongqing's night cruises pass the complex and are a good option if your feet are done — see the [Chongqing starter guide](https://chinaarrival.xyz/destinations/chongqing/).
+
+- Inside the complex itself, the best internal viewpoints are the upper terraces looking back toward the bridge, but they are crowded at peak hours.
+
+## Practical tips
+
+- Use the metro to reach the area — the peninsula is hilly and parking is limited; Jiangbeicheng / Daxiatang stations serve the north-bank viewpoint side.
+
+- Elevators exist but queue heavily at night; stairs between floors are narrow and busy.
+
+- Snacks and souvenirs inside are priced for tourists — eating at local hotpot or noodle shops nearby is usually better value; see our [hot pot guide](https://chinaarrival.xyz/guides/chengdu-hotpot/) for the dining format (Chongqing style is the fierier cousin).
+
+- Combine the visit with the riverside walk and the nearby Jiefangbei pedestrian area in one evening rather than treating Hongya Cave as a half-day stop.
+
+Scope note: opening hours, light schedules and reservation requirements change with seasons and events, and different local listings disagree on whether reservations are required right now. Verify the current arrangement on the site's official channels the day before your visit.
+
+## Sources
+
+- [Chongqing Hongya Cave visitor guide (Bendibao)](https://cq.bendibao.com/tour/2017724/77117.shtm) — address, hours, lighting window and reservation channels.
+
+- Related guides: [Chongqing starter guide](https://chinaarrival.xyz/destinations/chongqing/), [Chengdu hot pot](https://chinaarrival.xyz/guides/chengdu-hotpot/), [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+Common questions
+
+## Questions visitors ask
+
+**Is Hongya Cave free to enter?**
+
+Yes. The complex is free and open roughly 9:00 to 23:00; you only pay for the shops, snacks and cafes inside it. During major holiday peaks the site may run free timed-entry reservations through its official mini-program or Meituan, so check before you go.
+
+**When are the lights on?**
+
+The facade lighting usually switches on around dusk, commonly between 18:00 and 19:00, and runs to about 23:00; exact switch-on and switch-off times change, so arrive before 23:00 and confirm the day's schedule locally.
+
+**What is the best photo spot?**
+
+Shoot from across the river rather than from inside: the Qiansimen Bridge deck and the riverside below the Jiangbei Grand Theatre give the classic skyline-and-bridge view. Inside the complex you mostly get close-up shots of the stilted facades.
 
 ## Getting Connected in China: SIM, eSIM and Data | China Arrival Guide
 
@@ -4030,6 +4299,152 @@ No — mobile wallets cover most daily spending once an overseas card is linked.
 **How much should I set aside for a one-week trip?**
 
 A common planning envelope for two mid-range travellers runs from roughly six to ten thousand yuan including accommodation and internal transport, excluding international flights. Hostels and local meals can cut it substantially; comfort hotels and domestic flights push it up.
+
+## Chengdu and Chongqing in 5 Days: Rail, Highlights and Order
+
+URL: https://chinaarrival.xyz/loops/chengdu-chongqing-5d/
+
+# Chengdu and Chongqing in 5 days
+
+Two contrasting cities joined by a one-hour bullet train: pandas and teahouses, then cliffs, bridges and the biggest night skyline in inland China.
+
+Route verified 2026-12-04
+- Editorial itinerary — times are typical, not guaranteed
+
+## The five-day plan
+
+- Day 1 — Chengdu. Arrive, settle near the historic core; Kuanzhai Alley and Jinli Street for the first evening, People's Park teahouse if you land early.
+
+- Day 2 — Chengdu. Morning at the panda base (book ahead — see the [panda guide](https://chinaarrival.xyz/guides/chengdu-panda-base/)), afternoon Dujiangyan or Mount Qingcheng if you want a UNESCO day trip, otherwise museums and food streets.
+
+- Day 3 — Chengdu to Chongqing. Morning high-speed train, about one to one and a half hours. Check in near Jiefangbei, riverside walk late afternoon, hotpot dinner — the [hot pot guide](https://chinaarrival.xyz/guides/chengdu-hotpot/) covers broths and spice grades.
+
+- Day 4 — Chongqing. Peninsula sights — Yangtze cableway, old lanes and a museum — then the [Hongya Cave light show](https://chinaarrival.xyz/guides/chongqing-hongya-cave/) after dusk from the bridge or the opposite bank.
+
+- Day 5 — Chongqing. Ciqikou old town in the morning, depart via Jiangbei airport or continue by rail.
+
+## The rail leg
+
+- The corridor runs frequently through the day; fastest services take roughly one hour, most daytime trains 1–1.5 hours.
+
+- Departures are mainly from Chengdu East (Chengdudong); arrivals include Chongqing North, West and Shapingba. Read your ticket before choosing — Shapingba sits closest to the central peninsula, while Chongqing West is farther out.
+
+- Published second-class fares on the fastest services sit around 150–160 yuan; prices vary by train and booking window.
+
+- Foreign passports need station identity verification the first time you travel by rail in China — do it at a staffed window before your train; see [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+## Order and pacing
+
+- Both orders work. Starting in Chengdu suits visitors flying into Tianfu and out of Chongqing; reversing is just as easy.
+
+- Five days is comfortable rather than rushed: two to three nights in Chengdu, two in Chongqing. If you can stretch to seven, add a Dazu Rock Carvings day trip or Leshan and Mount Emei from Chengdu — see the [Sichuan and Chongqing region hub](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
+
+- Book the panda base and any holiday-week accommodation first; rail tickets matter most around public holidays, per the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: this is an editorial itinerary, not a booking service. Journey times and fares are typical observed ranges, schedules change several times a year, and always confirm current trains on 12306 before setting connections.
+
+## Sources
+
+- [China Railway 12306](https://www.12306.cn/) — official timetables, fares and foreign-passport booking rules.
+
+- Related pages: [Chengdu](https://chinaarrival.xyz/destinations/chengdu/), [Chongqing](https://chinaarrival.xyz/destinations/chongqing/), [Sichuan & Chongqing region hub](https://chinaarrival.xyz/destinations/sichuan-chongqing/), [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+Common questions
+
+## Questions visitors ask
+
+**How long is the train from Chengdu to Chongqing?**
+
+The fastest high-speed services run in about one hour, with most daytime trains between one and one and a half hours. Trains are frequent; the main departure is Chengdu East, arriving at Chongqing North, West or Shapingba depending on the service.
+
+**Is five days enough for Chengdu and Chongqing?**
+
+Yes for the highlights — two to three days in Chengdu including the panda base, then two in Chongqing. Add a third day in either city, or a Dazu Rock Carvings day trip, if you want museums, mountains or a slower pace.
+
+**Which city should I visit first?**
+
+Either order works by rail. Many visitors start in Chengdu because its airport is better connected internationally, finish in Chongqing and fly out of Jiangbei, but the reverse is equally simple.
+
+## Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days
+
+URL: https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/
+
+# The classic Yunnan loop in 7 days
+
+One international arrival, three high-speed rail hops, one mountain road climb — the simplest way to combine the province's four headline stops without backtracking.
+
+Route verified 2026-12-04
+- Editorial itinerary — times are typical, not guaranteed
+
+## The seven-day plan
+
+- Day 1 — Kunming. Arrive, settle near Green Lake or the city centre; gentle riverside walk rather than a big sight. Stay 2 nights.
+
+- Day 2 — Kunming. Stone Forest day trip (about 1.5 hours by road each way), or Dianchi lake and the old streets if you prefer a slow city day.
+
+- Day 3 — Kunming to Dali. High-speed train, roughly 2 hours. Afternoon in the Dali old town; Erhai lake views at sunset. Stay 2 nights.
+
+- Day 4 — Dali. Cycle or e-bike the lake shore, Xizhou old town for lunch, and the Three Pagodas at golden hour.
+
+- Day 5 — Dali to Lijiang. High-speed train, about 2 hours. Old-town lanes, Mu Palace area and a rooftop view over the tiled roofs. Stay 2 nights.
+
+- Day 6 — Lijiang. Jade Dragon Snow Mountain day trip (cable car up, altitude 4,500 m — go slowly), or Baisha and Shuhe villages on a lighter day. Evening bus or private transfer to Shangri-La, roughly 3–4 hours; alternatively leave early on Day 7.
+
+- Day 7 — Shangri-La. Songzanlin Monastery and the old town, then depart — Diqing Shangri-La Airport (DIG) flies to Kunming and other hubs when your schedule is short.
+
+## Getting between the four stops
+
+- Kunming–Dali: frequent high-speed services, typically around 2 hours.
+
+- Dali–Lijiang: high-speed trains take about 2 hours; buses and private transfers are alternatives.
+
+- Lijiang–Shangri-La: no rail link — tourist buses and private cars cover the mountain road in 3–4 hours, depending on weather. The road can close or slow in winter ice and after heavy rain, so build in buffer.
+
+- Flying out: Diqing Shangri-La Airport (DIG) has domestic links including Kunming; compare flight time against the road when days are tight. Kunming Changshui (KMG) remains the long-haul gateway.
+
+- Foreign-passport holders complete station identity verification the first time they travel by rail in China — see [getting around](https://chinaarrival.xyz/guides/getting-around/) before you start.
+
+## Altitude, season and pacing
+
+- Stops climb gradually: Kunming ~1,900 m, Dali ~2,000 m, Lijiang ~2,400 m, Shangri-La ~3,300 m. This ordering is deliberate — most visitors adapt well, but keep the first Shangri-La day light.
+
+- March–May and September–November give the clearest weather; June–August brings rain and occasional road disruption, while winter is dry, cold and good value.
+
+- Avoid scheduling the mountain road late on Day 6 during holiday weeks; crowds and weather both add delay.
+
+## Where to stay
+
+- Kunming: near Green Lake or the metro line for easy arrivals and day trips.
+
+- Dali: inside or beside the old town walls for walking access; guesthouses fill fast at holidays.
+
+- Lijiang: the old town is atmospheric but noisy and hilly — many travellers prefer just outside the gates.
+
+- Shangri-La: the old town and nearby Tibetan villages; rooms with heating matter in winter.
+
+Scope note: this is an editorial itinerary, not a booking service. Rail frequencies and journey times quoted here are typical observed ranges; road times vary with weather and works. Always confirm current schedules and bookings before setting connections.
+
+## Sources
+
+- [China Railway 12306](https://www.12306.cn/) — official timetables and fares for the Kunming–Dali–Lijiang sections.
+
+- Related pages: [the Yunnan region hub](https://chinaarrival.xyz/destinations/yunnan/), [Kunming](https://chinaarrival.xyz/destinations/kunming/), [Dali](https://chinaarrival.xyz/destinations/dali/), [Lijiang](https://chinaarrival.xyz/destinations/lijiang/), [Shangri-La](https://chinaarrival.xyz/destinations/shangri-la/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for the Kunming–Dali–Lijiang–Shangri-La loop?**
+
+Seven days is comfortable with two nights in Kunming, two in Dali, two in Lijiang and one in Shangri-La. Five to six days works if you drop the Stone Forest day trip and one Dali night, but the pace becomes tight.
+
+**Do I need to book trains in advance on this route?**
+
+High-speed trains run frequently on Kunming–Dali–Lijiang, so off-peak travel is usually flexible; around public holidays everything sells out early. Foreign passports must complete identity verification at a station window before the first rail journey — see our getting around guide.
+
+**Is altitude sickness a risk on this loop?**
+
+Yes, at the end of the route: Lijiang sits near 2,400 m and Shangri-La near 3,300 m. Sleep low-to-high, keep the first Shangri-La day light, drink water and avoid alcohol; travellers with heart or lung conditions should consult a doctor beforehand.
 
 ## Methodology, sources and change log | China Arrival Guide
 

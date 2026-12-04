@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 35 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 37 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -21,6 +21,7 @@ This file is the plain-text edition of all 35 pages of https://chinaarrival.xyz,
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
 - [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://chinaarrival.xyz/guides/best-time-to-visit/)
+- [China Festival Calendar: Holidays and Travel | China Arrival Guide](https://chinaarrival.xyz/guides/china-festival-calendar/)
 - [China Visa Application Guide: Types, Documents and Process](https://chinaarrival.xyz/guides/china-visa-application/)
 - [Travelling in China with Children: Practical Planning Notes](https://chinaarrival.xyz/guides/china-with-kids/)
 - [Getting Connected in China: SIM, eSIM and Data | China Arrival Guide](https://chinaarrival.xyz/guides/esim-and-connectivity/)
@@ -29,6 +30,7 @@ This file is the plain-text edition of all 35 pages of https://chinaarrival.xyz,
 - [Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide](https://chinaarrival.xyz/guides/hainan-visa-free/)
 - [Language and Translation in China: Apps & VPN | China Arrival Guide](https://chinaarrival.xyz/guides/language-and-translation/)
 - [Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide](https://chinaarrival.xyz/guides/pay-in-china/)
+- [The Ancient Silk Road in China: Route and Cities | China Arrival Guide](https://chinaarrival.xyz/guides/silk-road/)
 - [Staying Safe in China: Scams and Emergency Numbers](https://chinaarrival.xyz/guides/staying-safe/)
 - [China Departure Tax Refund: Rules and Rates | China Arrival Guide](https://chinaarrival.xyz/guides/tax-refund/)
 - [Tipping and Everyday Etiquette in China | China Arrival Guide](https://chinaarrival.xyz/guides/tipping-and-etiquette/)
@@ -944,7 +946,7 @@ The practical library
 
 The topics that decide whether a China trip runs smoothly. Each guide is built from primary sources and carries a visible verification date.
 
-All guides verified 2026-11-26
+All guides verified 2026-12-03
 
 ## All guides
 
@@ -1003,6 +1005,12 @@ The island's own waiver: 61 countries, entry and exit through Hainan only, how i
 
 Which section to choose, official ticket channels, bus and rail routes, and the tour scams to avoid.
 ](https://chinaarrival.xyz/guides/great-wall/)[
+- Route
+
+### The ancient Silk Road
+
+Xi'an to Kashgar through the Hexi Corridor: which cities to stop at, how many days you need, rail versus flying, and border permits.
+](https://chinaarrival.xyz/guides/silk-road/)[
 - Arrival
 
 ### Arriving at a Chinese airport
@@ -1027,6 +1035,12 @@ Where tipping applies, table manners, chopstick basics and temple courtesy — c
 
 Season by season: weather strengths, summer heat and typhoon exposure, winter budgets, and how holiday weeks hit crowds and prices.
 ](https://chinaarrival.xyz/guides/best-time-to-visit/)[
+- Planning
+
+### China festival calendar
+
+The seven public holidays and the lunar festivals, what closes or fills up during each, and how far ahead to book rail and hotels.
+](https://chinaarrival.xyz/guides/china-festival-calendar/)[
 - Planning
 
 ### Budgeting a China trip
@@ -1068,7 +1082,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, language and translation, tipping and etiquette, and seasonal planning. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -1284,6 +1298,79 @@ If you can, yes. National Day in early October and the Lunar New Year period pro
 **How hot is China in summer, and is it stormy?**
 
 Southern and central cities can be very hot and humid from June to August, while the southeast coast carries typhoon risk mainly from July to September. Summer is nevertheless the prime season for high-altitude regions such as Yunnan and Qinghai and for the far northeast.
+
+## China Festival Calendar: Holidays and Travel | China Arrival Guide
+
+URL: https://chinaarrival.xyz/guides/china-festival-calendar/
+
+# China festival calendar
+
+Seven public holidays shape when China moves, closes and fills up. Here is what each one means for your trip.
+
+Dates verified 2026-12-03
+- Lunar festival dates shift each year
+
+## The holidays that move the country
+
+- New Year's Day (1 January): a short, low-impact break. Most services run normally; little effect on travel logistics.
+
+- Spring Festival (late January or February): the largest annual migration on Earth. Transport fills for roughly five weeks around Lunar New Year, many shops close, and prices rise.
+
+- Qingming Festival (early April): a short tomb-sweeping holiday. Sights and transport get busier on outings; otherwise low impact.
+
+- Labour Day (early May): a multi-day break and one of the three big travel surges, with crowded popular routes and higher accommodation prices.
+
+- Dragon Boat Festival (late May or June): a short break built around the fifth day of the fifth lunar month; dragon boat races and family gatherings.
+
+- Mid-Autumn Festival (September or early October): a family holiday that in some years merges with National Day into one long break.
+
+- National Day (1 October): the Golden Week. The single busiest domestic travel window; book rail and hotels weeks ahead.
+
+## What changes on the ground
+
+- Crowds: major attractions stay open and fill up. Expect queues at headline sites such as the Forbidden City, West Lake and Zhangjiajie.
+
+- Prices: hotels and domestic flights typically peak during National Day and Spring Festival; international airfares to China also rise.
+
+- Closures: independent shops, local restaurants and markets close for several days around Spring Festival; large supermarkets, pharmacies, hospitals and hotel services remain available.
+
+- Transport pressure: high-speed rail sells out fastest; additional temporary services are usually added for the biggest weeks. City metros and taxis run normally.
+
+## Planning rules
+
+- Treat the weeks around National Day (late September to mid-October) and Spring Festival as peak season even when the weather is attractive.
+
+- Book intercity rail four to six weeks ahead for those two peaks; two to three weeks for May Day and the lunar festivals.
+
+- The days immediately before and after a holiday are usually quieter and cheaper — shifting by three or four days often pays off.
+
+- Lunar festival dates (Spring Festival, Dragon Boat, Mid-Autumn) follow the lunar calendar, so the Gregorian date moves each year. Confirm the official schedule before booking.
+
+Scope note: this page describes general patterns and the standing national holiday framework. Exact dates and adjusted working weekends are announced each year by the State Council and can differ from the usual pattern. Check the current year's official notice before finalising travel dates.
+
+## Sources
+
+- Annual holiday arrangements issued by the [State Council / Central People's Government](http://www.gov.cn/) — the authoritative source for dates and adjusted working days.
+
+- Rail capacity and ticketing practice: see our [getting around](https://chinaarrival.xyz/guides/getting-around/) guide.
+
+- Seasonal weather context: see [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
+
+Common questions
+
+## Questions visitors ask
+
+**How many public holidays does China have?**
+
+China has seven national public holidays: New Year's Day, Spring Festival, Qingming, Labour Day, Dragon Boat Festival, Mid-Autumn Festival and National Day. The holiday framework was revised in 2025 to lengthen the Spring Festival and National Day breaks.
+
+**Is China crowded during May Day?**
+
+Yes. It is one of the three big domestic travel surges, along with National Day and Spring Festival. Book rail tickets and hotels ahead, or shift your dates by a few days for calmer travel.
+
+**What closes during Spring Festival?**
+
+Independent shops, restaurants, banks and government offices. Supermarkets, convenience stores, pharmacies, hospitals and major transport infrastructure keep running.
 
 ## China Visa Application Guide: Types, Documents and Process
 
@@ -1886,6 +1973,81 @@ Yes, carry some RMB as backup. ATMs with international network logos dispense ca
 **Can I pay with my home e-wallet?**
 
 Selected Alipay+ partner wallets from other markets can scan mainland Alipay codes directly without downloading anything new. Availability varies by wallet; check the partner list in your wallet app.
+
+## The Ancient Silk Road in China: Route and Cities | China Arrival Guide
+
+URL: https://chinaarrival.xyz/guides/silk-road/
+
+# The ancient Silk Road in China
+
+From Xi'an's old capital walls to Kashgar's Sunday bazaar — a route of deserts, oasis towns and some of the most striking travel in the country.
+
+Route notes verified 2026-12-03
+- Long distances — plan days carefully
+
+## The route in brief
+
+- Xi'an: the traditional starting point — city walls, the Terracotta Army and the Muslim Quarter.
+
+- Tianshui: the Gansu gateway, known for the Maijishan grottoes carved into a cliff face.
+
+- Lanzhou: the Yellow River city and rail hub; a good place to break the journey.
+
+- Zhangye: the Danxia landform mountains with striped red, orange and grey rock layers.
+
+- Jiayuguan: the western end of the Ming Great Wall and the fortress that once guarded the corridor.
+
+- Dunhuang: the Mogao Caves, crescent lake and the gateway to the Taklamakan Desert.
+
+- Turpan: grape valleys, ancient ruined cities and cooler summers despite the desert setting.
+
+- Kashgar: the far-west trading town with the Sunday livestock bazaar and old-city lanes, facing Central Asia.
+
+## How to travel it
+
+- Rail first: high-speed and conventional trains link Xi'an, Lanzhou and Zhangye, then run west through Jiayuguan toward Dunhuang and beyond. Book ahead during holiday weeks.
+
+- Fly the long gaps: direct flights connect Dunhuang, Urumqi and Kashgar and can save several days of travel.
+
+- Time budget: ten to twelve days for Xi'an to Dunhuang; add three to five days to reach Kashgar depending on flights versus trains.
+
+- Season: late spring, early autumn and September–October offer the most comfortable temperatures; summer heat is extreme in Turpan and the desert sections, while winter is cold with fewer services.
+
+## Border areas and permits
+
+- Ordinary tourist destinations along the route do not require special permits.
+
+- Some remote frontier zones do require permits arranged in advance through a travel agency. Confirm before booking any border-area extension.
+
+- Carry your passport at all times in Xinjiang; ID checks at stations, hotels and checkpoints are routine.
+
+Scope note: this page describes a general travel route and practical patterns. Border-zone permits, checkpoint practice and transport schedules change; confirm current conditions with official sources or your tour operator before travelling.
+
+## Sources
+
+- Historical context: Silk Road corridors are listed as UNESCO World Heritage ([UNESCO World Heritage Centre](https://whc.unesco.org/)).
+
+- Transport practice: see our [getting around](https://chinaarrival.xyz/guides/getting-around/) guide.
+
+- Climate context for the best season: [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
+
+- City-level detail: individual destination pages under [Destinations](https://chinaarrival.xyz/destinations/).
+
+Common questions
+
+## Questions visitors ask
+
+**What is the ancient Silk Road?**
+
+A network of overland trade routes linking China with Central Asia, the Middle East and Europe for well over a thousand years. On the Chinese side it ran from the old capital region near Xi'an through the Hexi Corridor and the Tarim Basin toward Central Asia.
+
+**Which cities are on the Silk Road in China?**
+
+The classic chain runs Xi'an, Tianshui, Lanzhou, Zhangye, Jiayuguan and Dunhuang along the Hexi Corridor, then splits around the Taklamakan Desert toward Turpan, Kashgar and the passes into Central Asia.
+
+**Do I need a special permit for the Silk Road?**
+
+Ordinary destinations such as Xi'an, Dunhuang, Turpan and Kashgar city do not. Some remote border areas do require permits arranged in advance — confirm for those specific zones.
 
 ## Staying Safe in China: Scams and Emergency Numbers
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef3f7"/>
+      <stop offset="1" stop-color="#d4e2ea"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fa6b0"/>
+      <stop offset="1" stop-color="#5c7a86"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5d6a52"/>
+      <stop offset="1" stop-color="#3b4a38"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="400" cy="70" r="30" fill="#efe4c2"/>
+  <path d="M0,200 L80,128 L150,186 L240,92 L335,200 L400,138 L500,222 L500,333 L0,333 Z" fill="url(#ridge)" opacity="0.85"/>
+  <path d="M0,262 L75,208 L145,260 L220,196 L305,272 L385,218 L500,288 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1c2b33" letter-spacing="4">SHANGRI-LA</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#3f5864" letter-spacing="2">SONGZANLIN · DUKEZONG · PUDACUO · NAPA LAKE</text>
+</svg>

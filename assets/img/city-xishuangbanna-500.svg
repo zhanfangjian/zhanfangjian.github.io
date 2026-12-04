@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0f4ec"/>
+      <stop offset="1" stop-color="#d7e6cf"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7b9a6b"/>
+      <stop offset="1" stop-color="#4d7347"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33603f"/>
+      <stop offset="1" stop-color="#1f422c"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="120" cy="80" r="32" fill="#f0e3ae"/>
+  <path d="M0,196 L90,120 L160,182 L250,84 L345,196 L410,132 L500,220 L500,333 L0,333 Z" fill="url(#ridge)" opacity="0.85"/>
+  <path d="M0,260 L70,204 L140,256 L215,188 L300,266 L380,212 L500,284 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#17321f" letter-spacing="3">XISHUANGBANNA</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#3c5c44" letter-spacing="2">JINGHONG · MENGLUN GARDEN · WILD ELEPHANT VALLEY</text>
+</svg>

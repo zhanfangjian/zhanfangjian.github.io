@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 46 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 48 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -11,12 +11,14 @@ This file is the plain-text edition of all 46 pages of https://chinaarrival.xyz,
 - [Beijing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/beijing/)
 - [Chengdu Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chengdu/)
 - [Chongqing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chongqing/)
+- [Dali Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/dali/)
 - [Guangxi Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangxi/)
 - [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangzhou/)
 - [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guilin/)
 - [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hangzhou/)
 - [Lijiang Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/lijiang/)
 - [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
+- [Shangri-La Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shangri-la/)
 - [Shenzhen Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shenzhen/)
 - [Sichuan and Chongqing Starter Guide | China Arrival Guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/)
 - [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/suzhou/)
@@ -341,6 +343,18 @@ Canal lanes and timber houses in the old town, with Jade Dragon Snow Mountain ca
 ](https://chinaarrival.xyz/destinations/lijiang/)[
 - Southwest
 
+### Dali
+
+A Bai-culture old town beside Erhai Lake, with cycling to Xizhou and day trips to Shaxi on the plateau road west.
+](https://chinaarrival.xyz/destinations/dali/)[
+- Southwest
+
+### Shangri-La
+
+A Tibetan plateau town of monasteries and whitewashed houses near 3,300 m, reached from Lijiang or by air.
+](https://chinaarrival.xyz/destinations/shangri-la/)[
+- Southwest
+
 ### Sichuan & Chongqing
 
 Chengdu's pandas and hotpot, Leshan's giant Buddha, Mount Emei trails and Chongqing's stacked river city on one five-to-seven-day circuit.
@@ -358,7 +372,7 @@ The Li River karst around Guilin and Yangshuo, countryside cycling, plus Beihai 
 Electronics markets, theme parks and a young skyline beside Hong Kong, with high-speed rail between the two cities.
 ](https://chinaarrival.xyz/destinations/shenzhen/)
 
-## The fourteen at a glance
+## The sixteen at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -396,6 +410,12 @@ Days and arrival notes are summarised from each city page; season notes generali
 | [Lijiang](https://chinaarrival.xyz/destinations/lijiang/) | 2–3 days
 +1 for Baisha/Shuhe | Sanyi International (LJG); HSR from Kunming (~3 h) or Dali (~2 h) | Old Town canals, Jade Dragon Snow Mountain, Black Dragon Pool, Naxi culture | Spring & autumn clearest; summer rain, cold sunny winter | Dali · Shangri-La · Kunming
 
+| [Dali](https://chinaarrival.xyz/destinations/dali/) | 2–3 days
++1 for Shaxi | HSR from Kunming (~2 h); road transfers to Lijiang and Shangri-La | Old town, Erhai Lake cycling, Xizhou and Shaxi, Three Pagodas | Spring & autumn clear; summer rain, mild bright winter | Kunming · Lijiang · Shangri-La
+
+| [Shangri-La](https://chinaarrival.xyz/destinations/shangri-la/) | 2–3 days
++1 slow arrival | Diqing Airport (DIG) domestic flights; mountain road from Lijiang ~3–4 h | Songzanlin Monastery, Dukezong Old Town, Pudacuo National Park, Napa Lake | May–Oct greenest; winter dry, clear and very cold | Lijiang · Dali · Meili Snow Mountain
+
 | [Sichuan & Chongqing](https://chinaarrival.xyz/destinations/sichuan-chongqing/) | 5–7 days
 +2 for Jiuzhaigou | Chengdu Tianfu/Shuangliu, Chongqing Jiangbei; dense HSR between the two cities | Pandas, teahouses, Leshan Giant Buddha, Mount Emei temples, river-city Chongqing | Spring & autumn kindest; summers hot and humid | Chengdu · Chongqing · Yangtze cruise
 
@@ -417,7 +437,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Fourteen starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, Lijiang, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Sixteen starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, Dali, Lijiang, Shangri-La, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -617,6 +637,83 @@ Chongqing is the standard upstream departure for Yangtze River cruises through t
 **Which airport serves Chongqing?**
 
 Chongqing Jiangbei International Airport (CKG), linked to the city by metro and airport bus, with high-speed rail connections to Chengdu, Guiyang and beyond.
+
+## Dali Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/dali/
+
+# Dali: a starter guide
+
+A Bai-culture old town beside a long alpine lake, with enough cycling, cafés and day-trip villages to slow a Yunnan itinerary down.
+
+Guide verified 2026-12-04
+- Old town sits near 2,000 m — easy first stop from Kunming
+
+## What draws people here
+
+- Old town (Dali Gucheng): city walls, gate towers and a main street of marble crafts, tie-dye and cafés; mornings are calmer than evenings.
+
+- Erhai Lake: the long lake west of town; cycling or e-biking the shore road, with Xizhou's old Bai houses and bakeries as the popular stop.
+
+- Xizhou: a former trading village with courtyard architecture, tie-dye workshops and local food stalls, reachable by bike or short drive.
+
+- Shaxi ancient town: a restored horse-caravan stop in the hills, quiet and atmospheric, best as an overnight or full-day trip.
+
+- Three Pagodas: the landmark temple complex just north of the old town, often combined with a first afternoon.
+
+## A realistic two-to-three-day plan
+
+- Day one: arrive from Kunming, settle in, walk the old town and Three Pagodas area.
+
+- Day two: cycle or ride the Erhai shore to Xizhou, with lunch by the water; return for sunset on the city wall.
+
+- Day three (optional): Shaxi by road, then continue toward Lijiang or Shangri-La.
+
+- In transit: Dali is the natural middle stop between Kunming and Lijiang — see the [Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+## Getting there and around
+
+- Rail: high-speed trains from Kunming take about two hours; foreign passports need identity verification first — see [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+- Road: buses and private transfers connect Dali with Lijiang, Shangri-La and the hill towns; allow longer than rail for mountain routes.
+
+- On the lake: bikes and e-bikes rent easily near the old town; boat tours also run, weather permitting.
+
+- Air: Dali has limited air links; most visitors arrive by rail through Kunming.
+
+## Season and budget
+
+- Season: spring and autumn give clear skies over Cangshan; summer is the rainy season with sudden cloud over the lake; winter is mild and bright.
+
+- Money: stays and meals around the old town run below tier-one prices; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Holidays: National Day week crowds the lake road and old-town lanes — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: lakeshore roadwork, boat schedules and scenic-area rules change with season and local management notices; verify each before planning the day.
+
+## Sources
+
+- [Yunnan Provincial People's Government](https://www.yn.gov.cn/) — official regional notices and heritage-area updates.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+- Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days should I spend in Dali?**
+
+Two to three days covers the old town, an Erhai lakeshore cycle to Xizhou and a sunset walk; add a night if you include Shaxi ancient town.
+
+**Is Dali worth visiting on a short Yunnan trip?**
+
+If you want a slower contrast to Lijiang's crowds, yes: the old town is compact, the lake is easy to reach by bike or e-bike, and high-speed rail from Kunming takes roughly two hours.
+
+**How do I get to Dali?**
+
+High-speed trains run from Kunming in about two hours; onward buses and private transfers continue to Lijiang and Shangri-La — see our getting around guide for foreign-passport booking.
 
 ## Guangxi Starter Guide for Foreign Visitors | China Arrival Guide
 
@@ -1021,6 +1118,83 @@ Pudong International (PVG) handles most long-haul flights and connects to the ci
 **Is Shanghai good as a first stop in China?**
 
 For many visitors, yes: it has dense international flight connections, an extensive English-friendly metro, and a mix of historic and modern sights that needs no visa-side explanation. It also works well paired with Beijing, Suzhou or Hangzhou on one trip.
+
+## Shangri-La Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/shangri-la/
+
+# Shangri-La: a starter guide
+
+A Tibetan plateau town of monasteries, whitewashed houses and prayer flags, best used as the quiet high-altitude end of a Yunnan loop.
+
+Guide verified 2026-12-04
+- Sits near 3,300 m — take the first day slowly
+
+## What draws people here
+
+- Dukezong Old Town: stone lanes, whitewashed houses and small chapels rebuilt after the 2014 fire; the square and hilltop temple make an evening walk.
+
+- Songzanlin Monastery: the large Tibetan Buddhist complex just outside town, often called the Little Potala; go early and dress respectfully.
+
+- Pudacuo National Park: lakes, forest boardwalks and meadow trails at altitude, the main full-day outing.
+
+- Napa Lake: seasonal wetland ringed by hills, popular with riders and birdwatchers when water returns in spring and summer.
+
+- Horse caravans and guesthouses: the area's Tibetan culture shows up in homestays and village visits more than in ticketed sights.
+
+## A realistic two-to-three-day plan
+
+- Day one: arrive by road or air, keep the afternoon light and sleep early to adjust to the altitude.
+
+- Day two: Songzanlin Monastery in the morning, then Dukezong old town and the hilltop temple viewpoint before dark.
+
+- Day three (optional): Pudacuo National Park, or a longer horse-trail walk with a local guide.
+
+- In transit: most visitors reach Shangri-La from Lijiang or Dali — see the [Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+## Getting there and around
+
+- Road: buses and private transfers connect Shangri-La with Lijiang in roughly three to four hours; mountain schedules vary with weather.
+
+- Air: Diqing Shangri-La Airport (DIG) has domestic services including Kunming; flight times beat the road when days are short.
+
+- In town: the old town is walkable; taxis and minibuses cover the monastery and park.
+
+- Beyond: Meili Snow Mountain and Deqin lie further on the same route — plan for cold weather and check road notices.
+
+## Season and budget
+
+- Season: May–October brings meadow green and warmer afternoons; winter is dry, clear and very cold at night.
+
+- Money: guesthouses and meals run below tier-one prices; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Holidays: Tibetan festivals and national holidays fill small lodges — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: altitude affects everyone differently, and scenic-area transport plus monastery visiting rules change seasonally; confirm each site's current arrangements through its official channels before planning.
+
+## Sources
+
+- [Yunnan Provincial People's Government](https://www.yn.gov.cn/) — official regional notices, including heritage-site and border-area updates.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
+
+- Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days should I spend in Shangri-La?**
+
+Two nights is enough for the old town, Songzanlin Monastery and one lakeside walk; add a third day for Pudacuo National Park or a longer meadow hike.
+
+**Is altitude sickness a real risk in Shangri-La?**
+
+The town sits near 3,300 metres. Take the first day easy, avoid alcohol and heavy exercise on arrival, and descend if headaches or breathlessness persist; travellers with heart or lung conditions should check with a doctor first.
+
+**How do I get to Shangri-La from Lijiang?**
+
+Tourist buses and private transfers run the mountain road in roughly three to four hours; Diqing Shangri-La Airport also has domestic links including Kunming — see our getting around guide for booking notes.
 
 ## Shenzhen Starter Guide for Foreign Visitors | China Arrival Guide
 

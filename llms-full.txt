@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 54 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 55 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -35,6 +35,7 @@ This file is the plain-text edition of all 54 pages of https://chinaarrival.xyz,
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
 - [Beijing–Shanghai High-Speed Rail Guide | China Arrival Guide](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/)
 - [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://chinaarrival.xyz/guides/best-time-to-visit/)
+- [Chengdu Panda Base Guide: Tickets, Booking and Hours](https://chinaarrival.xyz/guides/chengdu-panda-base/)
 - [China Customs on Arrival: Red vs Green Channel | China Arrival Guide](https://chinaarrival.xyz/guides/china-customs-declaration/)
 - [China Festival Calendar: Holidays and Travel | China Arrival Guide](https://chinaarrival.xyz/guides/china-festival-calendar/)
 - [China Visa Application Guide: Types, Documents and Process](https://chinaarrival.xyz/guides/china-visa-application/)
@@ -583,7 +584,7 @@ Policy notes verified 2026-11-26
 
 ## Why most visitors come
 
-- Giant pandas. The Chengdu Research Base of Giant Panda Breeding is the headline attraction; arrive early in the morning when animals are active, and expect crowds at peak season.
+- Giant pandas. The [Chengdu Research Base of Giant Panda Breeding](https://chinaarrival.xyz/guides/chengdu-panda-base/) is the headline attraction; arrive early in the morning when animals are active, and book ahead — see our panda base guide.
 
 - Old streets and teahouses. Kuanzhai Alley (Wide and Narrow Alleys), Jinli Street and the People's Park teahouse show the slower, tea-drinking side of the city.
 
@@ -2118,6 +2119,12 @@ Rail identity verification and tickets, metro tap-in with foreign cards, taxis, 
 
 Journey times on the flagship corridor, which stations to use in each city, fare ranges and booking with a foreign passport.
 ](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/)[
+- Destinations
+
+### Chengdu Panda Base
+
+Ticket prices, real-name booking up to fourteen days ahead, opening hours and how foreign passports are handled at the gate.
+](https://chinaarrival.xyz/guides/chengdu-panda-base/)[
 - Rules
 
 ### Accommodation registration
@@ -2237,7 +2244,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -2518,6 +2525,77 @@ If you can, yes. National Day in early October and the Lunar New Year period pro
 **How hot is China in summer, and is it stormy?**
 
 Southern and central cities can be very hot and humid from June to August, while the southeast coast carries typhoon risk mainly from July to September. Summer is nevertheless the prime season for high-altitude regions such as Yunnan and Qinghai and for the far northeast.
+
+## Chengdu Panda Base Guide: Tickets, Booking and Hours
+
+URL: https://chinaarrival.xyz/guides/chengdu-panda-base/
+
+# Chengdu Panda Base: a starter guide
+
+The city's headline attraction needs one thing above all — an advance reservation. Everything else is easy once that is done.
+
+Guide verified 2026-12-04
+- Tickets capped near 85,000 a day; book early
+
+## Tickets and booking
+
+- The Chengdu Research Base of Giant Panda Breeding runs full online real-name reservation: every visitor must book before arriving, except travellers aged sixty and over and children under six or under 1.3 m, who may enter without a booking using valid ID.
+
+- Reservations open up to fourteen days ahead; same-day sales close when the day's allocation sells out. Daily capacity is capped at roughly 85,000 visits.
+
+- Ticket prices: 55 yuan full price (ages 18–59), 27 yuan student rate with valid student ID, free for qualifying children and concession groups.
+
+- Book through the base's official WeChat account or mini-program, or the authorised platforms named on its website (Meituan, Ctrip, Douyin and Tongcheng apps). Agents and groups use the website's group channel.
+
+- One person, one ID, one ticket — the name and document used at booking must match what you carry. Do not buy from resellers or pay anyone claiming a "fast entry" service.
+
+## Opening hours
+
+- November to February: morning-ticket entry 08:00–12:00; afternoon-ticket entry 12:00–16:30; clearing begins 17:30.
+
+- March to October: morning-ticket entry 07:30–12:00; afternoon-ticket entry 12:00–17:00; clearing begins 18:00.
+
+- Your ticket names a half-day window; arriving outside it means waiting, and afternoon-ticket holders are told not to arrive early.
+
+## Foreign passports and entry
+
+- A passport is a valid booking document. At the gate, holders of passports, Hong Kong/Macao/Taiwan permits and similar documents usually go through the manual inspection lane rather than the ID-card gates.
+
+- Carry the original passport used at booking — a photo or copy is only used where the gate accepts it for manual checks.
+
+- Mobile payment or card works inside; the reservation itself needs a working Chinese mobile number or an app login during booking.
+
+## Getting there and timing the visit
+
+- The base sits in Chengdu's north-east suburbs. Metro Line 3 reaches the area with a short onward ride, and direct tourist buses run from Chunxi Road and Kuanzhai Alley.
+
+- Go in the morning: pandas are most active early, and the park thins out after midday. Allow three to four hours.
+
+- Visit on a weekday outside school holidays where possible; weekends and public-holiday weeks fill the allocation fastest — see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: prices, opening hours, capacity limits and refund rules change by season and management notice; the base updated its refund terms in August 2026. Re-read the current notices on the official site before booking.
+
+## Sources
+
+- [Chengdu Research Base of Giant Panda Breeding](https://www.panda.org.cn/) — official ticket, booking and opening-hour notices.
+
+- Related guides: [Chengdu starter guide](https://chinaarrival.xyz/destinations/chengdu/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
+
+Common questions
+
+## Questions visitors ask
+
+**How much is admission to the Chengdu Panda Base?**
+
+Full-price tickets are 55 yuan for adults aged 18 to 59; students pay 27 yuan; children under six years old or under 1.3 metres tall enter free without a reservation.
+
+**Do I need to book tickets in advance?**
+
+Yes. Every visitor needs an online real-name reservation, open up to fourteen days ahead; the base caps daily entries at roughly 85,000, and sales stop once the day's tickets sell out.
+
+**Can I book and enter with a foreign passport?**
+
+Yes. The official mini-program and authorised booking platforms accept passports, and you enter with the original document used at booking — normally through the manual lane for non-ID-card holders.
 
 ## China Customs on Arrival: Red vs Green Channel | China Arrival Guide
 

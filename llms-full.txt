@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 41 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 42 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -21,6 +21,7 @@ This file is the plain-text edition of all 41 pages of https://chinaarrival.xyz,
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
+- [Beijing–Shanghai High-Speed Rail Guide | China Arrival Guide](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/)
 - [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://chinaarrival.xyz/guides/best-time-to-visit/)
 - [China Customs on Arrival: Red vs Green Channel | China Arrival Guide](https://chinaarrival.xyz/guides/china-customs-declaration/)
 - [China Festival Calendar: Holidays and Travel | China Arrival Guide](https://chinaarrival.xyz/guides/china-festival-calendar/)
@@ -1063,6 +1064,12 @@ Local SIM at operator halls, travel eSIMs, roaming, device requirements and the 
 
 Rail identity verification and tickets, metro tap-in with foreign cards, taxis, ride-hailing and offline planning.
 ](https://chinaarrival.xyz/guides/getting-around/)[
+- Transport
+
+### Beijing–Shanghai by high-speed rail
+
+Journey times on the flagship corridor, which stations to use in each city, fare ranges and booking with a foreign passport.
+](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/)[
 - Rules
 
 ### Accommodation registration
@@ -1182,7 +1189,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -1333,6 +1340,71 @@ Paper arrival cards have largely been replaced by electronic declaration at many
 **How do I get from the airport to the city?**
 
 Major airports connect by metro or airport express rail, official taxi ranks and ride-hailing apps. Metro is cheapest and immune to traffic; taxis are easiest with luggage late at night. Keep your hotel's Chinese name or booking confirmation handy for the driver.
+
+## Beijing–Shanghai High-Speed Rail Guide | China Arrival Guide
+
+URL: https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/
+
+# Beijing–Shanghai by high-speed rail
+
+The country's busiest bullet corridor in one ride: four and a half to six hours, city-centre to city-centre, no airport friction.
+
+Guide verified 2026-12-04
+- Timetables and fares change — confirm on 12306
+
+## Journey time and trains
+
+- The line runs about 1,300 km between Beijing and Shanghai. Fastest G-trains (标杆车, limited stops) do it in roughly 4.5 hours; typical services with more stops take 5–6 hours.
+
+- Both Fuxing and Hexie trainsets run the corridor; daytime G-trains are frequent — roughly hourly through the morning and afternoon peaks.
+
+- A small number of overnight D-sleeper trains also link the two cities, useful if you want to save a hotel night; they book up early around holidays.
+
+## Stations matter more than usual here
+
+- Standard high-speed service uses Beijing South (Beijingnan) ↔ Shanghai Hongqiao — both are big, metro-connected hubs, and Hongqiao shares its complex with the airport.
+
+- Some trains terminate at Beijing or Shanghai station instead; arriving at the wrong side of either city adds a cross-town metro ride.
+
+- Read the station field on your ticket before choosing: on 12306 the Chinese names are 北京南 / 上海虹桥 etc., and English labels vary.
+
+## Fares
+
+- Second class runs roughly 550–660 yuan depending on the specific train and how far ahead you book; first class about one and a half times second class, business class higher again.
+
+- Children and student discounts follow railway rules; seat selection is by car/row on the ticket, not at the platform.
+
+## Booking as a foreign passport holder
+
+- Buy on 12306 (website or app) after completing foreign-passport identity verification — the same step covered in our [getting around](https://chinaarrival.xyz/guides/getting-around/) guide; overseas cards usually work, with mobile wallets as backup.
+
+- E-tickets are real-name: carry the passport you booked with; platform gates scan it against the reservation.
+
+- Around public holidays the corridor sells out fast — release dates are on the 12306 calendar, and the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/) tells you which weeks to avoid or pre-book.
+
+Scope note: journey times, stopping patterns and fares are quoted as observed ranges, not live data. Schedules are adjusted several times a year; always read the current timetable on 12306 before setting connections.
+
+## Sources
+
+- [China Railway 12306](https://www.12306.cn/) — official timetables, fares and foreign-passport booking rules.
+
+- Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [Beijing](https://chinaarrival.xyz/destinations/beijing/), [Shanghai](https://chinaarrival.xyz/destinations/shanghai/).
+
+Common questions
+
+## Questions visitors ask
+
+**How long does the Beijing–Shanghai high-speed train take?**
+
+The fastest G-trains cover the roughly 1,300-kilometre route in about four and a half hours; most services take between five and six hours depending on stops.
+
+**Which stations should I use?**
+
+Most high-speed trains run between Beijing South (Beijingnan) and Shanghai Hongqiao. Check your ticket carefully: some trains use Beijing or Shanghai stations instead, and a few overnight sleeper trains also run the corridor.
+
+**How much is a second-class ticket?**
+
+Published second-class fares sit roughly between 550 and 660 yuan depending on the train and booking window; first class is about one and a half times that, business class higher still. Prices are set per train, so confirm on 12306.
 
 ## Best Time to Visit China: Seasons & Crowds | China Arrival Guide
 

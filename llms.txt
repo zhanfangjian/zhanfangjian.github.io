@@ -23,6 +23,7 @@
 - [Getting connected](/guides/esim-and-connectivity/): roaming vs travel eSIM vs local SIM, including the mainland-SMS verification-code problem.
 - [Paying in China](/guides/pay-in-china/): mobile wallets as the default, card and cash fallbacks, and where payments still go wrong.
 - [Getting around](/guides/getting-around/): high-speed rail formalities, metro tap-entry, taxis and ride-hailing.
+- [Beijing–Shanghai high-speed rail](/guides/beijing-shanghai-high-speed-rail/): journey times on the flagship corridor, Beijing South vs Shanghai Hongqiao stations, fare ranges and foreign-passport booking.
 - [Language and translation](/guides/language-and-translation/): what to prepare offline and where machine translation fails.
 - [Departure tax refund](/guides/tax-refund/): thresholds, rates, the process and common mistakes, with an indicative calculator.
 - [Tipping and etiquette](/guides/tipping-and-etiquette/): what is expected, what is not, and practical manners.

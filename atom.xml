@@ -8,6 +8,27 @@
   <updated>2026-12-04T00:00:00Z</updated>
   <author><name>China Arrival Guide</name></author>
   <entry>
+    <title>Rail Identity Verification for Foreign Passports in China</title>
+    <id>https://chinaarrival.xyz/rail/id-verification/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/rail/id-verification/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>China rail passport verification explained: online automatic check, manual photo review, station counters and fixes when it fails. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
+    <title>China High-Speed Rail Basics: Trains, Seats and Passports</title>
+    <id>https://chinaarrival.xyz/rail/high-speed-basics/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/rail/high-speed-basics/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>China's high-speed rail primer: G, D and C trains, real-name tickets, foreign-passport verification, station flow, seats and luggage rules. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
+    <title>Buying China Train Tickets: 12306, Payment and Changes</title>
+    <id>https://chinaarrival.xyz/rail/buying-tickets/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/rail/buying-tickets/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>How to buy China train tickets as a foreigner: 12306 app and counters, accepted documents, payments, group limits, refunds and changes. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
     <title>Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days</title>
     <id>https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/"/>
@@ -48,6 +69,13 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/health-declaration/"/>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>China's entry health declaration rules: when you must declare, which symptoms trigger screening and how temporary epidemic notices work. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
+    <title>Getting Around China: Trains, Metro, Taxis | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/guides/getting-around/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/getting-around/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Moving around China: 12306 rail tickets, metro tap-in with international bank cards, taxis and ride-hailing, and offline planning. Last verified 2026-11-26.</summary>
   </entry>
   <entry>
     <title>Chongqing Hongya Cave Guide: Lights, Views and Entry</title>
@@ -344,13 +372,6 @@
     <summary>Visiting the Great Wall near Beijing: which section suits you, tickets, public transport, common scams and how many hours to allow. Last verified 2026-11-26.</summary>
   </entry>
   <entry>
-    <title>Getting Around China: Trains, Metro, Taxis | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/guides/getting-around/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/getting-around/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Moving around China: 12306 rail tickets, metro tap-in with international bank cards, taxis and ride-hailing, and offline planning. Last verified 2026-11-26.</summary>
-  </entry>
-  <entry>
     <title>Getting Connected in China: SIM, eSIM and Data | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/guides/esim-and-connectivity/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/esim-and-connectivity/"/>
@@ -433,26 +454,5 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/"/>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Source-linked guides to China's entry rules and practical travel: visa-free eligibility, payments, connectivity, transport and accommodation, kept current.</summary>
-  </entry>
-  <entry>
-    <title>Rail Identity Verification for Foreign Passports in China</title>
-    <id>https://chinaarrival.xyz/rail/id-verification/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/rail/id-verification/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>China rail passport verification explained: online automatic check, manual photo review, station counters and fixes when it fails. Last verified 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>China High-Speed Rail Basics: Trains, Seats and Passports</title>
-    <id>https://chinaarrival.xyz/rail/high-speed-basics/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/rail/high-speed-basics/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>China's high-speed rail primer: G, D and C trains, real-name tickets, foreign-passport verification, station flow, seats and luggage rules. Last verified 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>Buying China Train Tickets: 12306, Payment and Changes</title>
-    <id>https://chinaarrival.xyz/rail/buying-tickets/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/rail/buying-tickets/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>How to buy China train tickets as a foreigner: 12306 app and counters, accepted documents, payments, group limits, refunds and changes. Last verified 2026-12-04.</summary>
   </entry>
 </feed>

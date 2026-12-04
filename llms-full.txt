@@ -2240,6 +2240,12 @@ G, D and C train types, real-name tickets, foreign-passport verification, statio
 
 12306 app and station counters, accepted documents, overseas cards, group limits, refunds and changes.
 ](https://chinaarrival.xyz/rail/buying-tickets/)[
+- Transport
+
+### Rail identity verification
+
+Passport checks before booking: automatic online verification, manual photo review, station counters and the permanent-resident card.
+](https://chinaarrival.xyz/rail/id-verification/)[
 - Destinations
 
 ### Chengdu Panda Base
@@ -2377,7 +2383,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -4935,7 +4941,7 @@ Guide verified 2026-12-04
 
 - Self-service ticket machines generally read only Chinese resident ID cards, so plan on the app, a hotel concierge, or a staffed counter.
 
-- Verification can take time during peak periods — finish it before your first planned departure rather than at the platform.
+- Verification can take time during peak periods — finish it before your first planned departure rather than at the platform. The step-by-step routes and failure fixes are in our [rail identity verification](https://chinaarrival.xyz/rail/id-verification/) guide.
 
 ## The station flow
 
@@ -4961,7 +4967,7 @@ Scope note: train types, verification procedures and allowance figures reflect w
 
 - [China Railway 12306](https://www.12306.cn/) — official timetables, fares and foreign-passport booking rules.
 
-- Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [Beijing–Shanghai rail](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/), [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
+- Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [Beijing–Shanghai rail](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/), [rail identity verification](https://chinaarrival.xyz/rail/id-verification/), [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
 
 Common questions
 

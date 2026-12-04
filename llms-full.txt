@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 42 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 44 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -11,10 +11,12 @@ This file is the plain-text edition of all 42 pages of https://chinaarrival.xyz,
 - [Beijing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/beijing/)
 - [Chengdu Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chengdu/)
 - [Chongqing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chongqing/)
+- [Guangxi Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangxi/)
 - [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangzhou/)
 - [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guilin/)
 - [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hangzhou/)
 - [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
+- [Sichuan and Chongqing Starter Guide | China Arrival Guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/)
 - [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/suzhou/)
 - [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xian/)
 - [Yunnan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yunnan/)
@@ -328,9 +330,21 @@ Classical gardens, canal lanes and silk heritage at the edge of Shanghai's high-
 ### Yunnan
 
 The Kunming–Dali–Lijiang–Shangri-La plateau loop plus tropical Xishuangbanna; altitude, seasons and border-permit notes included.
-](https://chinaarrival.xyz/destinations/yunnan/)
+](https://chinaarrival.xyz/destinations/yunnan/)[
+- Southwest
 
-## The ten at a glance
+### Sichuan & Chongqing
+
+Chengdu's pandas and hotpot, Leshan's giant Buddha, Mount Emei trails and Chongqing's stacked river city on one five-to-seven-day circuit.
+](https://chinaarrival.xyz/destinations/sichuan-chongqing/)[
+- South
+
+### Guangxi
+
+The Li River karst around Guilin and Yangshuo, countryside cycling, plus Beihai and Weizhou Island on the south coast.
+](https://chinaarrival.xyz/destinations/guangxi/)
+
+## The twelve at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -365,6 +379,12 @@ Days and arrival notes are summarised from each city page; season notes generali
 | [Yunnan](https://chinaarrival.xyz/destinations/yunnan/) | 7–8 days
 +3–4 for Xishuangbanna | Kunming Changshui (KMG); HSR Kunming–Dali–Lijiang, flights onward | Plateau old towns, Tibetan scenery near Shangri-La (~3,300 m), tropical Xishuangbanna | Mar–May & Sep–Nov clearest; Jun–Aug rain | Via Kunming from Beijing, Shanghai, Guangzhou
 
+| [Sichuan & Chongqing](https://chinaarrival.xyz/destinations/sichuan-chongqing/) | 5–7 days
++2 for Jiuzhaigou | Chengdu Tianfu/Shuangliu, Chongqing Jiangbei; dense HSR between the two cities | Pandas, teahouses, Leshan Giant Buddha, Mount Emei temples, river-city Chongqing | Spring & autumn kindest; summers hot and humid | Chengdu · Chongqing · Yangtze cruise
+
+| [Guangxi](https://chinaarrival.xyz/destinations/guangxi/) | 5–7 days
++2–3 for Beihai coast | Guilin Liangjiang (KWL); Nanning (NNG) for the southern coast; HSR from Guangzhou or Chongqing | Li River karst, Yangshuo countryside, Longsheng terraces, Beihai and Weizhou Island | Apr–Oct warm and lush; Nov–Mar milder and cheaper | Via Guilin from Guangzhou, Shenzhen or Chongqing
+
 * Hong Kong and Macao are special administrative regions with their own entry documents — check the rules for your passport separately.
 
 ## Before you pick a city
@@ -377,7 +397,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Ten starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin and Yangshuo, Chongqing, Suzhou and the Yunnan region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Twelve starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin and Yangshuo, Chongqing, Suzhou, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -573,6 +593,75 @@ Chongqing is the standard upstream departure for Yangtze River cruises through t
 **Which airport serves Chongqing?**
 
 Chongqing Jiangbei International Airport (CKG), linked to the city by metro and airport bus, with high-speed rail connections to Chengdu, Guiyang and beyond.
+
+## Guangxi Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/guangxi/
+
+# Guangxi: a starter guide
+
+Towering karst along the Li River, cycling through Yangshuo's farmland, and a quieter south-coast fringe of beaches and volcanic island scenery.
+
+Guide verified 2026-12-04
+- Cruise and island schedules vary by season — confirm current operations
+
+## A classic five-to-seven-day shape
+
+- Guilin (2 nights): the gateway city for the Li River, with caves, lakes and old streets; most visitors arrive by air or high-speed rail from Guangzhou, Shenzhen or Chongqing.
+
+- Li River (1 day): the scheduled cruise from Guilin down to Yangshuo is the signature view of the karst peaks; smaller rafts and shore walks cover shorter sections.
+
+- Yangshuo (2–3 nights): countryside cycling, farm cooking classes, cormorant fishing and evening shows; the town is compact and visitor-ready.
+
+- Longsheng rice terraces (optional day or overnight from Guilin): terraced hillsides best in late spring and early autumn; it adds a half-day transfer each way.
+
+- Beihai & Weizhou Island (+2–3 days, separate trip south): a port city and the volcanic island offshore, reached by train or flight from Nanning or Guangzhou.
+
+## Getting there and around
+
+- Arrive: Guilin Liangjiang (KWL) has direct links to major Chinese cities, with high-speed rail the usual approach; Nanning (NNG) serves the southern coastal side.
+
+- Rail: high-speed services connect Guilin with Guangzhou, Shenzhen, Chongqing and beyond; see our [getting around](https://chinaarrival.xyz/guides/getting-around/) guide for foreign-passport ticketing.
+
+- On the river: book cruises through official channels or your hotel; independent boat operators vary in safety standards.
+
+- Coast transfers: Weizhou Island requires a ferry from Beihai; check sailing times and weather-based cancellations in advance.
+
+## Season, food and budget
+
+- Season: April–October brings warm water and lush scenery but also heat and rain; November–March is milder, cheaper and clearer for cycling.
+
+- Food: Guilin rice noodles start the day cheaply, while Yangshuo's beer fish and riverside bar street cater to visitors; Beihai adds seafood and Vietnamese-influenced dishes.
+
+- Money: daily costs run below the big coastal cities; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide for indicative ranges.
+
+- Holidays: National Day week packs the river boats and Yangshuo lanes — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: this page covers the mainstream Guilin–Yangshuo circuit and the Beihai coast. Cruise lengths, terrace viewing windows and ferry sailings change by season and operator; verify each before fixing connections.
+
+## Sources
+
+- [Guangxi Zhuang Autonomous Region People's Government](https://www.gxzf.gov.cn/) — official regional notices and tourism announcements.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
+
+- City-level detail lives on the [Guilin & Yangshuo](https://chinaarrival.xyz/destinations/guilin/) page.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Guangxi?**
+
+Five to seven days covers Guilin, Yangshuo and the Li River; add two to three for Beihai and Weizhou Island on the coast.
+
+**When is the best time to visit Guangxi?**
+
+Spring and autumn give the clearest weather and the best river conditions; summer is hot, humid and prone to heavy rain, while winters are mild and good value.
+
+**Is the Li River cruise worth doing?**
+
+The scheduled Guilin-to-Yangshuo cruise is the classic way to see the karst scenery; it runs through the year but water levels vary, so confirm current operations before booking.
 
 ## Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide
 
@@ -825,6 +914,77 @@ Pudong International (PVG) handles most long-haul flights and connects to the ci
 **Is Shanghai good as a first stop in China?**
 
 For many visitors, yes: it has dense international flight connections, an extensive English-friendly metro, and a mix of historic and modern sights that needs no visa-side explanation. It also works well paired with Beijing, Suzhou or Hangzhou on one trip.
+
+## Sichuan and Chongqing Starter Guide | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/sichuan-chongqing/
+
+# Sichuan and Chongqing: a starter guide
+
+Pandas and teahouses in Chengdu, a giant carved Buddha at Leshan, temple trails on Mount Emei, then the steep river metropolis of Chongqing.
+
+Guide verified 2026-12-04
+- Attraction opening status changes — confirm each site officially
+
+## A classic five-to-seven-day shape
+
+- Chengdu (2–3 nights): the panda base outside town, old teahouses, hotpot and easy street life; most international flights land here.
+
+- Leshan (day trip from Chengdu): the 71-metre Giant Buddha carved into the cliff where rivers meet; reachable by high-speed rail in about an hour.
+
+- Mount Emei (1–2 nights): one of China's four sacred Buddhist mountains, with temple stays and a summit above the clouds; buses connect from both cities.
+
+- Chongqing (2 nights): cliffside streets, a skyline stacked along the Yangtze and Jialing, hotpot and the start point for Yangtze cruises; high-speed rail from Chengdu takes roughly one to one and a half hours.
+
+- Jiuzhaigou (optional +2 days): the famous valley park reopens in phases after the 2017 earthquake — check its current status before building it into the plan.
+
+## Getting there and around
+
+- Arrive: Chengdu Tianfu (TFU) and Shuangliu (CTU) serve international and dense domestic routes; Chongqing Jiangbei (CKG) is the alternative gateway.
+
+- Rail: Chengdu–Leshan, Chengdu–Emei and Chengdu–Chongqing all run frequent high-speed services; see our [getting around](https://chinaarrival.xyz/guides/getting-around/) guide for foreign-passport ticketing steps.
+
+- Between sights: long-distance buses and tourist shuttles cover Emei's mountain stops and valley entrances; book park transport through official mini-programs where offered.
+
+- Yangtze cruise: if continuing downriver, ships depart from Chongqing's Chaotianmen docks.
+
+## Season, food and budget
+
+- Season: March–May and September–November are kindest; summers are hot and humid, especially Chongqing, while winters are damp and cool in the basin.
+
+- Food: Chengdu's hotpot and Sichuan pepper cuisine define the region; Chongqing has its own fierier style — both are easy to enjoy at visitor-standard restaurants.
+
+- Money: costs sit below tier-one coastal cities; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide for indicative daily ranges.
+
+- Holidays: Spring Festival and National Day week crowd the panda base and Chongqing's viewpoints — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: this page covers the mainstream Chengdu–Leshan–Emei–Chongqing circuit. Scenic areas adjust opening status, capacity and ticket rules frequently; verify each site's current arrangements through its official channels before travelling.
+
+## Sources
+
+- [Sichuan Provincial People's Government](https://www.sc.gov.cn/) — official regional notices and scenic-area announcements.
+
+- [Chongqing Municipal People's Government](https://www.cq.gov.cn/) — municipal notices, including cruise and transport updates.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [high-speed rail](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/) and [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
+
+- City-level detail lives on the [Chengdu](https://chinaarrival.xyz/destinations/chengdu/) and [Chongqing](https://chinaarrival.xyz/destinations/chongqing/) pages.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Sichuan and Chongqing?**
+
+Five to seven days covers Chengdu, Leshan or Mount Emei and Chongqing at a relaxed pace; add two days for Jiuzhaigou if it is open when you travel.
+
+**Do I need to book panda base tickets in advance?**
+
+Yes. The Chengdu Research Base of Giant Panda Breeding is one of the city's busiest sights and entry is capped; buy through official channels ahead of your date, and arrive early for the most active pandas.
+
+**Is Chongqing easy to combine with Chengdu?**
+
+Very. High-speed trains connect them in roughly one to one and a half hours, so most visitors treat them as one trip; our getting around guide covers foreign-passport rail booking.
 
 ## Suzhou Starter Guide for Foreign Visitors | China Arrival Guide
 

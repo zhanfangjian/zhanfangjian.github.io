@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef3f8"/>
+      <stop offset="1" stop-color="#d6e2ec"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fa9ba"/>
+      <stop offset="1" stop-color="#5d7c90"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a6f85"/>
+      <stop offset="1" stop-color="#315264"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="398" cy="84" r="30" fill="#f3e4bb"/>
+  <path d="M40,333 L40,200 L64,200 L64,150 L88,150 L88,210 L118,210 L118,120 L142,120 L142,190 L176,190 L176,96 L204,96 L204,200 L236,200 L236,160 L268,160 L268,220 L300,220 L300,130 L326,130 L326,200 L360,200 L360,170 L392,170 L392,230 L430,230 L430,190 L470,190 L470,333 Z" fill="url(#tower)" opacity="0.9"/>
+  <path d="M0,300 L90,268 L180,300 L280,264 L380,302 L500,276 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1b2a36" letter-spacing="4">SHENZHEN</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#46606f" letter-spacing="2">HUAQIANGBEI · OCT · DAPENG · SHEKOU</text>
+</svg>

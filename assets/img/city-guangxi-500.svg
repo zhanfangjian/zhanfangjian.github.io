@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef6ef"/>
+      <stop offset="1" stop-color="#d3e8da"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ba894"/>
+      <stop offset="1" stop-color="#4f8570"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f7a68"/>
+      <stop offset="1" stop-color="#275245"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="120" cy="80" r="30" fill="#f6ecd2"/>
+  <path d="M0,214 L70,140 L120,196 L190,96 L260,190 L330,120 L410,206 L470,156 L500,190 L500,333 L0,333 Z" fill="url(#ridge)" opacity="0.85"/>
+  <path d="M0,268 L80,214 L160,268 L240,204 L330,278 L410,222 L500,292 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#16281f" letter-spacing="4">GUANGXI</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#3c5a4c" letter-spacing="2">GUILIN · YANGSHUO · BEIHAI · WEIZHOU</text>
+</svg>

@@ -26,6 +26,8 @@
 - [High-speed rail basics](/rail/high-speed-basics/): G, D and C trains, real-name tickets, foreign-passport verification, station flow, seats and luggage rules.
 - [Buying train tickets](/rail/buying-tickets/): 12306 app and counters, accepted documents, payment methods, group limits, refunds and changes.
 - [Rail identity verification](/rail/id-verification/): automatic online passport check, manual photo review, station-counter fallback and the permanent-resident card.
+- [Train luggage rules](/rail/luggage-rules/): 20 kg adult allowance, the 130 cm EMU item limit, power-bank and spray caps, and station consignment for oversize bags.
+- [China sleeper trains](/rail/sleeper/): hard versus soft sleeper, upper/middle/lower berths, deluxe compartments and the Z/T/K and overnight D/G services that carry them.
 - [Beijing–Shanghai high-speed rail](/guides/beijing-shanghai-high-speed-rail/): journey times on the flagship corridor, Beijing South vs Shanghai Hongqiao stations, fare ranges and foreign-passport booking.
 - [Chengdu Panda Base](/guides/chengdu-panda-base/): ticket prices, real-name reservation up to fourteen days ahead, opening hours and foreign-passport entry at the gate.
 - [Chengdu hot pot](/guides/chengdu-hotpot/): beef-tallow broths, spice grades, a half-and-half pot for mixed groups, classic offal plates, dipping sauce and per-person costs.

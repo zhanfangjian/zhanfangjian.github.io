@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 64 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 65 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -66,6 +66,7 @@ This file is the plain-text edition of all 64 pages of https://chinaarrival.xyz,
 - [Buying China Train Tickets: 12306, Payment and Changes](https://chinaarrival.xyz/rail/buying-tickets/)
 - [China High-Speed Rail Basics: Trains, Seats and Passports](https://chinaarrival.xyz/rail/high-speed-basics/)
 - [Rail Identity Verification for Foreign Passports in China](https://chinaarrival.xyz/rail/id-verification/)
+- [China Train Luggage Rules: Weight, Size and Forbidden Items](https://chinaarrival.xyz/rail/luggage-rules/)
 - [Search | China Arrival Guide](https://chinaarrival.xyz/search/)
 - [China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide](https://chinaarrival.xyz/tools/currency-converter/)
 - [China Packing Checklist: Documents and Apps | China Arrival Guide](https://chinaarrival.xyz/tools/packing-checklist/)
@@ -2246,6 +2247,12 @@ G, D and C train types, real-name tickets, foreign-passport verification, statio
 
 Passport checks before booking: automatic online verification, manual photo review, station counters and the permanent-resident card.
 ](https://chinaarrival.xyz/rail/id-verification/)[
+- Transport
+
+### Train luggage rules
+
+Free allowances, the 130 cm high-speed size limit, power banks, sprays, alcohol caps and consignment for oversize bags.
+](https://chinaarrival.xyz/rail/luggage-rules/)[
 - Destinations
 
 ### Chengdu Panda Base
@@ -2383,7 +2390,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -4955,7 +4962,7 @@ Guide verified 2026-12-04
 
 - Seat classes run second, first and business; second class has five seats across and generous legroom, power sockets are common, and dining cars or trolley service operate on long runs.
 
-- Luggage allowances and size limits are published per passenger type; large suitcases go in the racks at the carriage ends. Oversize or overweight items may need to be consigned — check posted notices and 12306 before packing unusual gear.
+- Luggage allowances and size limits are published per passenger type; large suitcases go in the racks at the carriage ends. Oversize or overweight items may need to be consigned — check posted notices, 12306, or our [train luggage rules](https://chinaarrival.xyz/rail/luggage-rules/) before packing unusual gear.
 
 - Wi-Fi availability varies by trainset; download offline maps and tickets screenshots regardless.
 
@@ -4967,7 +4974,7 @@ Scope note: train types, verification procedures and allowance figures reflect w
 
 - [China Railway 12306](https://www.12306.cn/) — official timetables, fares and foreign-passport booking rules.
 
-- Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [Beijing–Shanghai rail](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/), [rail identity verification](https://chinaarrival.xyz/rail/id-verification/), [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
+- Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [Beijing–Shanghai rail](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/), [rail identity verification](https://chinaarrival.xyz/rail/id-verification/), [luggage rules](https://chinaarrival.xyz/rail/luggage-rules/), [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
 
 Common questions
 
@@ -5055,6 +5062,83 @@ The most common causes are a name that does not match the passport exactly, an e
 **Does the Foreign Permanent Resident ID Card work instead?**
 
 Yes. The card is designed for the same online and self-service flow as a Chinese resident ID: register and book online, then pass station gates with the card itself — no manual lane needed.
+
+## China Train Luggage Rules: Weight, Size and Forbidden Items
+
+URL: https://chinaarrival.xyz/rail/luggage-rules/
+
+# Luggage rules that actually apply at the gate
+
+Two numbers decide whether your bag goes on board: total weight and the sum of its three sides. Here is how to stay inside both.
+
+Guide verified 2026-12-04
+- Weigh the bag, then measure it — labels lie
+
+## The two limits
+
+- Weight: adults (all passengers other than children and diplomatic passport holders) may carry 20 kg free; children 10 kg; diplomatic passport holders 35 kg. Anything above this is treated as excess and normally needs to be consigned.
+
+- Size: each item's length, width and height added together must stay within 160 cm on ordinary trains, with rod-like items up to 200 cm. On EMU (high-speed) trains the limit is tighter: every item must be 130 cm or less, and no single item may exceed 20 kg.
+
+- Mobility aids: folding wheelchairs used by passengers with reduced mobility, and folding strollers used by accompanying infants, travel free and do not count toward the allowance.
+
+## What the size rule means in practice
+
+- A typical 20-inch cabin case (roughly 55 × 40 × 20 cm) is close to the 130 cm line once wheels and handles are included — measure the bag as it will travel.
+
+- On high-speed trains, large suitcases go in the racks at the ends of carriages; do not block doors, corridors or the vestibule. A bag you cannot lift into an overhead rack belongs in the end-of-carriage space.
+
+- Carry valuables, documents, medication and chargers with you; the racks are unsupervised when you leave your seat.
+
+## Batteries, sprays and alcohol
+
+- Power banks are allowed in carry-on luggage if each unit's rated energy is 100 Wh or less and the label is legible. Swollen, damaged or unlabelled units are refused. They must never go in checked baggage.
+
+- Self-pressurised containers — sunscreen, hairspray, mousse, insect repellent — are limited to one container of 150 ml or less per type, with the combined total under 600 ml. The printed capacity decides, not the amount left inside.
+
+- Perfume, floral water and similar flammable daily products (non-pressurised) are capped at 100 ml per container, one per type.
+
+- Alcohol drinks: sealed, labelled bottles with an alcohol content between 24% and 70% may be carried up to 3,000 ml in total. Above 70%, or loose/bulk alcohol, is not permitted.
+
+- Explosives, flammables, corrosives, controlled knives and tools, and vehicle or e-bike batteries are banned outright; the full prohibited, restricted and consignable list is the national railway catalogue issued by the National Railway Administration and the Ministry of Public Security, effective 1 July 2022.
+
+## Oversize, overweight and consignment
+
+- If a bag breaks either limit, the usual answer is the station's luggage consignment service (often branded as railway express/parcel): hand it over before security, collect it at the destination station later the same day.
+
+- Consignment adds time on both ends — plan around it, and keep a small carry-on with documents, medication and a change of clothes.
+
+- Not every service offers it: cross-border high-speed trains, for example, state that they do not handle checked luggage, so carry everything yourself on those routes.
+
+- Where a bag is refused at security, stations generally offer temporary storage or a mail-back option; ask staff rather than abandoning belongings in the open.
+
+Scope note: allowances and item limits come from 12306's published passenger luggage notice and the national prohibited/restricted goods catalogue effective 1 July 2022. Enforcement can vary by station and by season — check the current notice on 12306 and ask at the counter before packing unusual gear.
+
+## Sources
+
+- [China Railway 12306 — passenger carry-on luggage notice](https://kyfw.12306.cn/otn/gonggao/luggage.html) (weight, dimensions and item limits).
+
+- [gov.cn — new prohibited and restricted carry-on and consignment catalogue](https://app.www.gov.cn/govdata/gov/202206/28/486590/article.html) (effective 1 July 2022).
+
+- [China Railway 12306 — cross-border high-speed train carry-on rules](https://kyfw.12306.cn/otn/gonggao/gsgxdp.html) (no checked luggage on those services).
+
+- Related guides: [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/), [rail identity verification](https://chinaarrival.xyz/rail/id-verification/), [packing checklist](https://chinaarrival.xyz/tools/packing-checklist/).
+
+Common questions
+
+## Questions visitors ask
+
+**How much luggage can I take on a Chinese high-speed train?**
+
+Each adult may carry up to 20 kilograms free of charge and each child 10 kilograms. On an EMU (high-speed) train every single item must measure no more than 130 centimetres in combined length, width and height; the general rail limit is 160 centimetres, long rod-like items 200 centimetres, and no single item may weigh more than 20 kilograms.
+
+**Can I bring a power bank or sunscreen spray on board?**
+
+Yes, within limits. A power bank must show clear rated-energy labelling of 100 watt-hours or less and goes in carry-on only. Self-pressurised sprays such as sunscreen, hairspray or insect repellent are limited to one container of 150 millilitres or less per type, with the total under 600 millilitres.
+
+**What happens if my suitcase is overweight or oversized?**
+
+You will usually be asked to consign the excess through the station's luggage service before boarding rather than carrying it into the carriage. Allow extra time at the station, keep essentials in a small bag, and note that some cross-border services do not offer checked luggage at all.
 
 ## Search | China Arrival Guide
 

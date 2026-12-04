@@ -50,6 +50,13 @@
     <summary>China airport rail links: same-hub high-speed stations, airport expresses and maglev, with journey times for Beijing, Shanghai and Chengdu. Last verified 2026-12-04.</summary>
   </entry>
   <entry>
+    <title>e-CNY in China: Digital Yuan for Foreign Visitors</title>
+    <id>https://chinaarrival.xyz/pay/ecny/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/pay/ecny/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Using e-CNY in China: opening a wallet with an overseas number, topping up with Visa or Mastercard, and where the digital yuan works. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
     <title>Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days</title>
     <id>https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/"/>
@@ -76,6 +83,13 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/silk-road/"/>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>The Chinese Silk Road from Xi'an to Kashgar: cities along the Hexi Corridor, days needed, rail versus flying and permits. Last verified 2026-12-03.</summary>
+  </entry>
+  <entry>
+    <title>Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/guides/pay-in-china/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/pay-in-china/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>How foreign visitors pay in China: linking overseas cards to Alipay and WeChat Pay, card terminals, cash limits and e-CNY. Last verified 2026-11-26.</summary>
   </entry>
   <entry>
     <title>China Hotels for Foreign Guests: What to Check | China Arrival Guide</title>
@@ -386,13 +400,6 @@
     <summary>Practical safety notes for China: common tourist scams and how to defuse them, emergency phone numbers, document habits, and consular help.</summary>
   </entry>
   <entry>
-    <title>Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/guides/pay-in-china/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/pay-in-china/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>How foreign visitors pay in China: linking overseas cards to Alipay and WeChat Pay, card terminals, cash limits and e-CNY. Last verified 2026-11-26.</summary>
-  </entry>
-  <entry>
     <title>Language and Translation in China: Apps &amp; VPN | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/guides/language-and-translation/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/language-and-translation/"/>
@@ -491,10 +498,10 @@
     <summary>Source-linked guides to China's entry rules and practical travel: visa-free eligibility, payments, connectivity, transport and accommodation, kept current.</summary>
   </entry>
   <entry>
-    <title>e-CNY in China: Digital Yuan for Foreign Visitors</title>
-    <id>https://chinaarrival.xyz/pay/ecny/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/pay/ecny/"/>
+    <title>Extending Your China Tourist Visa or Stay: Rules and Options</title>
+    <id>https://chinaarrival.xyz/faq/visa-extension/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/faq/visa-extension/"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Using e-CNY in China: opening a wallet with an overseas number, topping up with Visa or Mastercard, and where the digital yuan works. Last verified 2026-12-04.</summary>
+    <summary>China visa extension and overstay rules: applying before expiry, required documents, overstay fines and alternatives such as transit entry. Last verified 2026-12-04.</summary>
   </entry>
 </feed>

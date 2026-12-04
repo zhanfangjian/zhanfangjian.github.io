@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 70 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 71 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -33,6 +33,7 @@ This file is the plain-text edition of all 70 pages of https://chinaarrival.xyz,
 - [Yunnan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yunnan/)
 - [China Metro Cards and Foreign Bank Cards at the Gate](https://chinaarrival.xyz/faq/metro-cards/)
 - [Using Didi and Taxis in China as a Foreign Visitor](https://chinaarrival.xyz/faq/taxi-didi/)
+- [Extending Your China Tourist Visa or Stay: Rules and Options](https://chinaarrival.xyz/faq/visa-extension/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
@@ -2335,6 +2336,85 @@ The English DiDi service accepts Alipay, WeChat and international credit cards; 
 
 Use the in-app real-time message translation to chat with the driver in English and Chinese, and pin your destination inside the app so the route is clear. For street taxis show the address written in Chinese or a map screenshot. Keep the trip details and receipt, and contact the platform's 24-hour in-app English support if anything is wrong.
 
+## Extending Your China Tourist Visa or Stay: Rules and Options
+
+URL: https://chinaarrival.xyz/faq/visa-extension/
+
+# Need more time in China?
+
+Extensions exist but are discretionary, deadlines are strict, and overstaying is expensive. Here is how to stay legal, and what to do instead.
+
+Guide verified 2026-12-04
+- Apply seven days before expiry
+
+## Three dates that decide everything
+
+- Entry validity ("enter before") is the window in which you may enter; unused entries remain usable until the validity expires.
+
+- Entries count how many times you may enter within that window; single-entry visas die as soon as you leave.
+
+- Duration of each stay is counted from the day after entry. Overstay starts the first day beyond it — not when someone notices.
+
+## Extending a visa or stay from inside China
+
+- Apply at least seven days before your permitted stay expires, at the exit-entry administration of the county-level public security bureau where you are staying, and state the reason for the extension.
+
+- Bring your passport or travel document, a completed application form, a compliant photo and evidence supporting your reason (for example ongoing travel plans or medical treatment). The exact checklist is published by local exit-entry offices.
+
+- If accepted, you get a receipt valid for up to seven days; while your passport is held for processing you may legally stay in China on that receipt.
+
+- Approval is discretionary: the rules say the extension is granted when the reason is reasonable and sufficient, and refused applicants must leave on time. Missing documents or prior violations can sink an application.
+
+- If you entered visa-free and need to stay beyond the waiver period, the separate route is a stay permit (停留证件) applied for in person at the exit-entry office, with proof tied to your reason; certain categories are capped, for example 30 days for seamen leaving port cities.
+
+## What overstay costs
+
+- Staying beyond the permitted period — or moving outside a restricted area — is treated as illegal residence.
+
+- Penalties escalate from a warning to a fine of up to 500 yuan per day, capped at 10,000 yuan, or five to fifteen days' detention in serious cases; deportation with a one-to-five-year entry ban is also possible.
+
+- Fines follow the statute, but local discretion applies — check the enforcement guidance published by the public security authorities, and never treat a small delay as harmless.
+
+## Alternatives worth considering first
+
+- If your nationality qualifies, [240-hour visa-free transit](https://chinaarrival.xyz/guides/transit-visa/) or [Hainan's waiver](https://chinaarrival.xyz/guides/hainan-visa-free/) can be easier than extending — see our [visa checker](https://chinaarrival.xyz/tools/visa-checker/) for your country list.
+
+- Leaving and re-entering starts a new stay only if you hold a fresh visa or qualify again under a waiver; it does not lengthen the old one.
+
+- For frequent or long trips, request a multiple-entry visa when you next apply outside China rather than relying on extensions at the border of expiry.
+
+Scope note: timelines and penalties here come from the national Exit-Entry Administration Law, its implementation regulations and National Immigration Administration service guides. Local offices set their own document lists and fees, so confirm with the office that will receive your application.
+
+## Sources
+
+- [Exit-Entry Administration Law of the PRC — full text](http://www.npc.gov.cn/zgrdw/huiyi/cwh/1127/2012-07/01/content_1728582_11.htm) (seven-day rule for extensions, residence-permit timing, Article 78 penalties).
+
+- [National Immigration Administration — stay permit service guide](https://s.nia.gov.cn/mps/mbbszy/wgrcrj/201903/t20190316_1016.html) (who needs a stay permit, documents, caps for specific categories).
+
+- [Shanghai Municipal Government — implementation regulations excerpt](https://www.shanghai.gov.cn/grtlzjgjj/20240922/934c8a6897a545948ada37a5ab6a91df.html) (receipt valid up to seven days, legal stay while the passport is held).
+
+- [Chinese embassy — key visa concepts explained](https://fj.china-embassy.gov.cn/chn/lsfw/qz/202306/t20230608_11093156.htm) (entry validity versus duration of stay).
+
+- [Jinzhou Public Security Bureau — approval basis for visa extension](http://gaj.jz.gov.cn/bzsgaj/info/1107/3736.htm) (legal wording for the seven-day advance rule).
+
+- Related guides: [240-hour transit](https://chinaarrival.xyz/guides/transit-visa/), [Hainan visa-free](https://chinaarrival.xyz/guides/hainan-visa-free/), [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
+
+Common questions
+
+## Questions visitors ask
+
+**Can I extend my tourist visa from inside China?**
+
+Yes, in principle. Apply at least seven days before your permitted stay expires, at the exit-entry administration of the county-level public security bureau where you are staying, with your passport, application form, photo and supporting evidence for the reason. Approval depends on whether the reason is considered sufficient; if it is refused you must leave when the current stay ends.
+
+**What happens if I overstay my visa or permit?**
+
+Staying past the permitted date counts as illegal residence. Penalties run from a warning to a fine of up to 500 yuan per day capped at 10,000 yuan, or five to fifteen days of detention in serious cases, and deportation with an entry ban of one to five years is also possible. It is far safer to regularise your stay before the deadline than to deal with the consequences afterwards.
+
+**Can I simply leave and re-enter to reset my stay?**
+
+Leaving ends the current stay. Re-entry requires a valid visa or fresh eligibility under a visa-free or transit scheme, and repeated border runs invite extra scrutiny. If you expect to need longer or repeated stays, ask for a multiple-entry visa when you next apply outside China.
+
 ## Guides for Foreign Visitors to China | China Arrival Guide
 
 URL: https://chinaarrival.xyz/guides/
@@ -2440,6 +2520,12 @@ Booking DiDi in English with an overseas number, paying by wallet or overseas ca
 
 Opening a wallet with an overseas number, topping up with Visa or Mastercard, and where the digital yuan is accepted.
 ](https://chinaarrival.xyz/pay/ecny/)[
+- Entry rules
+
+### Visa extension and overstay
+
+Applying to extend your stay at least seven days before expiry, overstay fines and alternatives such as transit entry.
+](https://chinaarrival.xyz/faq/visa-extension/)[
 - Destinations
 
 ### Chengdu Panda Base
@@ -2577,7 +2663,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, e-CNY digital yuan wallets, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, e-CNY digital yuan wallets, visa extension and overstay rules, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -4337,6 +4423,8 @@ Some nationalities appear on both lists. Use the [visa checker](https://chinaarr
 - Keep the route inside the permitted provinces. The 24-province scope is broad, but not identical to nationwide travel.
 
 - Carry proof of funds and bookings in case border officers ask — the same preparation as any visa-free entry.
+
+Need more than 240 hours, or are you already in China on a different visa? Our [visa extension and overstay](https://chinaarrival.xyz/faq/visa-extension/) guide covers the seven-day advance rule and what overstaying costs.
 
 Rules change frequently. This page renders its figures from our dataset, last verified 2026-11-26, which in turn tracks National Immigration Administration publications. Confirm your specific route on the NIA site or with your airline before travel. See our [methodology](https://chinaarrival.xyz/methodology/).
 

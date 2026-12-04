@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 60 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 61 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -59,6 +59,7 @@ This file is the plain-text edition of all 60 pages of https://chinaarrival.xyz,
 - [Travel Insurance for China: What to Check Before You Buy](https://chinaarrival.xyz/guides/travel-insurance/)
 - [China Travel Budget Guide: Daily Costs by City and Style](https://chinaarrival.xyz/guides/trip-budget/)
 - [Chengdu and Chongqing in 5 Days: Rail, Highlights and Order](https://chinaarrival.xyz/loops/chengdu-chongqing-5d/)
+- [Guilin, Yangshuo and Beihai in 8 Days: River to Coast](https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/)
 - [Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/)
 - [Methodology, sources and change log | China Arrival Guide](https://chinaarrival.xyz/methodology/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://chinaarrival.xyz/policy-log/)
@@ -887,6 +888,8 @@ Guide verified 2026-12-04
 - Cruise and island schedules vary by season — confirm current operations
 
 ## A classic five-to-seven-day shape
+
+Our [Guilin–Yangshuo–Beihai itinerary](https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/) plans the river-to-coast route day by day.
 
 - Guilin (2 nights): the gateway city for the Li River, with caves, lakes and old streets; most visitors arrive by air or high-speed rail from Guangzhou, Shenzhen or Chongqing.
 
@@ -4364,6 +4367,79 @@ Yes for the highlights — two to three days in Chengdu including the panda base
 **Which city should I visit first?**
 
 Either order works by rail. Many visitors start in Chengdu because its airport is better connected internationally, finish in Chongqing and fly out of Jiangbei, but the reverse is equally simple.
+
+## Guilin, Yangshuo and Beihai in 8 Days: River to Coast
+
+URL: https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/
+
+# Guilin, Yangshuo and Beihai in 8 days
+
+Karst peaks, a slow river cruise, countryside cycling and a volcanic island — the south China loop that pairs scenery with a beach finish.
+
+Route verified 2026-12-04
+- Editorial itinerary — times are typical, not guaranteed
+
+## The eight-day plan
+
+- Day 1 — Guilin. Arrive, walk the lakes and Elephant Trunk Hill area; keep the evening light.
+
+- Day 2 — Guilin to Yangshuo. Li River cruise downstream, usually around four hours; arrive in time for West Street and the river views at dusk.
+
+- Day 3 — Yangshuo. Countryside cycling or e-bike loop past Moon Hill and the Yulong river bends; evening Impression Sanjie Liu show if it appeals.
+
+- Day 4 — Yangshuo to Guilin. Bus about one hour back to Guilin; Reed Flute Cave or a relaxed afternoon by the Two Rivers and Four Lakes circuit.
+
+- Day 5 — Guilin to Beihai. High-speed train via Nanning East, roughly three and a half hours; second class typically around 200–230 yuan. Evening on Silver Beach.
+
+- Day 6 — Weizhou Island. Ferry from Beihai International Passenger Port, about 70–90 minutes each way; Crocodile Hill volcanic park and the basalt coast — see the [Beihai and Weizhou starter guide](https://chinaarrival.xyz/destinations/beihai-weizhou/).
+
+- Day 7 — Beihai. Old street, waterfront, seafood; buffer day if ferries were disrupted.
+
+- Day 8 — Depart. Beihai Fucheng Airport (BHY) has domestic links; rail back toward Guilin or Nanning connects onward.
+
+## Getting between the stops
+
+- Guilin–Yangshuo: choose the Li River cruise (scenic but slower and usually bundled) or fast rail/bus links; buses run roughly an hour.
+
+- Yangshuo–Guilin: frequent buses and high-speed services back to Guilin main stations.
+
+- Guilin–Beihai: high-speed services run mostly via Nanning East in about 3.5 hours; second class around 200–230 yuan depending on the train.
+
+- Beihai–Weizhou: boats leave only from Beihai International Passenger Port; sailings can be suspended in typhoon season, so confirm the current schedule.
+
+- Foreign passports complete station identity verification before the first rail journey — see [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+## Season and pacing
+
+- April–October gives lush fields and the best river cruising; July–September carries typhoon risk for the ferry and beach days.
+
+- Winter is cooler and quieter: clear views and lower prices, but water activities and some ferry sailings thin out.
+
+- Eight days balances the three stops; if you have six, drop Weizhou rather than the Li River cruise, which is the heart of the route.
+
+Scope note: this is an editorial itinerary, not a booking service. Cruise durations, ferry sailings, rail times and fares are typical ranges and change seasonally; confirm operators and schedules before setting connections.
+
+## Sources
+
+- [China Railway 12306](https://www.12306.cn/) — official timetables and fares for the Guilin–Beihai section.
+
+- Related pages: [Guilin](https://chinaarrival.xyz/destinations/guilin/), [Yangshuo](https://chinaarrival.xyz/destinations/yangshuo/), [Beihai & Weizhou Island](https://chinaarrival.xyz/destinations/beihai-weizhou/), [Guangxi region hub](https://chinaarrival.xyz/destinations/guangxi/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
+
+Common questions
+
+## Questions visitors ask
+
+**How do I travel from Guilin to Yangshuo?**
+
+Two standard routes: the Li River cruise downstream to Yangshuo, typically around four hours and usually bookable as a package, or direct high-speed trains on the Guiyang–Guangzhou line plus local connections; buses between the two take roughly an hour.
+
+**Is Weizhou Island worth the detour?**
+
+Yes, if weather cooperates: the volcanic coast, Crocodile Hill and basalt cliffs are unlike anywhere else nearby. Allow a full day including the 70–90 minute ferry each way, and remember the boat ticket and island entry pass are sold separately.
+
+**How many days does this loop need?**
+
+Eight days is comfortable with two nights in Yangshuo and two to three on the coast. Six to seven days works if you shorten Yangshuo or skip Weizhou; do not cut both the cruise and the island.
 
 ## Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days
 

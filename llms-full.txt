@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 71 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 73 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -34,6 +34,7 @@ This file is the plain-text edition of all 71 pages of https://chinaarrival.xyz,
 - [China Metro Cards and Foreign Bank Cards at the Gate](https://chinaarrival.xyz/faq/metro-cards/)
 - [Using Didi and Taxis in China as a Foreign Visitor](https://chinaarrival.xyz/faq/taxi-didi/)
 - [Extending Your China Tourist Visa or Stay: Rules and Options](https://chinaarrival.xyz/faq/visa-extension/)
+- [Visa on Arrival in China: What Exists and What Does Not](https://chinaarrival.xyz/faq/visa-on-arrival/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
@@ -67,6 +68,7 @@ This file is the plain-text edition of all 71 pages of https://chinaarrival.xyz,
 - [Methodology, sources and change log | China Arrival Guide](https://chinaarrival.xyz/methodology/)
 - [e-CNY in China: Digital Yuan for Foreign Visitors](https://chinaarrival.xyz/pay/ecny/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://chinaarrival.xyz/policy-log/)
+- [When to Visit Yunnan: Month by Month Weather and Seasons](https://chinaarrival.xyz/practical/best-season/)
 - [Airport Rail Links in China: Trains from Major Airports](https://chinaarrival.xyz/rail/airport-rail-links/)
 - [Buying China Train Tickets: 12306, Payment and Changes](https://chinaarrival.xyz/rail/buying-tickets/)
 - [China High-Speed Rail Basics: Trains, Seats and Passports](https://chinaarrival.xyz/rail/high-speed-basics/)
@@ -2152,7 +2154,7 @@ The full day-by-day plan lives in our [Kunming–Dali–Lijiang–Shangri-La iti
 
 - Altitude: Kunming ~1,900 m, Dali ~2,000 m, Lijiang ~2,400 m, Shangri-La ~3,300 m. Sleep low-to-high where possible and take Shangri-La slowly.
 
-- Season: March–May and September–November give the clearest weather; June–August brings rain and occasional road disruptions; winter is dry, crisp and good value.
+- Season: March–May and September–November give the clearest weather; June–August brings rain and occasional road disruptions; winter is dry, crisp and good value. Month-by-month detail for each region is in our [Yunnan seasons guide](https://chinaarrival.xyz/practical/best-season/).
 
 - Money: the region runs below tier-one costs — mid-range hotels cluster well under major-city prices, and food is inexpensive; see [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
 
@@ -2415,6 +2417,83 @@ Staying past the permitted date counts as illegal residence. Penalties run from 
 
 Leaving ends the current stay. Re-entry requires a valid visa or fresh eligibility under a visa-free or transit scheme, and repeated border runs invite extra scrutiny. If you expect to need longer or repeated stays, ask for a multiple-entry visa when you next apply outside China.
 
+## Visa on Arrival in China: What Exists and What Does Not
+
+URL: https://chinaarrival.xyz/faq/visa-on-arrival/
+
+# No general visa on arrival — here are the real options
+
+For most visitors the answer is a pre-departure visa or a visa-free waiver, not a visa stamped at the airport. Three arrangements can look like arrival visas, and each has strict conditions.
+
+Guide verified 2026-12-04
+- Never count on landing without papers
+
+## The short answer
+
+- Ordinary tourists: apply at a Chinese embassy or consulate before travel — see our [visa application guide](https://chinaarrival.xyz/guides/china-visa-application/).
+
+- Waiver nationalities: many passports now enter visa-free for tourism or transit; check yours with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) first, since that route is easier than anything at the border.
+
+- Border arrangements: port visas (口岸签证), 240-hour transit visa-free entry and tour-group provisions exist, but they are arranged in advance through hosts, agencies or operators — not sold over the counter to walk-up passengers.
+
+## Port visas at the border
+
+- Under the national Exit-Entry Administration Law, designated ports can issue visas in defined urgent cases — typically an invited business visit or a tour group booked through a licensed travel agency, where the receiving unit or agency files the application.
+
+- Shanghai runs the most visible operation: its port-visa window at Pudong airport processed an F-category visit visa on the spot in early December 2026 for a marathon official who had run out of time overseas, and the city handled over 100,000 port visas this year, up more than 30 percent.
+
+- Shanghai also pilots a national-first electronic port visa: fully online, no paper documents, no passport surrendered and no sticker in the passport — currently limited to Shanghai ports. About 6,700 electronic port visas were issued in 2026, up roughly 274 percent year on year.
+
+- For an individual traveller this is not a fallback: approval depends on your host unit or agency coordinating beforehand. Turning up unannounced without a visa risks refusal of entry and removal — plan the normal visa route instead.
+
+## When a visa-free stay runs out mid-trip
+
+- Visa-free entrants who develop a valid reason to remain longer apply to the public security exit-entry administration for a stay permit or a replacement visa — do it before the permitted period lapses.
+
+- A December 2026 case illustrates the process: a Chilean family entered visa-free through Beijing Capital airport, their four-year-old daughter fell ill and was admitted in Shanghai, and with the 30-day waiver nearly used up the Shanghai exit-entry office issued an S2 medical-treatment visa so treatment could continue.
+
+- Details, deadlines and overstay penalties are in our [visa extension and overstay guide](https://chinaarrival.xyz/faq/visa-extension/); rules for extending a regular visa are covered there too.
+
+## Which route fits your trip
+
+- Waiver list countries:[visa checker](https://chinaarrival.xyz/tools/visa-checker/) and [Hainan visa-free](https://chinaarrival.xyz/guides/hainan-visa-free/).
+
+- Transiting onward:[240-hour visa-free transit](https://chinaarrival.xyz/guides/transit-visa/) covers dozens of nationalities at designated ports.
+
+- Wanting a standard tourist visa:[how to apply](https://chinaarrival.xyz/guides/china-visa-application/), including simplified materials for some nationalities.
+
+- Already inside China needing more time:[extension or stay permit](https://chinaarrival.xyz/faq/visa-extension/).
+
+Scope note: border products such as the Shanghai electronic port visa change scope frequently and are tied to local pilot status. Treat everything here as preparation guidance — final authority rests with the port exit-entry officers on the day.
+
+## Sources
+
+- [Exit-Entry Administration Law of the PRC — full text](http://www.npc.gov.cn/zgrdw/huiyi/cwh/1127/2012-07/01/content_1728582_11.htm) (legal basis for port visas in defined urgent cases).
+
+- [Jiefang Daily — Shanghai's port-visa service and electronic port visa figures](https://www.jfdaily.com/news/detail?id=1224675) (100,000+ annual port visas; 6,671 electronic visas in 2026; F-visa case at Pudong; S2 medical-visa case).
+
+- [Sina Finance — same Shanghai exit-entry report](https://cj.sina.com.cn/articles/view/2010666107/77d8547b02001ldqz) (cross-check of figures and cases).
+
+- [National Immigration Administration — stay permit service guide](https://s.nia.gov.cn/mps/mbbszy/wgrcrj/201903/t20190316_1016.html) (applying to remain longer after visa-free entry).
+
+- Related guides: [visa checker](https://chinaarrival.xyz/tools/visa-checker/), [240-hour transit](https://chinaarrival.xyz/guides/transit-visa/), [Hainan visa-free](https://chinaarrival.xyz/guides/hainan-visa-free/), [extension and overstay](https://chinaarrival.xyz/faq/visa-extension/).
+
+Common questions
+
+## Questions visitors ask
+
+**Is there a general visa on arrival for tourists?**
+
+No. China does not run a general tourist visa-on-arrival scheme: ordinary visitors apply for a visa at a Chinese embassy or consulate before departure, unless they qualify for a visa-free waiver, 240-hour transit entry, or an arranged port visa.
+
+**What is a port visa and who can get one?**
+
+A port visa is issued at designated ports by exit-entry authorities for eligible cases such as urgent business visits sponsored by an inviting unit or tour groups handled by licensed travel agencies. Shanghai operates a national-first electronic version — fully online, no paper documents, no passport held — though it is limited to Shanghai ports. It is arranged through your host or agency rather than claimed on arrival.
+
+**My visa-free stay ends while I still need to be in China. What now?**
+
+Apply to the local exit-entry administration for a stay permit or replacement visa on a reasonable ground before you overstay. In December 2026 Shanghai granted an S2 medical visa to a family whose child needed continued hospital treatment after entering visa-free. Waiting instead risks fines, detention and removal.
+
 ## Guides for Foreign Visitors to China | China Arrival Guide
 
 URL: https://chinaarrival.xyz/guides/
@@ -2526,6 +2605,18 @@ Opening a wallet with an overseas number, topping up with Visa or Mastercard, an
 
 Applying to extend your stay at least seven days before expiry, overstay fines and alternatives such as transit entry.
 ](https://chinaarrival.xyz/faq/visa-extension/)[
+- Entry rules
+
+### Visa on arrival and port visas
+
+Why there is no general tourist visa on arrival, what port visas cover, and Shanghai's electronic version.
+](https://chinaarrival.xyz/faq/visa-on-arrival/)[
+- Destinations
+
+### Yunnan seasons and weather
+
+Dry versus rainy months, the best window for each region from Kunming to Xishuangbanna, festival timing and altitude pacing.
+](https://chinaarrival.xyz/practical/best-season/)[
 - Destinations
 
 ### Chengdu Panda Base
@@ -2663,7 +2754,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, e-CNY digital yuan wallets, visa extension and overstay rules, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, e-CNY digital yuan wallets, visa extension and overstay rules, visa on arrival and port visas, Yunnan dry versus rainy season windows, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -3316,6 +3407,8 @@ Requirements differ by nationality, mission and individual circumstances; treat 
 - Pay the fee and collect the receipt; payment methods vary by location.
 
 - Collect the passport on the stated date or track the status through the centre.
+
+Border alternatives exist but are conditional — read our [visa on arrival and port visas](https://chinaarrival.xyz/faq/visa-on-arrival/) guide before assuming you can sort entry at the airport.
 
 ## Fees and processing time
 
@@ -5193,6 +5286,77 @@ No. Any change to a country list, day count or threshold is logged here with the
 **How often is the dataset updated?**
 
 When an official source changes. Routine checks happen weekly; corrections flagged by readers or by re-reading a source are applied within one working day and then recorded.
+
+## When to Visit Yunnan: Month by Month Weather and Seasons
+
+URL: https://chinaarrival.xyz/practical/best-season/
+
+# Yunnan has two seasons, not four
+
+Across most of the province the choice is simple: dry season from November to April, wet season from May to October. The interesting question is which corner you are heading to — the northwest plateau and the tropical south behave like different countries.
+
+Guide verified 2026-12-04
+- Pack layers year-round
+
+## The seasonal rhythm
+
+- Dry season (November–April): clear mornings dominate, days are mild and nights turn cold at altitude. This is prime time for snow-mountain views, lake cycling and city walks.
+
+- Wet season (May–October), heaviest June–August: rain mostly arrives as fast afternoon storms, not all-day drizzle; landscapes turn lush and wild mushrooms come into season, but peaks hide behind cloud more often.
+
+- Spring (March–May) brings flowers and festivals; autumn (September–November) is the clearest, most photographic window; winter suits the tropical south and stark snow scenery in the northwest.
+
+## Best windows by region
+
+- Kunming and the central corridor: comfortable almost year-round, with summer heat escaped thanks to the altitude — the provincial tourism department promotes Kunming as a top national summer resort, and summer is also mushroom season. From November to March, black-headed gulls crowd the Haigeng Dam, a spectacle Xinhua covers every winter.
+
+- Dali and Lijiang: March–May and September–November feel best; winters are crisp with daytime sun but nights near freezing. Jade Dragon Snow Mountain shows its full ridge most reliably in the dry months.
+
+- Shangri-La and the high northwest: June to early October is the comfortable window; winter nights fall far below zero and high passes can close under snow, so plan roads carefully if you go off-season.
+
+- Xishuangbanna and the tropical south: November to April is the dry, warm season ideal for rainforest parks; the Dai Water Splashing Festival in mid-April is lively but crowded, and summer is hot and stormy though beautifully green.
+
+## Cost and crowd trade-offs
+
+- Peak (July–August, the October holiday week, Spring Festival): flights and hotels climb, and popular cable cars and rail seats sell out — reserve ahead or shift dates.
+
+- Shoulder (June, September, mid-to-late October): good weather without the highest prices; September–October in particular pairs clear skies with thinner crowds.
+
+- Low (November–March outside Spring Festival): the cheapest flights and rooms, crisp mornings in the northwest, shirt-sleeve warmth in the south; pack for big day-night swings at altitude.
+
+## Two practical rules
+
+- Acclimatise low to high: sleep in Kunming or Dali for a night or two before Lijiang or Shangri-La, and avoid hard exercise on arrival days; our [Yunnan overview](https://chinaarrival.xyz/destinations/yunnan/) has the altitude numbers.
+
+- Leave slack in the wet months: short afternoon storms rarely ruin a day, but remote mountain roads can slip after heavy rain — check status each morning between May and October.
+
+Scope note: weather patterns described here follow published provincial tourism and news coverage up to the verification date. Mountain conditions change daily — confirm road, pass and cable-car status locally before setting out.
+
+## Sources
+
+- [China Daily — Yunnan's four seasons](https://regional.chinadaily.com.cn/en/2024-08/26/c_1015870.htm) (provincial culture-and-tourism seasonal promotion: spring flowers, summer resorts and mushrooms, autumn colours, winter warmth).
+
+- [Xinhua — Kunming's black-headed gull season](http://www.xinhuanet.com/english/20250109/cefa897d966548e2abb9f62d1bc3eba7/c.html) (winter wildlife timing at Haigeng Dam).
+
+- [Dali Bai Autonomous Prefecture government — regional overview](https://www.dali.gov.cn/dlzrmzf/c101686/pc/content/1968886646807040000/content_1968886646807040000.html) (geography and location context for route planning).
+
+- Related guides: [Yunnan overview](https://chinaarrival.xyz/destinations/yunnan/), [Lijiang old town](https://chinaarrival.xyz/destinations/lijiang/), [Xishuangbanna](https://chinaarrival.xyz/destinations/xishuangbanna/), [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+Common questions
+
+## Questions visitors ask
+
+**What is the single best month to visit Yunnan?**
+
+September to October is the strongest all-round window — rains have eased, skies are at their clearest and crowds thin after the summer peak. For Xishuangbanna aim for November to February instead, and for budget travellers late November works across the whole province.
+
+**Is the rainy season really a problem in Yunnan?**
+
+Not automatically. Between May and October rain usually falls as short afternoon storms rather than all-day downpours; the trade-offs are cloudier mountain peaks, occasional slips on remote roads, and packed prices in July and August. Leave slack in your itinerary and check road status before back-country routes.
+
+**When should I avoid Yunnan?**
+
+Avoid January and February if you dislike cold highlands — Shangri-La nights drop far below freezing — and skip the first week of October and Spring Festival week if crowds and price spikes bother you. No month closes the province, so pick around those two extremes.
 
 ## Airport Rail Links in China: Trains from Major Airports
 

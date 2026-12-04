@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 39 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 41 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -17,6 +17,7 @@ This file is the plain-text edition of all 39 pages of https://chinaarrival.xyz,
 - [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
 - [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/suzhou/)
 - [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xian/)
+- [Yunnan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yunnan/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
@@ -30,6 +31,7 @@ This file is the plain-text edition of all 39 pages of https://chinaarrival.xyz,
 - [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://chinaarrival.xyz/guides/great-wall/)
 - [Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide](https://chinaarrival.xyz/guides/hainan-visa-free/)
 - [Health Declaration for China: Current Entry Rules | China Arrival Guide](https://chinaarrival.xyz/guides/health-declaration/)
+- [China Hotels for Foreign Guests: What to Check | China Arrival Guide](https://chinaarrival.xyz/guides/hotels-accepting-foreigners/)
 - [Language and Translation in China: Apps & VPN | China Arrival Guide](https://chinaarrival.xyz/guides/language-and-translation/)
 - [Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide](https://chinaarrival.xyz/guides/pay-in-china/)
 - [The Ancient Silk Road in China: Route and Cities | China Arrival Guide](https://chinaarrival.xyz/guides/silk-road/)
@@ -319,9 +321,15 @@ A mountain megacity on two rivers: hotpot, cliffside streets, night skyline and 
 ### Suzhou
 
 Classical gardens, canal lanes and silk heritage at the edge of Shanghai's high-speed rail network.
-](https://chinaarrival.xyz/destinations/suzhou/)
+](https://chinaarrival.xyz/destinations/suzhou/)[
+- Southwest
 
-## The nine at a glance
+### Yunnan
+
+The Kunming–Dali–Lijiang–Shangri-La plateau loop plus tropical Xishuangbanna; altitude, seasons and border-permit notes included.
+](https://chinaarrival.xyz/destinations/yunnan/)
+
+## The ten at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -353,6 +361,9 @@ Days and arrival notes are summarised from each city page; season notes generali
 | [Suzhou](https://chinaarrival.xyz/destinations/suzhou/) | 2 days
 3 with a water town | No airport of its own — fly via Shanghai or Wuxi, then high-speed rail | Classical gardens, canal lanes, silk heritage beside Shanghai | Delta spring rain; coastal summer typhoons | Shanghai
 
+| [Yunnan](https://chinaarrival.xyz/destinations/yunnan/) | 7–8 days
++3–4 for Xishuangbanna | Kunming Changshui (KMG); HSR Kunming–Dali–Lijiang, flights onward | Plateau old towns, Tibetan scenery near Shangri-La (~3,300 m), tropical Xishuangbanna | Mar–May & Sep–Nov clearest; Jun–Aug rain | Via Kunming from Beijing, Shanghai, Guangzhou
+
 * Hong Kong and Macao are special administrative regions with their own entry documents — check the rules for your passport separately.
 
 ## Before you pick a city
@@ -365,7 +376,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Nine starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin and Yangshuo, Chongqing and Suzhou. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Ten starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin and Yangshuo, Chongqing, Suzhou and the Yunnan region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -938,6 +949,75 @@ No. The mausoleum complex is on the city's northeastern outskirts in Lintong Dis
 
 Xi'an Xianyang International Airport (XIY) serves the city, connected to the urban area by airport express bus and intercity rail. The high-speed rail network also links Xi'an directly with Beijing, Chengdu, Luoyang and Zhengzhou.
 
+## Yunnan Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/yunnan/
+
+# Yunnan: a starter guide
+
+China's southwest corner packs plateaus, old towns and tropical rainforest into one province — best done as a relaxed loop rather than a dash.
+
+Guide verified 2026-12-04
+- Border areas have extra permit rules — check before planning
+
+## The classic loop
+
+- Kunming (2 nights): the spring-city gateway; use it to arrive, adjust and add a day trip to the Stone Forest if time allows.
+
+- Dali (2 nights): old town and Erhai lake; high-speed rail from Kunming takes roughly two hours.
+
+- Lijiang (2 nights): the old town is busy but the surrounding villages and Jade Dragon Snow Mountain carry the scenery; rail connects directly from Dali.
+
+- Shangri-La (1–2 nights): Tibetan plateau town near 3,300 m, with monasteries and meadow hikes; reachable by road or air from Lijiang.
+
+- Xishuangbanna (3–4 nights, separate flight): tropical Xishuangbanna capital Jinghong and its rainforest parks; best treated as its own extension.
+
+## How to get there and around
+
+- Arrive: Kunming Changshui (KMG) has international connections plus dense domestic links; many visitors also fly into Kunming via Beijing, Shanghai or Guangzhou.
+
+- Rail: high-speed trains cover Kunming–Dali–Lijiang, which keeps the classic loop comfortable; see our [getting around](https://chinaarrival.xyz/guides/getting-around/) guide for foreign-passport ticketing formalities.
+
+- Between sights: tourist buses fill gaps where rail stops; shared minibuses are common for old-town shuttles.
+
+- Flights: Shangri-La, Xishuangbanna and Baoshan all have airports, useful when days are short.
+
+## Altitude, season and budget
+
+- Altitude: Kunming ~1,900 m, Dali ~2,000 m, Lijiang ~2,400 m, Shangri-La ~3,300 m. Sleep low-to-high where possible and take Shangri-La slowly.
+
+- Season: March–May and September–November give the clearest weather; June–August brings rain and occasional road disruptions; winter is dry, crisp and good value.
+
+- Money: the region runs below tier-one costs — mid-range hotels cluster well under major-city prices, and food is inexpensive; see [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
+
+- Holidays: Spring Festival and National Day week fill the old towns — book rail and rooms early, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: this page summarises the mainstream tourist circuit. Areas near Yunnan's international borders require additional permits for foreign travellers and the rules change; confirm with the local public security and tourism authorities before adding such stops.
+
+## Sources
+
+- [Yunnan Provincial People's Government](https://www.yn.gov.cn/) — official regional notices, including border-adjacent travel rules.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [customs declaration](https://chinaarrival.xyz/guides/china-customs-declaration/) and [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
+
+- Attraction opening status changes often — verify each site's current hours through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Yunnan?**
+
+Seven to eight days covers the classic Kunming–Dali–Lijiang–Shangri-La loop at a reasonable pace; Xishuangbanna adds three to four more, best reached by a separate domestic flight.
+
+**Do I need altitude precautions in Shangri-La?**
+
+Shangri-La sits around 3,300 metres. Take the first day easy, skip alcohol and heavy exercise on arrival, and descend if headaches or breathlessness persist; travellers with heart or lung conditions should check with a doctor before booking.
+
+**Is Yunnan easy for first-time visitors?**
+
+The main tourist circuit is well set up for foreign visitors, with high-speed rail from Kunming to Dali and Lijiang and domestic flights onward. Border-area travel carries extra permit requirements that change — check current notices before planning a route near the borders.
+
 ## Guides for Foreign Visitors to China | China Arrival Guide
 
 URL: https://chinaarrival.xyz/guides/
@@ -1055,6 +1135,12 @@ Red versus green channel, the USD 5,000 cash limit, the RMB 5,000 duty-free allo
 
 No routine health code since November 2023; when symptoms require declaration, how screening works and how temporary epidemic notices apply.
 ](https://chinaarrival.xyz/guides/health-declaration/)[
+- Stay
+
+### Hotels for foreign guests
+
+Which Chinese hotels can host foreign guests, what the 24-hour registration duty means at check-in, and how to avoid being turned away.
+](https://chinaarrival.xyz/guides/hotels-accepting-foreigners/)[
 - Planning
 
 ### Budgeting a China trip
@@ -1991,6 +2077,73 @@ Symptomatic travellers are screened through temperature checks, epidemiological 
 **Can health declaration rules change again?**
 
 Yes. During specific outbreaks customs issues time-limited announcements requiring travellers from affected countries — for example the Ebola-related notice effective 18 November 2026 — so check the General Administration of Customs notices before flying.
+
+## China Hotels for Foreign Guests: What to Check | China Arrival Guide
+
+URL: https://chinaarrival.xyz/guides/hotels-accepting-foreigners/
+
+# Hotels accepting foreign guests
+
+"We cannot accept foreign guests" is increasingly not a legal reason to say no — but knowing which hotels can still saves your evening.
+
+Rules verified 2026-12-04
+- Local practice varies — confirm before booking
+
+## What the rule actually says
+
+- Any licensed hotel registers every guest's identity document at the desk; for foreign guests it must additionally report the stay to the local public security organ within 24 hours (Regulations on Public Security Administration of Hotels, Article 6).
+
+- Following complaints about refusals, public-security and commerce authorities have instructed the industry that hotels may not refuse foreign guests on the grounds of lacking "foreign-guest status", and are improving front-desk capability to file registrations.
+
+- So legally the default is "hotels take foreign guests"; the practical friction sits in unfamiliar systems, language and local habits.
+
+## What happens in practice
+
+- Star-rated hotels, international chains and most domestic chains (Hilton, Marriott, Huazhu, Jin Jiang, Atour and similar) handle foreign passports daily and file automatically.
+
+- Small guesthouses, family-run hotels and some budget properties may hesitate — sometimes genuinely unable to file, sometimes just unconfident with foreign documents.
+
+- Tier-one cities and major tourist destinations see routine foreign check-ins; smaller cities and border-adjacent regions can be stricter in local practice, so confirm ahead.
+
+## Booking checks that prevent a refusal
+
+- Use platforms that surface English-language service and past foreign-guest reviews; a listing that mentions foreign guests is a good sign.
+
+- Call or message the property before paying and ask one concrete question: "Can you register a foreign passport?" Keep the written reply.
+
+- At the desk, present the passport (not a photo copy); the 24-hour police filing is done by the hotel, usually silently behind the counter.
+
+- If refused on arrival, ask the reason in writing, contact the platform you booked through, and try the next property — escalation routes include the local immigration-exit hotline 12367.
+
+## Not a hotel? The rules move to you
+
+- Short-term rentals, private apartments and homestays fall outside the hotel system: whoever hosts you registers the stay within 24 hours. Many landlords never learned this, so check our [accommodation registration](https://chinaarrival.xyz/guides/accommodation-registration/) guide before booking a non-hotel stay.
+
+Scope note: this page summarises standing national rules; city-level enforcement practices differ. When a booking matters (late arrival, remote area, visa run), written confirmation from the hotel is worth more than any guide.
+
+## Sources
+
+- [Regulations on Public Security Administration of Hotels (旅馆业治安管理办法)](https://www.gov.cn/gongbao/content/2011/content_1860754.htm) — Article 6 on foreign-guest registration and 24-hour reporting.
+
+- Public Security Bureau reply to traveller complaints about refused stays, via [gansu.gov.cn](http://www.gansu.gov.cn/gsszf/c100199/202406/173933391.shtml) republishing the government-portal answer: hotels may not refuse foreign guests for lack of foreigner status.
+
+- [Shanghai Overseas-Person Accommodation Registration Measures](https://www.shanghai.gov.cn/grzsdjsjzc/20240823/e4dd3d2df80448f59145f133fec0dd71.html) — local channels and the 24-hour clock for non-hotel stays.
+
+Common questions
+
+## Questions visitors ask
+
+**Can any hotel in China accept a foreign guest?**
+
+In principle yes — authorities have instructed the industry not to refuse guests on the grounds of lacking foreigner status. Practically, star-rated and chain hotels routinely handle foreign registration; small guesthouses and some budget hotels may lack the setup or confidence to file the paperwork.
+
+**What does the hotel have to do when I check in?**
+
+The hotel must register your passport details and report them to the local public security organ within 24 hours, under the hotel public-security regulations. You hand over the passport at the desk; the filing is the hotel's duty, not yours.
+
+**How do I avoid being refused at check-in?**
+
+Book through platforms that show English service and foreign-guest experience, call ahead asking whether they can register foreign guests, keep confirmation in writing, and for non-hotel stays read our accommodation registration guide — the burden shifts to you or your host.
 
 ## Language and Translation in China: Apps & VPN | China Arrival Guide
 

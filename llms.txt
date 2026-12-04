@@ -14,6 +14,7 @@
 - [China visa application](/guides/china-visa-application/): visa categories at a glance, the core document set, the step-by-step application flow, and common refusal reasons.
 - [Hainan 30-day visa-free](/guides/hainan-visa-free/): the Hainan waiver scheme and its activity limits.
 - [Accommodation registration](/guides/accommodation-registration/): what hotels register, what travellers must do, and the rules that apply to private stays.
+- [Hotels for foreign guests](/guides/hotels-accepting-foreigners/): which properties can host foreign guests, the 24-hour hotel filing duty and booking checks that prevent refusals.
 - [Visa checker](/tools/visa-checker/): an interactive first-pass check of entry eligibility by nationality, purpose and route.
 
 ## On the ground
@@ -43,8 +44,8 @@
 
 ## Cities
 
-- [City starter guides](/destinations/): the nine-city overview with days, arrivals and comparison notes.
-- [Beijing](/destinations/beijing/), [Shanghai](/destinations/shanghai/), [Chengdu](/destinations/chengdu/), [Xi'an](/destinations/xian/), [Hangzhou](/destinations/hangzhou/), [Guangzhou](/destinations/guangzhou/), [Guilin & Yangshuo](/destinations/guilin/), [Chongqing](/destinations/chongqing/) and [Suzhou](/destinations/suzhou/).
+- [City starter guides](/destinations/): the ten-page overview with days, arrivals and comparison notes.
+- [Beijing](/destinations/beijing/), [Shanghai](/destinations/shanghai/), [Chengdu](/destinations/chengdu/), [Xi'an](/destinations/xian/), [Hangzhou](/destinations/hangzhou/), [Guangzhou](/destinations/guangzhou/), [Guilin & Yangshuo](/destinations/guilin/), [Chongqing](/destinations/chongqing/), [Suzhou](/destinations/suzhou/) and [Yunnan](/destinations/yunnan/).
 
 ## Standards and changes
 

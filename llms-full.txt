@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 65 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 68 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -31,6 +31,7 @@ This file is the plain-text edition of all 65 pages of https://chinaarrival.xyz,
 - [Xishuangbanna Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xishuangbanna/)
 - [Yangshuo Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yangshuo/)
 - [Yunnan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yunnan/)
+- [China Metro Cards and Foreign Bank Cards at the Gate](https://chinaarrival.xyz/faq/metro-cards/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
@@ -63,10 +64,12 @@ This file is the plain-text edition of all 65 pages of https://chinaarrival.xyz,
 - [Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/)
 - [Methodology, sources and change log | China Arrival Guide](https://chinaarrival.xyz/methodology/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://chinaarrival.xyz/policy-log/)
+- [Airport Rail Links in China: Trains from Major Airports](https://chinaarrival.xyz/rail/airport-rail-links/)
 - [Buying China Train Tickets: 12306, Payment and Changes](https://chinaarrival.xyz/rail/buying-tickets/)
 - [China High-Speed Rail Basics: Trains, Seats and Passports](https://chinaarrival.xyz/rail/high-speed-basics/)
 - [Rail Identity Verification for Foreign Passports in China](https://chinaarrival.xyz/rail/id-verification/)
 - [China Train Luggage Rules: Weight, Size and Forbidden Items](https://chinaarrival.xyz/rail/luggage-rules/)
+- [China Sleeper Trains: Hard Sleeper, Soft Sleeper and Berths](https://chinaarrival.xyz/rail/sleeper/)
 - [Search | China Arrival Guide](https://chinaarrival.xyz/search/)
 - [China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide](https://chinaarrival.xyz/tools/currency-converter/)
 - [China Packing Checklist: Documents and Apps | China Arrival Guide](https://chinaarrival.xyz/tools/packing-checklist/)
@@ -2178,6 +2181,77 @@ Shangri-La sits around 3,300 metres. Take the first day easy, skip alcohol and h
 
 The main tourist circuit is well set up for foreign visitors, with high-speed rail from Kunming to Dali and Lijiang and domestic flights onward. Border-area travel carries extra permit requirements that change — check current notices before planning a route near the borders.
 
+## China Metro Cards and Foreign Bank Cards at the Gate
+
+URL: https://chinaarrival.xyz/faq/metro-cards/
+
+# Getting through the metro gate
+
+The days of queuing for a token are ending: several big-city metros now take foreign bank cards straight at the gate. Here is the reliable way in, and the fallbacks.
+
+Guide verified 2026-12-04
+- Carry a backup payment method
+
+## Direct tap-in with foreign cards
+
+- Beijing: contactless gate entry with foreign-issued Mastercard and Visa opened network-wide on 13 September 2024, covering all then-operating lines and stations plus the suburban S2 line; American Express and JCB were added in June 2025. No app download or advance registration is required — touch the card on the reader and the fare is calculated at the gate.
+
+- Shanghai: the metro network launched bank-card and digital-yuan hard-wallet tap-in during 2025, accepting UnionPay, Visa, Mastercard, American Express and JCB chip cards. The local app for QR-code travel is Metro Daduhui (Metro大都会).
+
+- Shenzhen: the same foreign-card tap-entry service went live across all operating lines and stations on 10 September 2026, covering UnionPay, Visa, Mastercard, American Express and JCB.
+
+- Rollout is city by city and card scheme by scheme. Confirm on the local metro operator's official channels before assuming your card will work.
+
+## Other ways to pay
+
+- City transit app: most systems have an official app that shows a QR code scanned at the gate; some support foreign phone numbers and passport verification, others require a Chinese number and a linked payment method.
+
+- Single-journey token or ticket: buy at the station vending machine; many machines accept banknotes, coins and overseas bank cards. Keep the token until you exit — you return it at the gate.
+
+- Stored-value transport card: useful for longer stays; buy and top up at staffed counters with ID where required.
+
+- Mobile wallets: Alipay and WeChat Pay can issue transit codes once you link a payment method — see our [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) guide.
+
+## Fares, timing and etiquette
+
+- Fares are distance-based: tap or scan once entering and once leaving; the system charges the correct amount automatically.
+
+- One ticket, card or code covers one person; children's free or concession rules vary by city and are published locally.
+
+- Trains stop around late evening; check the posted first and last train times at your station rather than relying on general advice.
+
+- Keep bags clear of the gates, stand behind the yellow line, and follow staff instructions during crowding — security checks at entry are routine on Chinese metros.
+
+- If a gate rejects your card, do not force it: try another gate lane, ask staff, or use a ticket machine so you do not build up an unpaid trip.
+
+Scope note: coverage dates and card schemes come from municipal government notices and operator announcements up to the verification date. Systems change quickly and individual gates or cards can fail — always carry a second payment option.
+
+## Sources
+
+- [Beijing Municipal Government — foreign-card metro tap-in first anniversary](https://www.beijing.gov.cn/ywdt/gzdt/202510/t20251006_4215897.html) (network coverage, five card organisations, no app needed).
+
+- [Xinhua via gov.cn — Beijing opens foreign bank card gate entry](https://www.gov.cn/lianbo/difang/202409/content_6974305.htm) (13 September 2024 launch details).
+
+- [Shanghai metro payment services for CIIE](http://news.10jqka.com.cn/20261203/c682487150.shtml) (whole-network bank card and digital-yuan wallet tap-in).
+
+- Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [paying in China](https://chinaarrival.xyz/guides/pay-in-china/), [airport rail links](https://chinaarrival.xyz/rail/airport-rail-links/).
+
+Common questions
+
+## Questions visitors ask
+
+**Can I tap a foreign bank card directly at Chinese metro gates?**
+
+In major cities, increasingly yes. Beijing opened contactless foreign-card gate entry network-wide on 13 September 2024 and added American Express and JCB in June 2025; Shanghai's whole metro network added bank card and digital yuan hard-wallet tap-in during 2025; Shenzhen completed the same service across all of its lines and stations on 10 September 2026. Check the local operator before travelling.
+
+**What are the fallback ways to pay if my card does not work?**
+
+Buy a single-journey token or ticket at the station machine (many accept cash and overseas cards), use the city's transit app to show a QR code, or link an overseas card inside a mobile wallet that supports Chinese transit codes. Staffed counters can sell tickets and help with top-ups.
+
+**How do metro fares and tickets work in China?**
+
+Fares are distance-based and charged automatically by card or QR code; you tap once on entry and once on exit. One ticket or card covers one person, children's concessions follow each city's rules, and operators publish first and last train times per station.
+
 ## Guides for Foreign Visitors to China | China Arrival Guide
 
 URL: https://chinaarrival.xyz/guides/
@@ -2253,6 +2327,24 @@ Passport checks before booking: automatic online verification, manual photo revi
 
 Free allowances, the 130 cm high-speed size limit, power banks, sprays, alcohol caps and consignment for oversize bags.
 ](https://chinaarrival.xyz/rail/luggage-rules/)[
+- Transport
+
+### China sleeper trains
+
+Hard versus soft sleeper, berth levels, deluxe compartments, overnight train letters and booking tips.
+](https://chinaarrival.xyz/rail/sleeper/)[
+- Transport
+
+### Airport rail links
+
+Which airports connect straight to the rail network, plus express and maglev options from Beijing, Shanghai and Chengdu.
+](https://chinaarrival.xyz/rail/airport-rail-links/)[
+- City transport
+
+### Metro cards and payment
+
+Tapping foreign bank cards at gates in Beijing, Shanghai and Shenzhen, city transit apps, tickets and fallbacks.
+](https://chinaarrival.xyz/faq/metro-cards/)[
 - Destinations
 
 ### Chengdu Panda Base
@@ -2390,7 +2482,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -2510,7 +2602,7 @@ Diagram is wider than your screen — swipe sideways to see all five steps.
 
 ## Getting in
 
-- Metro / airport rail: cheapest and fastest outside rush hour; cards and QR payments accepted in most systems.
+- Metro / airport rail: cheapest and fastest outside rush hour; cards and QR payments accepted in most systems — which airports have a train at the terminal is covered in our [airport rail links](https://chinaarrival.xyz/rail/airport-rail-links/) guide.
 
 - Official taxis: use the ranked stand, not touts inside the hall; the meter should run.
 
@@ -3317,7 +3409,7 @@ Once verified, buy online (domestic and overseas bank cards, plus mobile payment
 
 ## Metro: tap your card where it is enabled
 
-Shenzhen completed tap-entry with international bank cards across all fare gates of its 17 operating lines and 432 stations on 10 September 2026, covering UnionPay, Visa, Mastercard, American Express and JCB. The service is rolling out city by city, so confirm on the local metro operator's channels before assuming tap-in works — otherwise buy a token at the machine or use the city's transit app.
+Shenzhen completed tap-entry with international bank cards across all fare gates of its 17 operating lines and 432 stations on 10 September 2026, covering UnionPay, Visa, Mastercard, American Express and JCB. The service is rolling out city by city, so confirm on the local metro operator's channels before assuming tap-in works — otherwise buy a token at the machine or use the city's transit app. Full coverage details and fallbacks are in our [metro cards and payment](https://chinaarrival.xyz/faq/metro-cards/) guide.
 
 ## Taxis and ride-hailing
 
@@ -4838,6 +4930,77 @@ No. Any change to a country list, day count or threshold is logged here with the
 
 When an official source changes. Routine checks happen weekly; corrections flagged by readers or by re-reading a source are applied within one working day and then recorded.
 
+## Airport Rail Links in China: Trains from Major Airports
+
+URL: https://chinaarrival.xyz/rail/airport-rail-links/
+
+# From arrivals hall to railway platform
+
+Some Chinese airports connect straight to the national rail network; others need a metro ride or a taxi first. Here is how the main gateways work.
+
+Guide verified 2026-12-04
+- Check which terminal and which line before you land
+
+## Three kinds of connection
+
+- Same-hub: the airport and the railway station share one building. At Shanghai Hongqiao you simply walk from arrivals to the high-speed platforms; the same complex also serves Metro Lines 2, 10 and 17.
+
+- Dedicated rail station at the terminal: Beijing Daxing has an intercity station beneath the terminal, and Chengdu's two airports each have a railway station attached to the terminal buildings. Trains here connect to the normal national network.
+
+- No direct rail: several large airports rely on an airport express metro line or taxis. Beijing Capital Airport's Airport Express reaches Dongzhimen in the north-east of the city; Shenzhen Bao'an and Guangzhou Baiyun similarly depend on metro lines for the first leg.
+
+## The fastest examples
+
+- Beijing Daxing (PKX): the metro Daxing Airport Express covers the trip to Caoqiao in about 19 minutes; intercity trains from Beijing West take about 28 minutes, and the same line runs to Xiong'an in roughly 19 minutes.
+
+- Shanghai Pudong (PVG): the maglev covers the 30 km to Longyang Road in about 8 minutes (single ticket commonly 50 yuan), with Metro Lines 2, 7, 16 and 18 at the other end. It is a demonstration line, so check the same-day operating hours.
+
+- Chengdu Shuangliu (CTU): the railway station sits below Terminal 2 and runs services to Chengdu East in about 15 minutes and Chengdu South in about 10 minutes, plus onward destinations on the high-speed network.
+
+- Chengdu Tianfu (TFU): the station on the Chengdu–Zigong–Yibin high-speed line connects the airport to Chengdu East and cities in southern Sichuan, useful if you are flying in and continuing inland.
+
+## Practical planning points
+
+- Airport railway stations use the same real-name rules as any other station: book on 12306 with your passport and carry the original document to the gate.
+
+- Timetables at airport stations can be thinner than at main city stations, especially late at night — if your flight lands after the last service, plan for metro or taxi.
+
+- Luggage allowances apply exactly as on any train: 20 kg per adult and 130 cm combined size on high-speed services — see our [luggage rules](https://chinaarrival.xyz/rail/luggage-rules/).
+
+- Follow signs inside the airport for "railway station" or "metro"; most airport rail links are signposted in English and connect through the ground transport centre below the terminals.
+
+- Tickets are usually sold on the same day at station counters and machines; overseas cards may not work at every machine, so keep mobile payment ready — see [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
+
+Scope note: journey times come from operator notices and official reporting up to the verification date and represent typical fastest services, not guarantees. New lines open frequently in China — confirm your exact airport and date on 12306 and the airport's own site.
+
+## Sources
+
+- [Beijing Municipal Government — Daxing Airport's one-hour transport circle](https://www.beijing.gov.cn/ywdt/zwzt/jjjyth/jtxx/202501/t20250109_3984893.html) (airport express, intercity rail and Xiong'an journey times).
+
+- [Shanghai Maglev — line description](https://wx.smtdc.com/wx/DisplayShow.aspx?Id=35) (30 km, about eight minutes, Longyang Road interchange).
+
+- [Shanghai Airport Group — maglev operating hours and fares](https://www.shanghaiairport.com/cxf/index.html).
+
+- [China Railway 12306](https://www.12306.cn/) — station names, timetables and tickets for airport railway stations.
+
+- Related guides: [arriving at airports](https://chinaarrival.xyz/guides/arriving-at-airports/), [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/), [luggage rules](https://chinaarrival.xyz/rail/luggage-rules/).
+
+Common questions
+
+## Questions visitors ask
+
+**Which major Chinese airports have a train station at the terminal?**
+
+Shanghai Hongqiao is the classic case: the airport sits in the same transport hub as the high-speed railway station, so you walk between them. Beijing Daxing has an intercity rail station under the terminal, and both Chengdu Shuangliu and Chengdu Tianfu have railway stations connected directly to the terminals.
+
+**What is the fastest way into Shanghai city centre from Pudong Airport?**
+
+The maglev runs from Pudong Airport to Longyang Road in about eight minutes, where you change to Metro Lines 2, 7, 16 or 18. Metro Line 2 also runs directly from the airport but takes much longer. The maglev generally operates from early morning to around 21:40.
+
+**What if my arrival airport has no train link?**
+
+Use the airport express metro line or a taxi. Beijing Capital Airport, for example, has no high-speed rail station and relies on its Airport Express metro line into the north-east of the city; many smaller gateway airports are similar. Check your route before landing rather than assuming a train exists.
+
 ## Buying China Train Tickets: 12306, Payment and Changes
 
 URL: https://chinaarrival.xyz/rail/buying-tickets/
@@ -5139,6 +5302,85 @@ Yes, within limits. A power bank must show clear rated-energy labelling of 100 w
 **What happens if my suitcase is overweight or oversized?**
 
 You will usually be asked to consign the excess through the station's luggage service before boarding rather than carrying it into the carriage. Allow extra time at the station, keep essentials in a small bag, and note that some cross-border services do not offer checked luggage at all.
+
+## China Sleeper Trains: Hard Sleeper, Soft Sleeper and Berths
+
+URL: https://chinaarrival.xyz/rail/sleeper/
+
+# Sleeping your way across China
+
+An overnight train saves a hotel night and keeps your days for travelling. The choice is simple once you know the three words: hard, soft and deluxe.
+
+Guide verified 2026-12-04
+- Book early — lower berths go first
+
+## The three sleeper classes
+
+- Hard sleeper (硬卧): the budget option. Carriages are laid out as eleven semi-open sections of six berths — upper, middle and lower, facing each other across an aisle — with no doors. A pillow and blanket are provided, but the mattress is thin and the space is shared with strangers.
+
+- Soft sleeper (软卧): four berths in a lockable compartment with two levels. You share with three others, the bedding is thicker, and there is a reading light and small table. Quieter and more secure than a hard sleeper, at roughly one and a half to two times the price.
+
+- Deluxe soft sleeper (高级软卧, shown as 高软): a two-berth compartment with a sofa, wardrobe and sometimes a private bathroom and shower; it appears mainly on Z trains and costs close to three times a hard-sleeper fare.
+
+## Picking a berth
+
+- Lower: easiest — you can sit upright, reach the window and keep a bag beside you. It sells out first and costs the most, and during the day other passengers may sit on your bunk.
+
+- Middle: cheaper than the lower but too low to sit up straight; fine for a short hop, awkward for a full night.
+
+- Upper: cheapest and quietest, with nobody using your bed while you are out. The trade-off is climbing up with luggage and very limited headroom.
+
+- Children, older travellers and anyone carrying heavy bags should avoid upper berths; middle and upper bunks have safety straps or rails on most trainsets.
+
+## Which trains and which labels
+
+- Conventional overnight trains carry the letters Z (直达特快), T (特快) and K (快速); Z services are usually the fastest and best maintained, K the slowest and cheapest.
+
+- Some overnight D and G high-speed trains run as sleeper services too, sold as soft sleeper, first-class sleeper (一等卧) or second-class sleeper (二等卧) rather than the conventional names.
+
+- On 12306 the options appear as hard sleeper, soft sleeper, deluxe soft sleeper, first-class sleeper and second-class sleeper; choose by class label, not by train letter alone.
+
+- Fares vary widely by distance and trainset: a deluxe compartment can approach a mid-range hotel room for a long route, while a hard-sleeper upper berth stays cheaper than most hostels.
+
+## On the night itself
+
+- Your ticket names one berth; keep the passport used at booking with you, because staff check documents during the night.
+
+- Lock valuables in the compartment locker or keep them in a small bag strapped to you; lock the door when you leave the compartment.
+
+- Bring earplugs, an eye mask, toiletries and a phone charger. Toilets are at the ends of the carriage; hot water for instant noodles is available nearby.
+
+- Crew usually offer a wake-up service and will announce the arrival station; set an alarm as backup and confirm the stop with staff before dozing off.
+
+- Carriages are air-conditioned and can run cold at night — pack a layer even in summer.
+
+Scope note: berth layouts, class labels and fares reflect published 12306 practice and railway reporting up to the verification date. Trainsets and formations change with the timetable — check the exact service on 12306 when booking.
+
+## Sources
+
+- [China Railway 12306](https://www.12306.cn/) — timetables, berth types and fares for overnight services.
+
+- [CCTV — deluxe soft sleeper layout and 12306 response](https://news.cctv.com/2026/02/08/ARTILC8wJhPRzzFprzYYvFmo260208.shtml) (two-berth compartments, some with private bathrooms).
+
+- [TopChinaTravel — accommodation conditions on Chinese trains](https://www.topchinatravel.com/customer-center/accommodation-conditions-on-the-train.htm) (carriage layouts and berth advice).
+
+- Related guides: [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/), [buying tickets](https://chinaarrival.xyz/rail/buying-tickets/), [luggage rules](https://chinaarrival.xyz/rail/luggage-rules/).
+
+Common questions
+
+## Questions visitors ask
+
+**What is the difference between a hard sleeper and a soft sleeper?**
+
+A hard sleeper is an open-plan carriage of six-berth compartments with no door; a soft sleeper is a lockable four-berth compartment with two levels. Hard sleepers carry roughly sixty-six passengers per car, soft sleepers about thirty-six, and soft berths cost more for the privacy, thicker bedding and quieter space.
+
+**How do I choose an upper, middle or lower berth?**
+
+Lower berths are the most convenient — you can sit up, use the window and keep belongings beside you — but cost the most and are usually the first to sell out. Middle berths are awkward for sitting upright. Upper berths are cheapest and quietest, with the least headroom and the most climbing.
+
+**Which train letters run overnight sleepers?**
+
+Look for Z (direct express), T (express) and K (fast) services on conventional lines, plus overnight D and G high-speed trains that offer soft-sleeper and second-class sleeper berths. On 12306 the seat types appear as hard sleeper, soft sleeper, deluxe soft sleeper, first-class sleeper and second-class sleeper.
 
 ## Search | China Arrival Guide
 

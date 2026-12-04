@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 61 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 64 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -63,6 +63,9 @@ This file is the plain-text edition of all 61 pages of https://chinaarrival.xyz,
 - [Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/)
 - [Methodology, sources and change log | China Arrival Guide](https://chinaarrival.xyz/methodology/)
 - [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://chinaarrival.xyz/policy-log/)
+- [Buying China Train Tickets: 12306, Payment and Changes](https://chinaarrival.xyz/rail/buying-tickets/)
+- [China High-Speed Rail Basics: Trains, Seats and Passports](https://chinaarrival.xyz/rail/high-speed-basics/)
+- [Rail Identity Verification for Foreign Passports in China](https://chinaarrival.xyz/rail/id-verification/)
 - [Search | China Arrival Guide](https://chinaarrival.xyz/search/)
 - [China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide](https://chinaarrival.xyz/tools/currency-converter/)
 - [China Packing Checklist: Documents and Apps | China Arrival Guide](https://chinaarrival.xyz/tools/packing-checklist/)
@@ -2225,6 +2228,18 @@ Rail identity verification and tickets, metro tap-in with foreign cards, taxis, 
 
 Journey times on the flagship corridor, which stations to use in each city, fare ranges and booking with a foreign passport.
 ](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/)[
+- Transport
+
+### High-speed rail basics
+
+G, D and C train types, real-name tickets, foreign-passport verification, station flow, seat classes and luggage rules.
+](https://chinaarrival.xyz/rail/high-speed-basics/)[
+- Transport
+
+### Buying train tickets
+
+12306 app and station counters, accepted documents, overseas cards, group limits, refunds and changes.
+](https://chinaarrival.xyz/rail/buying-tickets/)[
 - Destinations
 
 ### Chengdu Panda Base
@@ -2362,7 +2377,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -3285,7 +3300,7 @@ China Railway runs real-name ticketing, so a foreign passport must be verified b
 
 - In person: bring your valid passport to a station ticket counter.
 
-Once verified, buy online (domestic and overseas bank cards, plus mobile payment apps are accepted) or at the counter. At the station, use the automated gates with your passport where available, or the manual lane; keep the booking reference handy.
+Once verified, buy online (domestic and overseas bank cards, plus mobile payment apps are accepted) or at the counter. At the station, use the automated gates with your passport where available, or the manual lane; keep the booking reference handy. For train types, seat classes, luggage allowances and the full station flow, see our [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/).
 
 ## Metro: tap your card where it is enabled
 
@@ -4809,6 +4824,231 @@ No. Any change to a country list, day count or threshold is logged here with the
 **How often is the dataset updated?**
 
 When an official source changes. Routine checks happen weekly; corrections flagged by readers or by re-reading a source are applied within one working day and then recorded.
+
+## Buying China Train Tickets: 12306, Payment and Changes
+
+URL: https://chinaarrival.xyz/rail/buying-tickets/
+
+# Buying China train tickets as a foreigner
+
+Everything runs through 12306 and one real-name formality. Get that done early and the rest is ordinary online shopping.
+
+Guide verified 2026-12-04
+- Verify your passport before the ticket sale window opens
+
+## Channels
+
+- 12306 website or app is the railway's own channel and usually the easiest: search by city names, pick a train, add travellers, pay, receive an e-ticket.
+
+- Station counters accept passports and cards; useful if online verification fails or you need help with seat choices. Bring the passport used for booking.
+
+- Authorised agencies and travel apps resell the same inventory, sometimes with English interfaces and added service fees; they are convenient but add a middle layer when something goes wrong.
+
+- Be wary of unofficial resellers promising "guaranteed" tickets in peak season — the only way to be certain is a confirmed reservation in your name on 12306.
+
+## Documents and verification
+
+- Accepted documents include the passport and the Foreign Permanent Resident ID Card; at counters, other valid travel documents may be accepted under railway rules.
+
+- Online: register on 12306 and complete identity verification with your name, nationality and passport number; automatic checks usually pass quickly, and passport photo upload is the fallback route. Station windows remain available for in-person verification.
+
+- Self-service ticket machines at stations generally read only Chinese resident ID cards — plan on the app, the counter, or hotel assistance.
+
+- Add each traveller to your 12306 account before booking; a single account can hold a large passenger list, and one order covers multiple seats where available.
+
+## Payment
+
+- Overseas bank cards and mobile payment apps are commonly accepted on 12306; domestic cards and Alipay/WeChat Pay are the default for most users. See [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) for setup notes.
+
+- A failed payment does not hold a seat indefinitely — orders expire, so complete payment promptly or rebook.
+
+- At counters, cards and cash both work in most major stations; smaller stations may prefer mobile payment.
+
+## Changes, refunds and groups
+
+- Refunds and changes are handled in the app or at counters. Fees depend on how long before departure you act, and the exact charge is shown before you confirm.
+
+- Long-distance trains sell out fastest around public holidays — see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/) and book as soon as dates firm up.
+
+- Large groups can use the railway's group-booking service for parties travelling together on the same train; check 12306's current notice for thresholds and lead times.
+
+Scope note: channel, document and payment details reflect widely reported railway practice and official notices; booking limits, fees and verification flows change periodically, so read the current instructions on 12306 when you book.
+
+## Sources
+
+- [Beijing Municipal Government — peak-season ticket buying guidance](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260605_4687803.html) (foreign-passport verification, order and passenger limits).
+
+- [Weihai Human Resources and Social Security Bureau — foreign travellers and rail tickets](https://rsj.weihai.gov.cn/art/2025/7/11/art_45707_5641105.html) (accepted documents and machine limits).
+
+- Related guides: [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
+
+Common questions
+
+## Questions visitors ask
+
+**Where can I buy China train tickets?**
+
+The official channel is 12306 (website or app), which accepts passports after identity verification; station ticket counters and authorised agents also sell tickets. Third-party travel apps resell the same inventory and are convenient but not the railway's own channel.
+
+**Which documents and payment methods are accepted?**
+
+Passports and the Foreign Permanent Resident ID Card are accepted on 12306 and at counters; self-service machines generally read only resident ID cards. Overseas bank cards and mobile wallets usually work for online purchase, with card payment at counters as backup.
+
+**Can I change or refund a ticket?**
+
+Yes. Changes and refunds are handled in the 12306 app or at counters, and fees depend on how far ahead of departure you act — earlier is cheaper. Check the fee shown before confirming, since terms are revised from time to time.
+
+## China High-Speed Rail Basics: Trains, Seats and Passports
+
+URL: https://chinaarrival.xyz/rail/high-speed-basics/
+
+# High-speed rail in China: a foreign visitor's primer
+
+The network is the easiest way to cover long distances — if you know the four things that catch first-timers out.
+
+Guide verified 2026-12-04
+- Real-name tickets: bring the passport used at booking
+
+## Train types: G, D and C
+
+- G-trains (gaotie) are the flagship high-speed services, usually running at 300–350 km/h on dedicated lines; they stop less often and cost more per kilometre.
+
+- D-trains (dongche) cover the wider EMU network at around 200–250 km/h; some overnight D-services use sleeper carriages.
+
+- C-trains (chengji) serve short intercity corridors such as Beijing–Tianjin; they behave like G-trains operationally.
+
+- Faster numbers are not always better: a slower train may depart from a more central station or match your schedule. Check both stations and total journey time on 12306.
+
+## Tickets and real-name rules
+
+- Every ticket is tied to a named traveller and document: the passport or permit you booked with must be carried and scanned at the gate.
+
+- Buy on 12306 (website or app) or through authorised platforms; overseas cards usually work, and mobile wallets are the usual fallback — see [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
+
+- E-tickets are the norm: there is no paper ticket to collect unless you want a reimbursement slip. Show the document at the platform gate instead.
+
+- Child and concession fares follow railway rules based on age; the app applies them when the child is added as a traveller.
+
+## Foreign passports: verify before you book
+
+- Passports are accepted on 12306 online, but first you must complete identity verification. Since late November 2023 this can be done in the app with your details, or by uploading the passport photo page for manual review; station windows still offer in-person checks.
+
+- Self-service ticket machines generally read only Chinese resident ID cards, so plan on the app, a hotel concierge, or a staffed counter.
+
+- Verification can take time during peak periods — finish it before your first planned departure rather than at the platform.
+
+## The station flow
+
+- Arrive 30–45 minutes early; big hub stations involve security screening, a document scan and a walk to the right waiting hall.
+
+- Departure boards show the waiting hall (检票口) for each train; the gate opens 15–30 minutes before departure and closes a few minutes before the train leaves.
+
+- On the platform, cars are numbered and tickets name your car and seat; boarding the wrong end costs time but not money.
+
+## Onboard and luggage
+
+- Seat classes run second, first and business; second class has five seats across and generous legroom, power sockets are common, and dining cars or trolley service operate on long runs.
+
+- Luggage allowances and size limits are published per passenger type; large suitcases go in the racks at the carriage ends. Oversize or overweight items may need to be consigned — check posted notices and 12306 before packing unusual gear.
+
+- Wi-Fi availability varies by trainset; download offline maps and tickets screenshots regardless.
+
+Scope note: train types, verification procedures and allowance figures reflect widely reported railway practice and official notices up to the verification date; schedules, fares and refund terms change several times a year — confirm current details on 12306.
+
+## Sources
+
+- [State Council — online identity verification for foreign passports](https://www.gov.cn/yaowen/liebiao/202311/content_6917541.htm) (National Railway Administration notice, November 2023).
+
+- [China Railway 12306](https://www.12306.cn/) — official timetables, fares and foreign-passport booking rules.
+
+- Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [Beijing–Shanghai rail](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/), [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
+
+Common questions
+
+## Questions visitors ask
+
+**What do the letters G, D and C mean on Chinese trains?**
+
+G denotes the fastest high-speed services (typically 300–350 km/h), D covers lower-speed EMU trains (around 200–250 km/h) and C is used for short intercity services. The letter affects speed, stopping pattern and fare, not safety.
+
+**Can I buy a ticket on 12306 with a foreign passport?**
+
+Yes. Passports are accepted for online booking on the 12306 website or app after identity verification; since November 2023 verification can be done online, or in person at a station window. Self-service ticket machines generally require a Chinese resident ID card, so use the app or a staffed counter.
+
+**How early should I arrive at the station?**
+
+Aim for 30–45 minutes before departure on high-speed routes, longer during holiday peaks or at unfamiliar mega-stations. Gates close a few minutes before departure, and the passport scan adds time.
+
+## Rail Identity Verification for Foreign Passports in China
+
+URL: https://chinaarrival.xyz/rail/id-verification/
+
+# The one formality before you can buy rail tickets
+
+China's railways run real-name ticketing, so every foreign passport must be verified once. Three routes exist — two from your phone, one in person.
+
+Guide verified 2026-12-04
+- Do it days before departure, not at the platform
+
+## The three routes
+
+- Online, automatic: log into 12306 (website or app), enter name, nationality and passport number as prompted. Since late November 2023 this is the standard route, and most passports clear immediately.
+
+- Online, manual: if automatic matching fails, upload a photo of the passport information page. A staff member reviews it, which can take longer — peak periods add delay.
+
+- In person: bring the original passport to a station ticket counter. Staff verify on the spot and can issue tickets in the same visit, which makes this the reliable fallback.
+
+## What "verified" actually covers
+
+- Verification ties your name and document number to your 12306 account; it does not store a ticket or a seat.
+
+- After verification you can book, change and refund like any other user, subject to normal sale windows and train availability.
+
+- At the station, expect the same real-name scan at the gate: carry the passport used at booking, because the ticket is worthless without the matching document.
+
+## When verification goes wrong
+
+- Name mismatch: the system compares exactly what you typed with the passport machine-readable zone — initials, hyphens and diacritics all matter. Copy the passport, not a visa or residence permit.
+
+- Document condition: an expired passport, or one that the reader cannot resolve, will stall; renew first or use the counter.
+
+- Photo upload: blurry, cropped or glare-covered images fail manual review. Photograph the whole information page flat, in good light, with all four corners visible.
+
+- App issues: update 12306, check camera permissions, and try the website version before assuming rejection.
+
+## Permanent residents and other documents
+
+- The Foreign Permanent Resident ID Card is accepted for online registration and booking, and its holders can pass station gates self-service like Chinese ID-card users.
+
+- Some other valid travel documents are accepted at counters under railway rules; a passport remains the simplest document for short-term visitors.
+
+- Hong Kong, Macao and Taiwan travellers have their own permit flows at stations and on 12306 — see the [getting around](https://chinaarrival.xyz/guides/getting-around/) overview.
+
+Scope note: verification routes and acceptable documents reflect official notices and widely reported practice up to the verification date. Rules and app interfaces change; if your case is unusual, treat the station counter as the authoritative fallback.
+
+## Sources
+
+- [State Council — online identity verification for foreign passports](https://www.gov.cn/yaowen/liebiao/202311/content_6917541.htm) (National Railway Administration notice, November 2023).
+
+- [Weihai Human Resources and Social Security Bureau — foreign travellers and rail tickets](https://rsj.weihai.gov.cn/art/2025/7/11/art_45707_5641105.html) (documents and machine limits).
+
+- Related guides: [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/), [buying tickets](https://chinaarrival.xyz/rail/buying-tickets/), [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+Common questions
+
+## Questions visitors ask
+
+**How do I verify my passport for Chinese rail travel?**
+
+Log into the 12306 website or app and enter your name, nationality and passport number; the system usually verifies automatically. If it cannot, upload a clear photo of the passport information page for manual review, or bring the original passport to a station ticket counter.
+
+**Why does my verification keep failing?**
+
+The most common causes are a name that does not match the passport exactly, an expired document, a blurry or cropped passport photo, or an app version that lacks permission. Fix the data and retry once; if it still fails, go to a staffed counter with the original passport.
+
+**Does the Foreign Permanent Resident ID Card work instead?**
+
+Yes. The card is designed for the same online and self-service flow as a Chinese resident ID: register and book online, then pass station gates with the card itself — no manual lane needed.
 
 ## Search | China Arrival Guide
 

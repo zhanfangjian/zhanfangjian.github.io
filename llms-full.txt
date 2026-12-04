@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 38 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 39 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -29,6 +29,7 @@ This file is the plain-text edition of all 38 pages of https://chinaarrival.xyz,
 - [Getting Around China: Trains, Metro, Taxis | China Arrival Guide](https://chinaarrival.xyz/guides/getting-around/)
 - [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://chinaarrival.xyz/guides/great-wall/)
 - [Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide](https://chinaarrival.xyz/guides/hainan-visa-free/)
+- [Health Declaration for China: Current Entry Rules | China Arrival Guide](https://chinaarrival.xyz/guides/health-declaration/)
 - [Language and Translation in China: Apps & VPN | China Arrival Guide](https://chinaarrival.xyz/guides/language-and-translation/)
 - [Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide](https://chinaarrival.xyz/guides/pay-in-china/)
 - [The Ancient Silk Road in China: Route and Cities | China Arrival Guide](https://chinaarrival.xyz/guides/silk-road/)
@@ -1048,6 +1049,12 @@ The seven public holidays and the lunar festivals, what closes or fills up durin
 
 Red versus green channel, the USD 5,000 cash limit, the RMB 5,000 duty-free allowance, prohibited items and when to declare.
 ](https://chinaarrival.xyz/guides/china-customs-declaration/)[
+- Rules
+
+### Health declaration
+
+No routine health code since November 2023; when symptoms require declaration, how screening works and how temporary epidemic notices apply.
+](https://chinaarrival.xyz/guides/health-declaration/)[
 - Planning
 
 ### Budgeting a China trip
@@ -1089,7 +1096,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -1917,6 +1924,73 @@ No. Entry and exit must be through Hainan Province's open ports, and your stay i
 **Is the Hainan list the same as the 240-hour transit list?**
 
 No. Hainan covers 61 countries with entry and exit through Hainan only; the 240-hour transit covers 57 countries, requires an onward ticket to a third country or region, and spans 24 provinces. Some nationalities appear on both lists.
+
+## Health Declaration for China: Current Entry Rules | China Arrival Guide
+
+URL: https://chinaarrival.xyz/guides/health-declaration/
+
+# Health declaration
+
+No routine health code is needed at Chinese ports — but honesty about symptoms is the one rule that never went away.
+
+Rules verified 2026-12-04
+- Epidemic notices can tighten this — check before flying
+
+## The baseline: no routine declaration
+
+- Since 1 November 2023, inbound and outbound travellers are exempt from filling in the official health declaration card (the "black code" era ended).
+
+- No pre-departure test or health-code app is part of normal entry any more — you proceed straight to immigration and customs channels.
+
+## When you must declare
+
+- Fever, cough, breathing difficulty, vomiting, diarrhoea, rash or unexplained bleeding on arrival — or a diagnosed infectious disease.
+
+- In these cases, declare proactively to customs officers; expect temperature checks, an epidemiological interview and possibly sampling.
+
+- Concealment or evasion is treated seriously: administrative liability, and criminal liability where a quarantinable disease spreads or is put at risk.
+
+## Temporary epidemic notices
+
+- Customs can issue time-limited announcements that restore declaration duties for travellers from affected countries during specific outbreaks.
+
+- A current example: the Ebola-related notice effective 18 November 2026, requiring proactive declaration from travellers who have been in affected countries within 21 days before entry and show related symptoms.
+
+- These notices carry expiry dates and are published on the customs website — treat them as part of pre-flight checks for routes through affected regions.
+
+## If you become ill
+
+- On the plane: tell the cabin crew before landing so ground quarantine arrangements can start.
+
+- At the port: find a customs officer at the quarantine desk or red channel and state your condition plainly.
+
+- Bring medication routines with you rather than improvising — prescription rules are covered in [customs declaration](https://chinaarrival.xyz/guides/china-customs-declaration/).
+
+Scope note: this page summarises the standing health-declaration regime and its announcement mechanism. Epidemic measures change on short notice, so confirm current GACC notices on [customs.gov.cn](http://www.customs.gov.cn/) shortly before departure.
+
+## Sources
+
+- General Administration of Customs announcement No. 151 (2023): exemption from the health declaration card from 1 November 2023 — full text hosted at [gov.cn](https://www.gov.cn/zhengce/zhengceku/202310/content_6912923.htm).
+
+- GACC epidemic-prevention announcements, incl. No. 156 (2026) on Ebola — [customs.gov.cn](http://www.customs.gov.cn/).
+
+- Related entry rules: [customs declaration](https://chinaarrival.xyz/guides/china-customs-declaration/).
+
+Common questions
+
+## Questions visitors ask
+
+**Do I need a health code or health declaration to enter China?**
+
+No routine health declaration or health code is required for entry. Since 1 November 2023 inbound and outbound travellers are exempt from filling in the health declaration card, but anyone with fever, cough, breathing difficulty, vomiting, diarrhoea, rash or unexplained bleeding — or a diagnosed infectious disease — must declare proactively to customs.
+
+**What happens if I arrive with symptoms?**
+
+Symptomatic travellers are screened through temperature checks, epidemiological inquiry and sampling under frontier quarantine procedures. Declaring honestly is required; concealing or evading quarantine carries legal liability, including criminal responsibility for spreading a quarantinable disease.
+
+**Can health declaration rules change again?**
+
+Yes. During specific outbreaks customs issues time-limited announcements requiring travellers from affected countries — for example the Ebola-related notice effective 18 November 2026 — so check the General Administration of Customs notices before flying.
 
 ## Language and Translation in China: Apps & VPN | China Arrival Guide
 

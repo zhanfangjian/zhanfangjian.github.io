@@ -28,6 +28,7 @@
 - [Best time to visit](/guides/best-time-to-visit/): seasonal trade-offs across the main regions.
 - [China festival calendar](/guides/china-festival-calendar/): the seven public holidays and lunar festivals, what closes or fills up during each, and how far ahead to book.
 - [China customs declaration](/guides/china-customs-declaration/): red versus green channel, the USD 5,000 cash limit, duty-free allowance, prohibited items and when to declare.
+- [Health declaration](/guides/health-declaration/): no routine health code since November 2023, when symptoms require declaration, and how temporary epidemic notices work.
 - [Trip budget](/guides/trip-budget/): indicative daily costs by travel style and city tier, payment tips and a sample one-week planning envelope.
 - [Staying safe in China](/guides/staying-safe/): visitor-targeted scams and how to defuse them, emergency numbers, document habits and consular help.
 - [Travel insurance for China](/guides/travel-insurance/): the clauses that matter (medical limit, evacuation, exclusions) and claim-saving paperwork.

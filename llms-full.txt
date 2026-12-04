@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 50 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 53 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -15,8 +15,11 @@ This file is the plain-text edition of all 50 pages of https://chinaarrival.xyz,
 - [Guangxi Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangxi/)
 - [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangzhou/)
 - [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guilin/)
+- [Hainan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hainan/)
 - [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hangzhou/)
+- [Jiuzhaigou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/jiuzhaigou/)
 - [Kunming Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/kunming/)
+- [Leshan and Mount Emei Starter Guide | China Arrival Guide](https://chinaarrival.xyz/destinations/leshan-emeishan/)
 - [Lijiang Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/lijiang/)
 - [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
 - [Shangri-La Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shangri-la/)
@@ -367,6 +370,24 @@ Rainforest parks, Dai culture and the Mekong riverfront at Yunnan's far southern
 
 The mild Spring City gateway to Yunnan, with Stone Forest day trips and high-speed rail west toward Dali and Lijiang.
 ](https://chinaarrival.xyz/destinations/kunming/)[
+- South coast
+
+### Hainan
+
+China's southern island province: Sanya resort beaches, Haikou, duty-free shopping and a 61-country visa-free scheme.
+](https://chinaarrival.xyz/destinations/hainan/)[
+- Sichuan
+
+### Jiuzhaigou
+
+Turquoise lakes and travertine falls in a high Sichuan valley, visited on the shuttle-bus loop with advance reservations.
+](https://chinaarrival.xyz/destinations/jiuzhaigou/)[
+- Sichuan
+
+### Leshan & Mount Emei
+
+The 71-metre Giant Buddha and the Golden Summit temples, both within a short rail ride of Chengdu.
+](https://chinaarrival.xyz/destinations/leshan-emeishan/)[
 - Southwest
 
 ### Sichuan & Chongqing
@@ -386,7 +407,7 @@ The Li River karst around Guilin and Yangshuo, countryside cycling, plus Beihai 
 Electronics markets, theme parks and a young skyline beside Hong Kong, with high-speed rail between the two cities.
 ](https://chinaarrival.xyz/destinations/shenzhen/)
 
-## The eighteen at a glance
+## The twenty-one at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -436,6 +457,15 @@ Days and arrival notes are summarised from each city page; season notes generali
 | [Kunming](https://chinaarrival.xyz/destinations/kunming/) | 2 nights
 +1 Stone Forest | Changshui International (KMG); HSR west to Dali (~2 h) and Lijiang | Stone Forest, Dianchi Lake, Green Lake Park, Western Hills cableway | Mild most of the year; Jun–Aug rain, dry bright winter | Dali · Lijiang · Xishuangbanna
 
+| [Hainan](https://chinaarrival.xyz/destinations/hainan/) | 4–5 nights
++1 inland day | Sanya Phoenix (SYX), Haikou Meilan (HAK); island ring railway; Qiongzhou ferries | Yalong Bay and Haitang Bay beaches, Haikou old streets, Yanoda rainforest, duty-free malls | Oct–Apr dry & warm; May–Sep hot, humid, typhoon risk | Sanya · Haikou · Wanning/Riyue Bay
+
+| [Jiuzhaigou](https://chinaarrival.xyz/destinations/jiuzhaigou/) | 1 park day
++1 travel night | Jiuzhai Huanglong Airport (JZH); bus or transfer from Chengdu ~8–9 h | Five-Colour Pond, Nuorilang Falls, Long Lake, Panda Lake, Tibetan villages | Late Sep–mid Nov best colour; winter quieter, some trails closed | Chengdu · Huanglong · Songpan
+
+| [Leshan & Mount Emei](https://chinaarrival.xyz/destinations/leshan-emeishan/) | 2 days
+1 if half-day | HSR from Chengdu ~1 h to Leshan/Emeishan stations; sightseeing buses and cable car on the mountain | Giant Buddha, Golden Summit, Baoguo and Wannian temples, wild macaques | Spring & autumn clearest; summer humid, winter icy steps | Chengdu · Emeishan
+
 | [Sichuan & Chongqing](https://chinaarrival.xyz/destinations/sichuan-chongqing/) | 5–7 days
 +2 for Jiuzhaigou | Chengdu Tianfu/Shuangliu, Chongqing Jiangbei; dense HSR between the two cities | Pandas, teahouses, Leshan Giant Buddha, Mount Emei temples, river-city Chongqing | Spring & autumn kindest; summers hot and humid | Chengdu · Chongqing · Yangtze cruise
 
@@ -457,7 +487,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Eighteen starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, Kunming, Dali, Lijiang, Shangri-La, Xishuangbanna, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Twenty-one starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, Kunming, Dali, Lijiang, Shangri-La, Xishuangbanna, Hainan, Jiuzhaigou, Leshan & Mount Emei, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -932,6 +962,85 @@ Guilin is among the open ports for China's 240-hour visa-free transit, so it can
 
 Guilin Liangjiang International Airport (KWL), with high-speed rail connections through the region as well; flights arrive mostly from major Chinese hubs and some international points.
 
+## Hainan Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/hainan/
+
+# Hainan: a starter guide
+
+China's southernmost island province offers resort beaches, rainforest highlands and duty-free shopping — with a separate visa-free scheme for many passports.
+
+Guide verified 2026-12-04
+- 61-country 30-day waiver applies only within Hainan
+
+## What draws people here
+
+- Sanya: the classic beach base — Yalong Bay, Haitang Bay and the city bays, with resorts, water sports and a busy night market.
+
+- Haikou: the provincial capital on the north coast, with old arcade streets, volcano geology nearby and a slower local rhythm.
+
+- Yanoda Rainforest: a forest park inland from Sanya with canopy walks and valley scenery, useful when the afternoon heat makes the beach uncomfortable.
+
+- Bo'ao and the east coast: the conference-town beach strip and surf spots around Wanning and Riyue Bay, favoured by board riders.
+
+- Duty-free shopping: Hainan runs offshore duty-free allowances with dedicated malls in Sanya and Haikou; rules and limits change, so check current policy before budgeting.
+
+## A realistic four-to-five-day plan
+
+- Day one: arrive into Sanya or Haikou and settle in; keep the first afternoon off the midday sun.
+
+- Day two: beach time in Sanya — Yalong Bay or Haitang Bay — with a sunset dinner by the water.
+
+- Day three: Yanoda rainforest or a highland walk, then duty-free shopping or a night market.
+
+- Day four: drive or take the island ring rail toward Wanning and Riyue Bay for a quieter coastline.
+
+- Day five (optional): return via Haikou for the old town and volcano park before flying out.
+
+## Getting there and around
+
+- Air: Sanya Phoenix (SYX) and Haikou Meilan (HAK) are the main gateways, with dense domestic links and some international services.
+
+- Island rail: the eastern ring railway connects Haikou, Wanning, Sanya and the airport towns, making car-free travel realistic.
+
+- Ferry: passenger ferries connect the island with the mainland across the Qiongzhou Strait, mainly from Zhanjiang side ports.
+
+- Entry rules: confirm whether your nationality uses the Hainan waiver or a visa — read the [Hainan visa-free guide](https://chinaarrival.xyz/guides/hainan-visa-free/).
+
+## Season and budget
+
+- Season: October–April is dry and warm; May–September is hot, humid and typhoon-prone, with lower hotel rates.
+
+- Money: resort belts carry tier-one prices while local meals and east-coast stays run cheaper; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Holidays: Spring Festival and National Day week fill flights and beachfront hotels — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: the Hainan waiver restricts movement to Hainan Province and changes periodically, as do duty-free allowances and flight schedules; verify both with official sources before booking.
+
+## Sources
+
+- [Hainan Provincial People's Government](https://www.hainan.gov.cn/) — official notices on entry schemes, duty-free policy and transport.
+
+- Practical entry facts cross-referenced with the [Hainan visa-free guide](https://chinaarrival.xyz/guides/hainan-visa-free/), [getting around](https://chinaarrival.xyz/guides/getting-around/) and [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
+
+- Attraction and ferry status changes often — check each operator's current arrangements before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days should I spend in Hainan?**
+
+Four to five nights covers one resort base such as Sanya plus an inland day; a longer stay works if you split between Sanya, Haikou and the east-coast towns or use the island's rail loop.
+
+**Can I enter Hainan without a Chinese visa?**
+
+Ordinary passport holders from 61 listed countries can enter Hainan visa-free for up to 30 days for tourism and similar purposes, with entry and exit through Hainan only — see our full Hainan visa-free guide for the country list and exclusions.
+
+**When is the best season for Hainan?**
+
+October to April brings dry, warm beach weather; May to September is hotter, more humid and prone to typhoons, but prices drop and rain usually comes in short bursts.
+
 ## Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide
 
 URL: https://chinaarrival.xyz/destinations/hangzhou/
@@ -994,6 +1103,85 @@ High-speed rail makes it technically possible, but West Lake deserves a slower p
 **Which airport serves Hangzhou?**
 
 Hangzhou Xiaoshan International Airport (HGH), connected to the city by metro and airport bus. The high-speed rail station links Hangzhou with Shanghai, Nanjing and other Yangtze Delta cities.
+
+## Jiuzhaigou Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/jiuzhaigou/
+
+# Jiuzhaigou: a starter guide
+
+A high-altitude valley of turquoise lakes, travertine falls and Tibetan villages — one of China's most famous scenery parks, run on a strict reservation system.
+
+Guide verified 2026-12-04
+- No on-site tickets — reserve online before you travel
+
+## What draws people here
+
+- The three valleys: the park fans out along the Shuzheng, Rize and Zechawa valleys, linked by shuttle buses with boardwalks between stops.
+
+- Five-Colour Pond (Wucai Chi): the compact, famously coloured pool that photographs best in clear daylight.
+
+- Nuorilang Falls: the broad central waterfall, with viewpoints on both sides of the valley.
+
+- Long Lake and Panda Lake: the highest and deepest stops on the Zechawa side, with travertine shallows.
+
+- Tibetan villages: the surrounding townships offer guesthouses, prayer flags and local food beyond the park gates.
+
+## A realistic plan
+
+- Day zero: arrive from Chengdu or by flight into Jiuzhai Huanglong Airport and sleep at the park entrance area.
+
+- Park day: enter at opening time, ride the shuttle to the top, then walk down-valley between stops; allow six to eight hours.
+
+- Optional second day: explore nearby Huanglong's travertine terraces or the Tibetan towns when flights force a schedule change.
+
+- Altitude note: the valley ranges roughly 2,000 to 3,100 metres; pace yourself on stairs and keep warm in early morning.
+
+## Getting there and around
+
+- Air: Jiuzhai Huanglong Airport (JZH) has links with Chengdu, Chongqing, Xi'an and other hubs; flight plus short transfer beats the long road when days are short.
+
+- Road: tourist buses and private transfers run from Chengdu in roughly eight to nine hours over mountain roads — expect delays in rain or snow.
+
+- Inside the park: shuttle buses cover the valley distances and are included in the practical calculation of any visit; walking fills the gaps.
+
+- With Chengdu: pair Jiuzhaigou with panda and hotpot stops — see our [Chengdu guide](https://chinaarrival.xyz/destinations/chengdu/).
+
+## Tickets, season and budget
+
+- Tickets: peak season runs 1 April–15 November with ticket plus shuttle in the region of 280 yuan per person; off-season (16 November–31 March) drops to about 160 yuan — confirm exact figures before booking.
+
+- Booking window: reservations open up to fourteen days ahead through the official channels, with daily visitor caps of roughly 41,000 in peak season.
+
+- Season: late September–mid November gives clear air and autumn colour; winter is cheaper but some trails close under the seasonal rotation.
+
+- Money: park entry dominates the cost; guesthouse prices outside the gate vary sharply with season — see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+Scope note: trail openings rotate for ecological conservation and shuttle schedules change with season; verify the park's current notices through its official channels before travelling.
+
+## Sources
+
+- [Jiuzhaigou Scenic Area official website](https://www.jiuzhai.com/) — opening notices, ticket policy and seasonal rotations.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Sichuan & Chongqing region guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
+
+- Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Jiuzhaigou?**
+
+The valley itself is one full day inside the park on the shuttle-bus loop; most visitors add a night before or after for travel from Chengdu, so plan two nights minimum.
+
+**Do I need to book Jiuzhaigou tickets in advance?**
+
+Yes. There is no on-site ticket sales; entry is by real-name reservation through the official channels up to fourteen days ahead, and peak-season dates can sell out around National Day week.
+
+**When is the best season to visit Jiuzhaigou?**
+
+Late September to mid November brings clear air and autumn colour; winter is quieter with lower off-season prices and some trails closed for ecological rotation, so check current notices.
 
 ## Kunming Starter Guide for Foreign Visitors | China Arrival Guide
 
@@ -1071,6 +1259,83 @@ The city sits near 1,900 metres. Most visitors feel little at first, but take th
 **How do I get from Kunming to Dali and Lijiang?**
 
 High-speed trains run from Kunming to Dali in roughly two hours and continue toward Lijiang; foreign passports need identity verification before travel — see our getting around guide.
+
+## Leshan and Mount Emei Starter Guide | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/leshan-emeishan/
+
+# Leshan & Mount Emei: a starter guide
+
+Two Sichuan landmarks within easy reach of Chengdu: the tallest stone Buddha in the world and one of China's four sacred Buddhist mountains.
+
+Guide verified 2026-12-04
+- Mount Emei's summit sits above 3,000 m — dress warm
+
+## What draws people here
+
+- Leshan Giant Buddha: the 71-metre Tang-dynasty statue carved into the cliff where two rivers meet; view it from the riverside walk or from a short boat trip.
+
+- Mount Emei (Emeishan): a UNESCO-listed sacred mountain with forested slopes, temples and the Golden Summit above the clouds.
+
+- Temples on the mountain: Baoguo, Wannian and the way stations up the pilgrim path give the climb its rhythm.
+
+- Wild monkeys: the reserve's macaques are famous and persistent — keep food packed away and do not feed them.
+
+- Riverside Leshan town: cross-bridge tofu and riverside meals after a morning at the Buddha.
+
+## A realistic two-day plan
+
+- Day one: arrive from Chengdu by high-speed rail, spend the afternoon at the Giant Buddha, sleep in Leshan or continue up the mountain.
+
+- Day two: climb or ride the mountain route — bus to the cableway area, walk the upper trails and summit views, descend by evening.
+
+- Short version: choose one site — the Buddha as a half-day add-on to Chengdu, or Mount Emei as an overnight trip.
+
+- With pandas: pair this leg with the Chengdu panda base and hotpot — see our [Chengdu guide](https://chinaarrival.xyz/destinations/chengdu/).
+
+## Getting there and around
+
+- Rail: high-speed trains from Chengdu reach Leshan and Emeishan stations in about an hour; foreign passports need identity verification first — see [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+- On the mountain: official sightseeing buses link the gate, temple stops and the cableway area; schedule changes with season.
+
+- Cable car: the upper cableway saves the long stair climb to the Golden Summit area when time or knees are short.
+
+- Guided options: day tours from Chengdu bundle transport and entry, which suits tight itineraries.
+
+## Season and budget
+
+- Season: spring and autumn give clear sightlines; summer is humid and wet under forest cover; winter brings ice on the steps and summit frost.
+
+- Money: separate park and transport fees apply at both sites — check current prices before travel; see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Holidays: National Day week crowds the Buddha's narrow walkways — book train and rooms early, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: mountain paths, cableway hours and entry arrangements change with weather and conservation notices; verify each site's current status through official channels before travelling.
+
+## Sources
+
+- [Leshan Municipal People's Government](https://www.leshan.gov.cn/) — official notices for the city and its scenic areas.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Sichuan & Chongqing region guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
+
+- Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days do I need for Leshan and Mount Emei?**
+
+Two days is comfortable: half a day for the Leshan Giant Buddha, then an overnight or two-day climb on Mount Emei ending at the Golden Summit; travellers short on time can pick one site.
+
+**Can I see both sites in one day from Chengdu?**
+
+It is rushed but possible with a private transfer: Giant Buddha in the morning, Mount Emei's Baoguo area and cableway in the afternoon. A full Golden Summit visit needs the extra day.
+
+**Is Mount Emei hard to climb?**
+
+The classic walking route runs roughly fifty kilometres of steps over two days; most visitors now take sightseeing buses and cable cars between key temples and save their legs for the final climb to the summit.
 
 ## Lijiang Starter Guide for Foreign Visitors | China Arrival Guide
 

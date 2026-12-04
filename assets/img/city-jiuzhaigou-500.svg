@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef6f8"/>
+      <stop offset="1" stop-color="#d8e9ee"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fa8b8"/>
+      <stop offset="1" stop-color="#4c7b8a"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd0cf"/>
+      <stop offset="1" stop-color="#2f8f8b"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f6b4f"/>
+      <stop offset="1" stop-color="#1d4a37"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="396" cy="72" r="30" fill="#f3e2b3"/>
+  <path d="M0,188 L92,116 L162,180 L252,84 L348,192 L412,134 L500,220 L500,333 L0,333 Z" fill="url(#ridge)" opacity="0.85"/>
+  <path d="M0,226 Q120,210 250,224 T500,220 L500,268 L0,268 Z" fill="url(#lake)"/>
+  <path d="M0,268 L80,238 L160,272 L240,232 L330,276 L420,240 L500,272 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#16333a" letter-spacing="4">JIUZHAIGOU</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#3d5f68" letter-spacing="2">FIVE-COLOUR POND · NUORILANG FALLS · LONG LAKE · PANDA LAKE</text>
+</svg>

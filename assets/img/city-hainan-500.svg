@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f4f7"/>
+      <stop offset="1" stop-color="#cbe4ee"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fa9bd"/>
+      <stop offset="1" stop-color="#2f7d96"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8dfc2"/>
+      <stop offset="1" stop-color="#d3c29b"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="120" cy="80" r="32" fill="#f3e6bb"/>
+  <path d="M0,190 L70,150 L140,184 L215,132 L300,190 L375,146 L500,198 L500,230 L0,230 Z" fill="url(#sea)" opacity="0.85"/>
+  <path d="M0,230 L90,206 L180,228 L280,198 L380,226 L500,210 L500,333 L0,333 Z" fill="url(#sea)"/>
+  <path d="M0,300 Q120,278 250,298 T500,292 L500,333 L0,333 Z" fill="url(#sand)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#123440" letter-spacing="4">HAINAN</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#3a5c68" letter-spacing="2">SANYA · HAIKOU · BO'AO · YANODA RAINFOREST</text>
+</svg>

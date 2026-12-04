@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef4f7"/>
+      <stop offset="1" stop-color="#d6e6ec"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8aa7b2"/>
+      <stop offset="1" stop-color="#5a7c89"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#41695c"/>
+      <stop offset="1" stop-color="#2a4a3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="400" cy="74" r="30" fill="#efe4c2"/>
+  <path d="M0,196 L90,122 L160,182 L250,88 L345,196 L410,134 L500,220 L500,333 L0,333 Z" fill="url(#ridge)" opacity="0.85"/>
+  <path d="M0,260 L72,206 L142,258 L218,192 L302,268 L382,214 L500,286 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#173240" letter-spacing="3">LESHAN &amp; EMEI</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#40606e" letter-spacing="2">GIANT BUDDHA · GOLDEN SUMMIT · BAOGUO TEMPLE · MONKEYS</text>
+</svg>

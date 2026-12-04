@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 37 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 38 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -21,6 +21,7 @@ This file is the plain-text edition of all 37 pages of https://chinaarrival.xyz,
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
 - [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
 - [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://chinaarrival.xyz/guides/best-time-to-visit/)
+- [China Customs on Arrival: Red vs Green Channel | China Arrival Guide](https://chinaarrival.xyz/guides/china-customs-declaration/)
 - [China Festival Calendar: Holidays and Travel | China Arrival Guide](https://chinaarrival.xyz/guides/china-festival-calendar/)
 - [China Visa Application Guide: Types, Documents and Process](https://chinaarrival.xyz/guides/china-visa-application/)
 - [Travelling in China with Children: Practical Planning Notes](https://chinaarrival.xyz/guides/china-with-kids/)
@@ -946,7 +947,7 @@ The practical library
 
 The topics that decide whether a China trip runs smoothly. Each guide is built from primary sources and carries a visible verification date.
 
-All guides verified 2026-12-03
+All guides verified 2026-12-04
 
 ## All guides
 
@@ -1041,6 +1042,12 @@ Season by season: weather strengths, summer heat and typhoon exposure, winter bu
 
 The seven public holidays and the lunar festivals, what closes or fills up during each, and how far ahead to book rail and hotels.
 ](https://chinaarrival.xyz/guides/china-festival-calendar/)[
+- Rules
+
+### China customs declaration
+
+Red versus green channel, the USD 5,000 cash limit, the RMB 5,000 duty-free allowance, prohibited items and when to declare.
+](https://chinaarrival.xyz/guides/china-customs-declaration/)[
 - Planning
 
 ### Budgeting a China trip
@@ -1082,7 +1089,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -1298,6 +1305,79 @@ If you can, yes. National Day in early October and the Lunar New Year period pro
 **How hot is China in summer, and is it stormy?**
 
 Southern and central cities can be very hot and humid from June to August, while the southeast coast carries typhoon risk mainly from July to September. Summer is nevertheless the prime season for high-altitude regions such as Yunnan and Qinghai and for the far northeast.
+
+## China Customs on Arrival: Red vs Green Channel | China Arrival Guide
+
+URL: https://chinaarrival.xyz/guides/china-customs-declaration/
+
+# China customs declaration
+
+Two channels, a few hard limits, and one rule that settles every doubtful case: if unsure, declare.
+
+Rules verified 2026-12-04
+- Limits change — confirm before flying
+
+## Red channel or green channel
+
+- Green (nothing to declare): for travellers with no goods over the allowances and no restricted items.
+
+- Red (declaration): for cash above the limit, trade or commercial goods, items you plan to leave in China (rather than take back), and anything you cannot confidently classify.
+
+- Signs are bilingual at major ports; officers at the channel entrance will redirect you if you pick wrong — picking red when unsure costs minutes, picking green wrongly can cost much more.
+
+## The limits that matter
+
+- Foreign currency cash: up to USD 5,000 equivalent travels with you without a declaration; above that, declare.
+
+- Renminbi cash: RMB 20,000 per person per entry.
+
+- Personal goods allowance: personal effects in reasonable quantities plus a RMB 5,000 duty-free allowance on imported articles for personal use at the port.
+
+- Keep receipts for cameras, laptops, watches and jewellery — officers may ask proof that expensive items are personal, not for resale.
+
+## Prohibited and restricted
+
+- Fresh fruit, vegetables, meat and dairy products, seeds and live plants (quarantine risk).
+
+- Endangered-species products (ivory, certain shells and traditional medicines containing protected ingredients — CITES rules apply even in tiny amounts).
+
+- Narcotics, psychotropic substances, weapons and ammunition, counterfeit currency and pirated goods.
+
+- Printed or digital material deemed harmful to public order — keep a normal traveller profile and you will not meet this in practice.
+
+## Before you land
+
+- Some airports accept an advance declaration through the customs service mini-program (search your app store for the official 海关旅客通关服务 tool) — it shortens the red-channel queue.
+
+- Declare-to-stay items: if you bring professional equipment, trade samples or large amounts of medication, declare on arrival rather than arguing later.
+
+- Group travel: one declaration form can cover a family travelling together, but cash limits apply per person.
+
+Scope note: this page states long-standing general rules for personal travellers. Limits, enforcement emphasis and declaration procedures are adjusted periodically by the General Administration of Customs. Check current notices on [customs.gov.cn](http://www.customs.gov.cn/) before flying.
+
+## Sources
+
+- [General Administration of Customs of China](http://www.customs.gov.cn/) — authoritative rules, allowances and announcements.
+
+- Departure tax refund is covered separately: see [tax refund](https://chinaarrival.xyz/guides/tax-refund/).
+
+- Entry permission itself: [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
+
+Common questions
+
+## Questions visitors ask
+
+**Which channel should I take at Chinese customs?**
+
+If you have nothing to declare — no goods over the duty-free allowance, no restricted or prohibited items — use the green (nothing-to-declare) channel. If you carry cash above the limit, goods for commercial use, or anything you are unsure about, use the red (declaration) channel. When in doubt, declare.
+
+**How much cash can I bring into China without declaring it?**
+
+Travellers may bring foreign currency cash up to USD 5,000 equivalent without a declaration; amounts above that must be declared. Renminbi cash is limited to RMB 20,000 per person per entry. Traveller's cheques and other negotiable instruments are not subject to the cash limit.
+
+**What is the duty-free allowance for personal goods?**
+
+Personal effects for your own use in reasonable quantities enter duty-free. In addition, inbound travellers generally benefit from a RMB 5,000 duty-free allowance on imported articles for personal use at ports of entry. Higher-value goods may be assessed duties, so keep receipts for expensive items.
 
 ## China Festival Calendar: Holidays and Travel | China Arrival Guide
 

@@ -5,8 +5,29 @@
   <id>https://chinaarrival.xyz/</id>
   <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/"/>
   <link rel="self" type="application/atom+xml" href="https://chinaarrival.xyz/atom.xml"/>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>China Arrival Guide</name></author>
+  <entry>
+    <title>The Ancient Silk Road in China: Route and Cities | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/guides/silk-road/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/silk-road/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>The Chinese Silk Road from Xi'an to Kashgar: cities along the Hexi Corridor, days needed, rail versus flying and permits. Last verified 2026-12-03.</summary>
+  </entry>
+  <entry>
+    <title>China Festival Calendar: Holidays and Travel | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/guides/china-festival-calendar/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/china-festival-calendar/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Chinese public holidays and lunar festivals, and how each affects travel: crowds, prices, closures and booking timing. Last verified 2026-12-03.</summary>
+  </entry>
+  <entry>
+    <title>Guides for Foreign Visitors to China | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/guides/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Practical guides for visiting China: paying, connectivity, transport, stay, customs, holiday timing and Silk Road routes — each sourced, dated and current.</summary>
+  </entry>
   <entry>
     <title>China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/tools/visa-checker/</id>
@@ -169,13 +190,6 @@
     <summary>Accommodation registration: hotels file for hotel stays; non-hotel stays must be filed within 24 hours via the 12367 app or s.nia.gov.cn. Last verified 2026-11-26.</summary>
   </entry>
   <entry>
-    <title>Guides for Foreign Visitors to China | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/guides/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Practical guides for visiting China: paying, connectivity, transport, accommodation, holiday timing and Silk Road routes — each sourced, dated and current.</summary>
-  </entry>
-  <entry>
     <title>Xi'an Starter Guide for Foreign Visitors | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/destinations/xian/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/xian/"/>
@@ -253,17 +267,10 @@
     <summary>Source-linked guides to China's entry rules and practical travel: visa-free eligibility, payments, connectivity, transport and accommodation, kept current.</summary>
   </entry>
   <entry>
-    <title>The Ancient Silk Road in China: Route and Cities | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/guides/silk-road/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/silk-road/"/>
+    <title>China Customs on Arrival: Red vs Green Channel | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/guides/china-customs-declaration/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/china-customs-declaration/"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>The Chinese Silk Road from Xi'an to Kashgar: cities along the Hexi Corridor, days needed, rail versus flying and permits. Last verified 2026-12-03.</summary>
-  </entry>
-  <entry>
-    <title>China Festival Calendar: Holidays and Travel | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/guides/china-festival-calendar/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/china-festival-calendar/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Chinese public holidays and lunar festivals, and how each affects travel: crowds, prices, closures and booking timing. Last verified 2026-12-03.</summary>
+    <summary>Chinese customs channels at arrival explained: red vs green channel, cash limits, duty-free allowance and what must be declared. Last verified 2026-12-04.</summary>
   </entry>
 </feed>

@@ -43,6 +43,13 @@
     <summary>How to buy China train tickets as a foreigner: 12306 app and counters, accepted documents, payments, group limits, refunds and changes. Last verified 2026-12-04.</summary>
   </entry>
   <entry>
+    <title>Airport Rail Links in China: Trains from Major Airports</title>
+    <id>https://chinaarrival.xyz/rail/airport-rail-links/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/rail/airport-rail-links/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>China airport rail links: same-hub high-speed stations, airport expresses and maglev, with journey times for Beijing, Shanghai and Chengdu. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
     <title>Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days</title>
     <id>https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/"/>
@@ -134,11 +141,25 @@
     <summary>Beijing–Shanghai high-speed trains: journey times, station choices, fare levels and booking tips for foreign travellers. Last verified 2026-12-04.</summary>
   </entry>
   <entry>
+    <title>Arriving at a Chinese Airport: After Landing | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/guides/arriving-at-airports/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/arriving-at-airports/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Arriving at a major Chinese airport: immigration and documents, baggage and customs channels, and getting into the city. Last verified 2026-11-26.</summary>
+  </entry>
+  <entry>
     <title>Guides for Foreign Visitors to China | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/guides/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/"/>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Practical guides for visiting China: paying, connectivity, transport, stay, customs, holiday timing and Silk Road routes — each sourced, dated and current.</summary>
+  </entry>
+  <entry>
+    <title>China Metro Cards and Foreign Bank Cards at the Gate</title>
+    <id>https://chinaarrival.xyz/faq/metro-cards/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/faq/metro-cards/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>China metro payment: tapping foreign bank cards in Beijing, Shanghai and Shenzhen, plus city transit apps and single-journey tickets. Last verified 2026-12-04.</summary>
   </entry>
   <entry>
     <title>Yunnan Starter Guide for Foreign Visitors | China Arrival Guide</title>
@@ -414,13 +435,6 @@
     <summary>When to visit China by season: spring and autumn strengths, summer heat and typhoons, winter on a budget, and holiday-week crowds. Last verified 2026-11-26.</summary>
   </entry>
   <entry>
-    <title>Arriving at a Chinese Airport: After Landing | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/guides/arriving-at-airports/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/arriving-at-airports/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Arriving at a major Chinese airport: immigration and documents, baggage and customs channels, and getting into the city. Last verified 2026-11-26.</summary>
-  </entry>
-  <entry>
     <title>Accommodation Rules in China: 24-Hour Filing | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/guides/accommodation-registration/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/accommodation-registration/"/>
@@ -468,19 +482,5 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/"/>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Source-linked guides to China's entry rules and practical travel: visa-free eligibility, payments, connectivity, transport and accommodation, kept current.</summary>
-  </entry>
-  <entry>
-    <title>Airport Rail Links in China: Trains from Major Airports</title>
-    <id>https://chinaarrival.xyz/rail/airport-rail-links/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/rail/airport-rail-links/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>China airport rail links: same-hub high-speed stations, airport expresses and maglev, with journey times for Beijing, Shanghai and Chengdu. Last verified 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>China Metro Cards and Foreign Bank Cards at the Gate</title>
-    <id>https://chinaarrival.xyz/faq/metro-cards/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/faq/metro-cards/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>China metro payment: tapping foreign bank cards in Beijing, Shanghai and Shenzhen, plus city transit apps and single-journey tickets. Last verified 2026-12-04.</summary>
   </entry>
 </feed>

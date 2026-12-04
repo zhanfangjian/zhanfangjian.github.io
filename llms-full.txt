@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 53 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 54 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -28,6 +28,7 @@ This file is the plain-text edition of all 53 pages of https://chinaarrival.xyz,
 - [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/suzhou/)
 - [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xian/)
 - [Xishuangbanna Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xishuangbanna/)
+- [Yangshuo Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yangshuo/)
 - [Yunnan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yunnan/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
@@ -322,6 +323,12 @@ Canton's dim sum and old trading quarters, a modern skyline on the Pearl River, 
 
 Karst towers along the Li River, cave systems and cycling through rice-field country in Guangxi.
 ](https://chinaarrival.xyz/destinations/guilin/)[
+- Southwest
+
+### Yangshuo
+
+The Li River bend from the twenty-yuan note, countryside cycling loops and the Impression evening show.
+](https://chinaarrival.xyz/destinations/yangshuo/)[
 - West
 
 ### Chongqing
@@ -407,7 +414,7 @@ The Li River karst around Guilin and Yangshuo, countryside cycling, plus Beihai 
 Electronics markets, theme parks and a young skyline beside Hong Kong, with high-speed rail between the two cities.
 ](https://chinaarrival.xyz/destinations/shenzhen/)
 
-## The twenty-one at a glance
+## The twenty-two at a glance
 
 Days and arrival notes are summarised from each city page; season notes generalise the regional guidance in the [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) guide; pairings follow the gateway and high-speed-rail facts on those city pages.
 
@@ -432,6 +439,9 @@ Days and arrival notes are summarised from each city page; season notes generali
 
 | [Guilin & Yangshuo](https://chinaarrival.xyz/destinations/guilin/) | 3 comfortable
 2 if skipping the city | Liangjiang International (KWL); many route via Guangzhou, Shenzhen or Chongqing | Li River karst, caves, countryside cycling in Guangxi | Mild damp winters; hot humid summers | Via Guangzhou, Shenzhen or Chongqing
+
+| [Yangshuo](https://chinaarrival.xyz/destinations/yangshuo/) | 2–3 days
++1 for Xingping | Direct HSR on the Guiyang–Guangzhou line; bus ~1 h from Guilin; Li River cruise arrival | Li River bend, Moon Hill, West Street, countryside cycle loops, Impression show | Apr–Oct lush fields; winter clear views, cooler weather | Guilin · Xingping · Beihai
 
 | [Chongqing](https://chinaarrival.xyz/destinations/chongqing/) | 2 days
 3 with a day trip | Jiangbei International (CKG); HSR to Chengdu, Guiyang, Xi’an | Cliffside streets, hotpot, night skyline, Three Gorges cruise start | Summer hot and humid; autumn kinder | Chengdu · Yangtze cruise nights
@@ -487,7 +497,7 @@ Common questions
 
 **Which cities do you cover?**
 
-Twenty-one starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Chongqing, Suzhou, Kunming, Dali, Lijiang, Shangri-La, Xishuangbanna, Hainan, Jiuzhaigou, Leshan & Mount Emei, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
+Twenty-two starter pages: Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Shenzhen, Guilin and Yangshuo, Yangshuo, Chongqing, Suzhou, Kunming, Dali, Lijiang, Shangri-La, Xishuangbanna, Hainan, Jiuzhaigou, Leshan & Mount Emei, the Yunnan region, the Sichuan–Chongqing region and the Guangxi region. Each gives what draws visitors, how to arrive, how many days are realistic and the seasonal trade-offs.
 
 **Are the city recommendations official advice?**
 
@@ -1910,6 +1920,83 @@ November to April is dry and comfortable; May to October brings heat, heavy afte
 **How do I get there from Kunming?**
 
 Domestic flights from Kunming to Xishuangbanna Gasa Airport (JHG) are the fastest option; overnight buses also run, and foreign-passport booking follows the same rules as elsewhere — see our getting around guide.
+
+## Yangshuo Starter Guide for Foreign Visitors | China Arrival Guide
+
+URL: https://chinaarrival.xyz/destinations/yangshuo/
+
+# Yangshuo: a starter guide
+
+A small karst-and-river town that has drawn painters, climbers and cyclists for decades — best seen slowly, on two wheels or on foot.
+
+Guide verified 2026-12-04
+- Most countryside sights are reached by bike or e-bike
+
+## What draws people here
+
+- The Li River bend: the great curve near Xingping is the view printed on the twenty-yuan note; riverside paths and viewpoints give the classic photograph.
+
+- West Street: the pedestrian lane of old shop-houses, cafés and bars — busy at night, calmer in early morning.
+
+- Countryside lanes: cycling between rice fields, bamboo groves and village bridges is the standard way to see the towers up close.
+
+- Moon Hill: the natural arch on the road south of town, a short climb with a panoramic view from the top.
+
+- Impression Liu Sanjie: the large outdoor evening show staged on the river by the director of the 2008 Olympic opening ceremony.
+
+## A realistic two-to-three-day plan
+
+- Day one: arrive from Guilin, settle in, walk West Street and the riverside at sunset.
+
+- Day two: cycle the Yulong Bridge and Moon Hill loop, with lunch in a village; watch the Impression show in the evening.
+
+- Day three (optional): head to Xingping for the river bend and a raft view, then continue toward Guilin or Beihai.
+
+- With Guilin: pair the town with the city's caves and lakes — see our [Guilin & Yangshuo guide](https://chinaarrival.xyz/destinations/guilin/).
+
+## Getting there and around
+
+- Rail: Yangshuo station sits on the Guiyang–Guangzhou high-speed line, with direct services from Guilin and Guangzhou — foreign passports need identity verification first, see [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+- Bus: regular coaches run between Guilin and Yangshuo in about an hour; the bus station is close to the town centre.
+
+- River cruise: the Guilin-to-Yangshuo Li River cruise is the scenic arrival option; schedules and operators change seasonally.
+
+- In town: bikes and e-bikes rent everywhere; car traffic is limited, so plan routes around the marked lanes.
+
+## Season and budget
+
+- Season: April–October gives warm weather and lush fields; winter is cooler and quieter with clearer tower views on dry days.
+
+- Money: guesthouse beds and local meals run below Guilin city prices; the show ticket is the main big purchase — see the [trip budget](https://chinaarrival.xyz/guides/trip-budget/) guide.
+
+- Holidays: National Day week crowds West Street and the riverfront — book ahead, see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/).
+
+Scope note: riverside paths, bicycle rental rules and show schedules change with season and management notices; verify each before planning the day.
+
+## Sources
+
+- [Guangxi Zhuang Autonomous Region Government](https://www.gxzf.gov.cn/) — official regional notices and heritage-area updates.
+
+- Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Guangxi region guide](https://chinaarrival.xyz/destinations/guangxi/).
+
+- Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Common questions
+
+## Questions visitors ask
+
+**How many days should I spend in Yangshuo?**
+
+Two to three days covers West Street, one countryside cycle loop and the Impression evening show; add a day for Xingping, the river bend famous from the twenty-yuan note design.
+
+**Is Yangshuo expensive for travellers?**
+
+Not by tier-one standards: guesthouses and local meals run well below Guilin city prices, though riverside hotels and the big-ticket show push the top end up during holidays.
+
+**How do I get to Yangshuo from Guilin?**
+
+High-speed rail reaches Yangshuo station directly, buses run downriver in about an hour, and the classic Li River cruise arrives as part of the trip — see our getting around guide for booking notes.
 
 ## Yunnan Starter Guide for Foreign Visitors | China Arrival Guide
 

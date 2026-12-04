@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333" viewBox="0 0 500 333">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0f4ec"/>
+      <stop offset="1" stop-color="#d8e7cf"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8aa56f"/>
+      <stop offset="1" stop-color="#5a7a4c"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#79b6b4"/>
+      <stop offset="1" stop-color="#3d8b8c"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f6040"/>
+      <stop offset="1" stop-color="#1e422c"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="333" fill="url(#sky)"/>
+  <circle cx="130" cy="78" r="30" fill="#f2e6ba"/>
+  <path d="M0,190 L80,130 L150,186 L240,96 L340,190 L410,140 L500,196 L500,250 L0,250 Z" fill="url(#ridge)" opacity="0.85"/>
+  <path d="M0,250 Q120,232 250,248 T500,244 L500,286 L0,286 Z" fill="url(#river)"/>
+  <path d="M0,286 L80,258 L160,290 L240,254 L330,292 L420,260 L500,290 L500,333 L0,333 Z" fill="url(#front)"/>
+  <text x="26" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#193221" letter-spacing="4">YANGSHUO</text>
+  <text x="26" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#3d5c46" letter-spacing="2">LI RIVER · MOON HILL · YULONG BRIDGE · WEST STREET</text>
+</svg>

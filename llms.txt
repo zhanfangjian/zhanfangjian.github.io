@@ -24,6 +24,7 @@
 - [Paying in China](/guides/pay-in-china/): mobile wallets as the default, card and cash fallbacks, and where payments still go wrong.
 - [Getting around](/guides/getting-around/): high-speed rail formalities, metro tap-entry, taxis and ride-hailing.
 - [Beijing–Shanghai high-speed rail](/guides/beijing-shanghai-high-speed-rail/): journey times on the flagship corridor, Beijing South vs Shanghai Hongqiao stations, fare ranges and foreign-passport booking.
+- [Chengdu Panda Base](/guides/chengdu-panda-base/): ticket prices, real-name reservation up to fourteen days ahead, opening hours and foreign-passport entry at the gate.
 - [Language and translation](/guides/language-and-translation/): what to prepare offline and where machine translation fails.
 - [Departure tax refund](/guides/tax-refund/): thresholds, rates, the process and common mistakes, with an indicative calculator.
 - [Tipping and etiquette](/guides/tipping-and-etiquette/): what is expected, what is not, and practical manners.
@@ -45,8 +46,8 @@
 
 ## Cities
 
-- [City starter guides](/destinations/): the twenty-one-page overview with days, arrivals and comparison notes.
-- [Beijing](/destinations/beijing/), [Shanghai](/destinations/shanghai/), [Chengdu](/destinations/chengdu/), [Xi'an](/destinations/xian/), [Hangzhou](/destinations/hangzhou/), [Guangzhou](/destinations/guangzhou/), [Shenzhen](/destinations/shenzhen/), [Guilin & Yangshuo](/destinations/guilin/), [Chongqing](/destinations/chongqing/), [Suzhou](/destinations/suzhou/), [Kunming](/destinations/kunming/), [Dali](/destinations/dali/), [Lijiang](/destinations/lijiang/), [Shangri-La](/destinations/shangri-la/), [Xishuangbanna](/destinations/xishuangbanna/), [Hainan](/destinations/hainan/), [Jiuzhaigou](/destinations/jiuzhaigou/), [Leshan & Mount Emei](/destinations/leshan-emeishan/), [Yunnan](/destinations/yunnan/), [Sichuan & Chongqing](/destinations/sichuan-chongqing/) and [Guangxi](/destinations/guangxi/).
+- [City starter guides](/destinations/): the twenty-two-page overview with days, arrivals and comparison notes.
+- [Beijing](/destinations/beijing/), [Shanghai](/destinations/shanghai/), [Chengdu](/destinations/chengdu/), [Xi'an](/destinations/xian/), [Hangzhou](/destinations/hangzhou/), [Guangzhou](/destinations/guangzhou/), [Shenzhen](/destinations/shenzhen/), [Guilin & Yangshuo](/destinations/guilin/), [Yangshuo](/destinations/yangshuo/), [Chongqing](/destinations/chongqing/), [Suzhou](/destinations/suzhou/), [Kunming](/destinations/kunming/), [Dali](/destinations/dali/), [Lijiang](/destinations/lijiang/), [Shangri-La](/destinations/shangri-la/), [Xishuangbanna](/destinations/xishuangbanna/), [Hainan](/destinations/hainan/), [Jiuzhaigou](/destinations/jiuzhaigou/), [Leshan & Mount Emei](/destinations/leshan-emeishan/), [Yunnan](/destinations/yunnan/), [Sichuan & Chongqing](/destinations/sichuan-chongqing/) and [Guangxi](/destinations/guangxi/).
 
 ## Standards and changes
 

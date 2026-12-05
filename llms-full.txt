@@ -270,6 +270,24 @@ Classical gardens, canal lanes, silk heritage and water towns.
 
 How we work: every policy page carries a visible last-verified date and links back to primary sources — mainly the National Immigration Administration and the Ministry of Foreign Affairs. See the [full methodology](https://chinaarrival.xyz/methodology/) and the [change log](https://chinaarrival.xyz/methodology/#changelog), including how to report an error.
 
+The wider network
+
+## Specialist sites in this series
+
+- [China Transit Hub](https://visa.chinaarrival.xyz/) — visa-free transit and entry schemes by nationality.
+
+- [Pay & Connect China](https://pay.chinaarrival.xyz/) — foreign cards, wallets, ATMs, eSIM and SIM.
+
+- [Beijing & Shanghai Guide](https://rail.chinaarrival.xyz/) — the high-speed corridor and its two end cities.
+
+- [China Trip Tools](https://tools.chinaarrival.xyz/) — trip builder, budget, currency and rail-time tools.
+
+- [West China Cities Guide](https://west.chinaarrival.xyz/) — Chengdu, Chongqing, Kunming, Xi'an, Urumqi and Lhasa.
+
+- [South China Coast](https://south.chinaarrival.xyz/) — Guilin, Yangshuo, Beihai and Hainan.
+
+- [China Turismo](https://turismo.chinaarrival.xyz/) — the same practical guidance in Spanish and Portuguese.
+
 Common questions
 
 ## Questions visitors ask

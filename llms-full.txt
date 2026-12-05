@@ -4071,6 +4071,8 @@ Scope note: section characterisations and transport suggestions are editorial ju
 
 - Entry-permission notes on this page follow the national policy dataset in [our methodology](https://chinaarrival.xyz/methodology/); check your own case with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
+Deeper coverage: the [Beijing–Shanghai City Guide](https://rail.chinaarrival.xyz/) covers the Wall as a Beijing day trip: [Great Wall and Ming Tombs day trips](https://rail.chinaarrival.xyz/beijing/day-trips/).
+
 Common questions
 
 ## Questions visitors ask
@@ -4490,6 +4492,8 @@ Scope note: this page describes a general travel route and practical patterns. B
 - Climate context for the best season: [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
 
 - City-level detail: individual destination pages under [Destinations](https://chinaarrival.xyz/destinations/).
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers the western end of the route: [Urumqi — bazaars, museums and Silk Road journeys](https://west.chinaarrival.xyz/urumqi/).
 
 Common questions
 

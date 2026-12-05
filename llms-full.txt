@@ -1344,6 +1344,8 @@ Scope note: attraction descriptions and time suggestions are editorial judgement
 
 - Next door, the [Suzhou pages](https://chinaarrival.xyz/destinations/suzhou/) cover the gardens and canals.
 
+Deeper coverage: the dedicated corridor guide at [Beijing & Shanghai Guide](https://rail.chinaarrival.xyz/) adds rail stations, tickets and city itineraries.
+
 Common questions
 
 ## Questions visitors ask
@@ -2044,6 +2046,8 @@ Scope note: attraction descriptions and time suggestions are editorial judgement
 - [Suzhou Municipal Government](https://www.suzhou.gov.cn) — official notices on city services and heritage sites.
 
 - Most visitors arrive from next-door [Shanghai](https://chinaarrival.xyz/destinations/shanghai/), covered as its own page.
+
+Deeper coverage: the dedicated corridor guide at [Beijing & Shanghai Guide](https://rail.chinaarrival.xyz/) adds rail stations, tickets and city itineraries.
 
 Common questions
 

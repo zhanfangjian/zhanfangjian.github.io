@@ -2681,6 +2681,8 @@ A port visa is issued at designated ports by exit-entry authorities for eligible
 
 Apply to the local exit-entry administration for a stay permit or replacement visa on a reasonable ground before you overstay. In December 2026 Shanghai granted an S2 medical visa to a family whose child needed continued hospital treatment after entering visa-free. Waiting instead risks fines, detention and removal.
 
+Deeper coverage: the [China Transit Hub](https://visa.chinaarrival.xyz/) keeps a running answer on [visa on arrival](https://visa.chinaarrival.xyz/faq/visa-on-arrival/) and when it does not apply.
+
 ## Guides for Foreign Visitors to China | China Arrival Guide
 
 URL: https://chinaarrival.xyz/guides/
@@ -3722,6 +3724,8 @@ Yes in most cases: stations provide lifts or staff assistance between platforms 
 **Is Chinese street food safe for children?**
 
 Children are more sensitive to unfamiliar food and water, so favour freshly cooked, served-hot dishes at busy stalls, drink bottled or boiled water only, and carry familiar snacks for days when nothing looks appealing. A travel health appointment before departure settles the personal questions.
+
+Deeper coverage:[China First Visit](https://first.chinaarrival.xyz/) works through the first-trip questions — documents, adapters, packing and pacing — in one place.
 
 ## Chongqing Hongya Cave Guide: Lights, Views and Entry
 
@@ -4922,6 +4926,8 @@ No — mobile wallets cover most daily spending once an overseas card is linked.
 
 A common planning envelope for two mid-range travellers runs from roughly six to ten thousand yuan including accommodation and internal transport, excluding international flights. Hostels and local meals can cut it substantially; comfort hotels and domestic flights push it up.
 
+Deeper coverage:[China Trip Tools](https://tools.chinaarrival.xyz/) has a [budget estimator](https://tools.chinaarrival.xyz/tools/budget-estimator/) that turns these daily ranges into a trip total.
+
 ## Chengdu and Chongqing in 5 Days: Rail, Highlights and Order
 
 URL: https://chinaarrival.xyz/loops/chengdu-chongqing-5d/
@@ -4986,6 +4992,8 @@ Yes for the highlights — two to three days in Chengdu including the panda base
 **Which city should I visit first?**
 
 Either order works by rail. Many visitors start in Chengdu because its airport is better connected internationally, finish in Chongqing and fly out of Jiangbei, but the reverse is equally simple.
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) breaks the same Chengdu–Chongqing pairing into daily stages on its [loop page](https://west.chinaarrival.xyz/chengdu/chengdu-chongqing-loop/).
 
 ## Guilin, Yangshuo and Beihai in 8 Days: River to Coast
 
@@ -5059,6 +5067,8 @@ Yes, if weather cooperates: the volcanic coast, Crocodile Hill and basalt cliffs
 **How many days does this loop need?**
 
 Eight days is comfortable with two nights in Yangshuo and two to three on the coast. Six to seven days works if you shorten Yangshuo or skip Weizhou; do not cut both the cruise and the island.
+
+Deeper coverage: the [South China Coast](https://south.chinaarrival.xyz/) guide goes deeper on [Yangshuo](https://south.chinaarrival.xyz/yangshuo/) and [Beihai](https://south.chinaarrival.xyz/beihai/), including the river-to-coast transport legs.
 
 ## Yunnan Loop: Kunming–Dali–Lijiang–Shangri-La in 7 Days
 
@@ -5449,6 +5459,8 @@ Download the official e-CNY app from your app store, register with an overseas m
 **Where can I spend e-CNY, and what are the limits?**
 
 At merchants, ticket machines and transport services that display the e-CNY acceptance mark — covering malls, chain restaurants, attractions and city transport pilots such as Shanghai's metro hard-wallet gate tap-in. Wallet balance and transaction limits depend on the tier you choose, so check the current figures inside the app before relying on it.
+
+Deeper coverage:[Pay & Connect China](https://pay.chinaarrival.xyz/) covers e-CNY alongside cards, wallets and ATMs, with the same source-by-source approach.
 
 ## Policy Change Log — Entry Rules and Measures
 
@@ -6206,6 +6218,8 @@ Visa and Mastercard work at major hotels, department stores and airport counters
 
 Yes, carry some yuan notes. Mobile payment dominates cities, yet cash remains legal tender and is still the simplest option for market stalls, temples, rural areas, taxis in smaller cities and as a fallback when a phone or network fails.
 
+Deeper coverage: the standalone version lives on [China Trip Tools](https://tools.chinaarrival.xyz/): [currency converter](https://tools.chinaarrival.xyz/tools/currency-converter/).
+
 ## China Packing Checklist: Documents and Apps
 
 URL: https://chinaarrival.xyz/tools/packing-checklist/
@@ -6286,6 +6300,8 @@ Offline maps, a translation app with downloaded language packs, your ride-hailin
 
 Enough yuan for a day or two of taxis, stalls and small shops, plus at least one foreign card as backup. Mobile wallets cover most urban spending once an overseas card is linked; see our currency converter for dated reference rates.
 
+Deeper coverage: the standalone version lives on [China Trip Tools](https://tools.chinaarrival.xyz/): [packing checklist](https://tools.chinaarrival.xyz/tools/packing-checklist/).
+
 ## China Visa Checker 2026 — Can You Enter Visa-Free?
 
 URL: https://chinaarrival.xyz/tools/visa-checker/
@@ -6345,3 +6361,5 @@ Up to 240 hours (10 days) across 24 provinces, entering through one of 65 design
 **Is Hainan visa-free for foreign tourists?**
 
 Nationals of 61 countries may enter Hainan without a visa for up to 30 days, entering and leaving through Hainan ports and staying within Hainan Province. Work and study are excluded.
+
+Deeper coverage: the standalone version lives on [China Trip Tools](https://tools.chinaarrival.xyz/): [visa eligibility checker](https://tools.chinaarrival.xyz/tools/visa-checker/).

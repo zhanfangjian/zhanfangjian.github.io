@@ -76,7 +76,7 @@ This file is the plain-text edition of all 74 pages of https://chinaarrival.xyz,
 - [China Train Luggage Rules: Weight, Size and Forbidden Items](https://chinaarrival.xyz/rail/luggage-rules/)
 - [China Train Refunds and Changes: Fees, Deadlines and Rules](https://chinaarrival.xyz/rail/refund-change/)
 - [China Sleeper Trains: Hard Sleeper, Soft Sleeper and Berths](https://chinaarrival.xyz/rail/sleeper/)
-- [Search | China Arrival Guide](https://chinaarrival.xyz/search/)
+- [Search All Guides, Destinations and Tools | China Arrival Guide](https://chinaarrival.xyz/search/)
 - [China Currency Converter 2026 — CNY to USD/EUR/GBP](https://chinaarrival.xyz/tools/currency-converter/)
 - [China Packing Checklist: Documents and Apps](https://chinaarrival.xyz/tools/packing-checklist/)
 - [China Visa Checker 2026 — Can You Enter Visa-Free?](https://chinaarrival.xyz/tools/visa-checker/)
@@ -5974,7 +5974,7 @@ Lower berths are the most convenient — you can sit up, use the window and keep
 
 Look for Z (direct express), T (express) and K (fast) services on conventional lines, plus overnight D and G high-speed trains that offer soft-sleeper and second-class sleeper berths. On 12306 the seat types appear as hard sleeper, soft sleeper, deluxe soft sleeper, first-class sleeper and second-class sleeper.
 
-## Search | China Arrival Guide
+## Search All Guides, Destinations and Tools | China Arrival Guide
 
 URL: https://chinaarrival.xyz/search/
 
@@ -5989,6 +5989,10 @@ Index built 2026-11-29 · 2026-11-29
 What are you looking for?
 
 Search
+
+## What you can search
+
+Guides on entry rules, transport, payment, SIM cards and tax refunds; destination pages for major cities; and tools such as the visa checker, currency converter and packing checklist.
 
 ## China Currency Converter 2026 — CNY to USD/EUR/GBP
 

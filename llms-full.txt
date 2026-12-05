@@ -981,6 +981,8 @@ Scope note: lakeshore roadwork, boat schedules and scenic-area rules change with
 
 - Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
 
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) walks Dali as part of its [Kunming–Dali–Lijiang six-day loop](https://west.chinaarrival.xyz/kunming/kunming-dali-lijiang-loop/), with pacing and altitude notes.
+
 Common questions
 
 ## Questions visitors ask
@@ -1051,6 +1053,8 @@ Scope note: this page covers the mainstream Guilin–Yangshuo circuit and the Be
 - Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
 
 - City-level detail lives on the [Guilin & Yangshuo](https://chinaarrival.xyz/destinations/guilin/) page.
+
+Deeper coverage: the [South China Coast](https://south.chinaarrival.xyz/) guide covers the karst end of Guangxi around [Guilin and Yangshuo](https://south.chinaarrival.xyz/guilin/).
 
 Common questions
 
@@ -1611,6 +1615,8 @@ Scope note: mountain paths, cableway hours and entry arrangements change with we
 
 - Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
 
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) devotes a Chengdu day-trip page to [Leshan and Mount Emei](https://west.chinaarrival.xyz/chengdu/day-trips/), alongside Dujiangyan.
+
 Common questions
 
 ## Questions visitors ask
@@ -1689,6 +1695,8 @@ Scope note: mountain cable-car capacity, old-town conservation rules and shuttle
 - Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
 
 - Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers Lijiang inside its [Kunming–Dali–Lijiang six-day loop](https://west.chinaarrival.xyz/kunming/kunming-dali-lijiang-loop/).
 
 Common questions
 
@@ -1849,6 +1857,8 @@ Scope note: altitude affects everyone differently, and scenic-area transport plu
 - Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
 
 - Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) treats Shangri-La as the high end of its [Kunming–Dali–Lijiang six-day loop](https://west.chinaarrival.xyz/kunming/kunming-dali-lijiang-loop/).
 
 Common questions
 
@@ -2393,6 +2403,8 @@ Scope note: this page summarises the mainstream tourist circuit. Areas near Yunn
 
 - Attraction opening status changes often — verify each site's current hours through its official mini-program before travelling.
 
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers Yunnan’s core rail corridor in more depth: [Kunming–Dali–Lijiang six-day loop](https://west.chinaarrival.xyz/kunming/kunming-dali-lijiang-loop/).
+
 Common questions
 
 ## Questions visitors ask
@@ -2463,6 +2475,8 @@ Scope note: coverage dates and card schemes come from municipal government notic
 - [Shanghai metro payment services for CIIE](http://news.10jqka.com.cn/20261203/c682487150.shtml) (whole-network bank card and digital-yuan wallet tap-in).
 
 - Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [paying in China](https://chinaarrival.xyz/guides/pay-in-china/), [airport rail links](https://chinaarrival.xyz/rail/airport-rail-links/).
+
+Deeper coverage: the [Beijing–Shanghai City Guide](https://rail.chinaarrival.xyz/) shows how metro gates and foreign cards work at [Beijing’s airports and metro](https://rail.chinaarrival.xyz/beijing/practical-transport/).
 
 Common questions
 
@@ -2545,6 +2559,8 @@ Scope note: app features and taxi payment hardware change quickly and vary by ci
 
 - Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [paying in China](https://chinaarrival.xyz/guides/pay-in-china/), [metro cards and payment](https://chinaarrival.xyz/faq/metro-cards/), [airport rail links](https://chinaarrival.xyz/rail/airport-rail-links/).
 
+Deeper coverage: the [Beijing–Shanghai City Guide](https://rail.chinaarrival.xyz/) explains Shanghai’s [metro, maglev and taxi setup](https://rail.chinaarrival.xyz/shanghai/practical-transport/) for foreign visitors.
+
 Common questions
 
 ## Questions visitors ask
@@ -2623,6 +2639,8 @@ Scope note: timelines and penalties here come from the national Exit-Entry Admin
 - [Jinzhou Public Security Bureau — approval basis for visa extension](http://gaj.jz.gov.cn/bzsgaj/info/1107/3736.htm) (legal wording for the seven-day advance rule).
 
 - Related guides: [240-hour transit](https://chinaarrival.xyz/guides/transit-visa/), [Hainan visa-free](https://chinaarrival.xyz/guides/hainan-visa-free/), [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
+
+Deeper coverage: the [China Transit Hub](https://visa.chinaarrival.xyz/) keeps an [entry-scheme FAQ](https://visa.chinaarrival.xyz/faq/) that covers extensions and overstays.
 
 Common questions
 
@@ -3204,6 +3222,8 @@ Scope note: journey times, stopping patterns and fares are quoted as observed ra
 
 - Related guides: [getting around](https://chinaarrival.xyz/guides/getting-around/), [Beijing](https://chinaarrival.xyz/destinations/beijing/), [Shanghai](https://chinaarrival.xyz/destinations/shanghai/).
 
+Deeper coverage: the [Beijing–Shanghai City Guide](https://rail.chinaarrival.xyz/) compares the full corridor: [rail, flight or drive](https://rail.chinaarrival.xyz/between-the-two/).
+
 Common questions
 
 ## Questions visitors ask
@@ -3348,6 +3368,8 @@ Scope note: spice grades, dish names and price ranges below are practical guidan
 
 - Related guides: [Chengdu](https://chinaarrival.xyz/destinations/chengdu/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [Chongqing](https://chinaarrival.xyz/destinations/chongqing/).
 
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) has a full Chengdu food page on [hotpot, skewers and teahouses](https://west.chinaarrival.xyz/chengdu/food-and-drink/).
+
 Common questions
 
 ## Questions visitors ask
@@ -3418,6 +3440,8 @@ Scope note: prices, opening hours, capacity limits and refund rules change by se
 - [Chengdu Research Base of Giant Panda Breeding](https://www.panda.org.cn/) — official ticket, booking and opening-hour notices.
 
 - Related guides: [Chengdu starter guide](https://chinaarrival.xyz/destinations/chengdu/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [trip budget](https://chinaarrival.xyz/guides/trip-budget/).
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers pandas alongside the old city on its [Chengdu history and sights](https://west.chinaarrival.xyz/chengdu/history-and-sights/) page.
 
 Common questions
 
@@ -3821,6 +3845,8 @@ Scope note: opening hours, light schedules and reservation requirements change w
 - [Chongqing Hongya Cave visitor guide (Bendibao)](https://cq.bendibao.com/tour/2017724/77117.shtm) — address, hours, lighting window and reservation channels.
 
 - Related guides: [Chongqing starter guide](https://chinaarrival.xyz/destinations/chongqing/), [Chengdu hot pot](https://chinaarrival.xyz/guides/chengdu-hotpot/), [getting around](https://chinaarrival.xyz/guides/getting-around/).
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) places Hongya Cave inside its [Chongqing cityscape](https://west.chinaarrival.xyz/chongqing/cityscape-and-sights/) coverage of rivers, lifts and cliff streets.
 
 Common questions
 
@@ -5170,6 +5196,8 @@ Scope note: this is an editorial itinerary, not a booking service. Rail frequenc
 - [China Railway 12306](https://www.12306.cn/) — official timetables and fares for the Kunming–Dali–Lijiang sections.
 
 - Related pages: [the Yunnan region hub](https://chinaarrival.xyz/destinations/yunnan/), [Kunming](https://chinaarrival.xyz/destinations/kunming/), [Dali](https://chinaarrival.xyz/destinations/dali/), [Lijiang](https://chinaarrival.xyz/destinations/lijiang/), [Shangri-La](https://chinaarrival.xyz/destinations/shangri-la/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/).
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) runs this same corridor as a six-day rail route: [Kunming–Dali–Lijiang six-day loop](https://west.chinaarrival.xyz/kunming/kunming-dali-lijiang-loop/).
 
 Common questions
 

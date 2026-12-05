@@ -85,6 +85,13 @@
     <summary>A dated log of entry-rule and inbound-convenience changes that affect this site's guidance, each linked to its primary source. Baseline verified 2026-11-26.</summary>
   </entry>
   <entry>
+    <title>Methodology, sources and change log | China Arrival Guide</title>
+    <id>https://chinaarrival.xyz/methodology/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/methodology/"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>How China Arrival Guide verifies entry policy information: source hierarchy, verification workflow, visible last-verified dates, and a public change log.</summary>
+  </entry>
+  <entry>
     <title>Yunnan Loop: Kunming–Dali–Lijiang–Shangri-La in 7 Days</title>
     <id>https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/"/>
@@ -489,13 +496,6 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/destinations/beihai-weizhou/"/>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Beihai and Weizhou Island travel guide: ferry tickets and island pass, volcanic-coast sights, where to stay and the best season. Last verified 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>Methodology, sources and change log | China Arrival Guide</title>
-    <id>https://chinaarrival.xyz/methodology/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/methodology/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>How China Arrival Guide verifies entry policy information: source hierarchy, verification workflow, visible last-verified dates, and a public change log.</summary>
   </entry>
   <entry>
     <title>China Travel Budget Guide: Daily Costs by City and Style</title>

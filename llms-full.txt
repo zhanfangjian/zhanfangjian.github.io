@@ -6116,7 +6116,7 @@ Find a page
 
 Every guide, destination page and tool, indexed on this device. Queries match titles first, then descriptions and body text.
 
-Index built 2026-11-29 · 2026-11-29
+Index built 2026-12-05 · 2026-11-29
 
 What are you looking for?
 

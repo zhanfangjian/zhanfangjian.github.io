@@ -667,6 +667,8 @@ Scope note: ferry schedules, fares, island-pass rules and weather suspensions ch
 
 - Practical context cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Guangxi region guide](https://chinaarrival.xyz/destinations/guangxi/).
 
+Deeper coverage: the [South China Coast](https://south.chinaarrival.xyz/) guide covers Beihai in more depth, including the Weizhou Island ferry.
+
 Common questions
 
 ## Questions visitors ask
@@ -1291,6 +1293,8 @@ Scope note: the Hainan waiver restricts movement to Hainan Province and changes 
 
 - Attraction and ferry status changes often — check each operator's current arrangements before travelling.
 
+Deeper coverage: the [South China Coast](https://south.chinaarrival.xyz/) guide covers Hainan and Sanya, with resort areas and island transport.
+
 Common questions
 
 ## Questions visitors ask
@@ -1527,6 +1531,8 @@ Scope note: day-trip schedules, cableway operating times and park entry rules ch
 - Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Yunnan region guide](https://chinaarrival.xyz/destinations/yunnan/).
 
 - Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers Kunming in more depth, with sights, food and transport pages.
 
 Common questions
 
@@ -1996,6 +2002,8 @@ Scope note: this page covers the mainstream Chengdu–Leshan–Emei–Chongqing 
 
 - City-level detail lives on the [Chengdu](https://chinaarrival.xyz/destinations/chengdu/) and [Chongqing](https://chinaarrival.xyz/destinations/chongqing/) pages.
 
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers Chengdu and Chongqing individually, plus their five-day rail loop.
+
 Common questions
 
 ## Questions visitors ask
@@ -2311,6 +2319,8 @@ Scope note: riverside paths, bicycle rental rules and show schedules change with
 - Practical entry facts cross-referenced with [getting around](https://chinaarrival.xyz/guides/getting-around/), [best time to visit](https://chinaarrival.xyz/guides/best-time-to-visit/) and [the Guangxi region guide](https://chinaarrival.xyz/destinations/guangxi/).
 
 - Attraction status changes often — check each site's current arrangements through its official mini-program before travelling.
+
+Deeper coverage: the [South China Coast](https://south.chinaarrival.xyz/) guide covers Yangshuo in more depth, including river cruises and countryside cycling.
 
 Common questions
 

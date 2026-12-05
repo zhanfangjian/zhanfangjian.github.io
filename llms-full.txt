@@ -154,7 +154,7 @@ Featured
 
 ## Guides
 
-Practical, current and explicit about what is fact and what is judgement. [All 13 guides →](https://chinaarrival.xyz/guides/)
+Practical, current and explicit about what is fact and what is judgement. [All 26 guides →](https://chinaarrival.xyz/guides/)
 
 [
 - Money
@@ -210,7 +210,7 @@ Where to go
 
 ## City starter guides
 
-What to see, how to arrive, realistic day counts — with policy notes kept separate from opinion. [All nine cities →](https://chinaarrival.xyz/destinations/)
+What to see, how to arrive, realistic day counts — with policy notes kept separate from opinion. [All 23 destination guides →](https://chinaarrival.xyz/destinations/)
 
 [
 - Capital
@@ -267,6 +267,32 @@ Hotpot, cliffside streets, riverside neon and Three Gorges cruises.
 
 Classical gardens, canal lanes, silk heritage and water towns.
 ](https://chinaarrival.xyz/destinations/suzhou/)
+
+Ready-made routes
+
+## Multi-day loops
+
+Rail-first itineraries broken into daily stages, built from the city and transport pages on this site.
+
+[
+- 5 days
+
+### Chengdu–Chongqing
+
+Two contrasting cities joined by a one-hour bullet train: pandas and teahouses, then cliffs, bridges and the biggest night skyline in inland China.
+](https://chinaarrival.xyz/loops/chengdu-chongqing-5d/)[
+- 8 days
+
+### Guilin, Yangshuo and Beihai
+
+Karst peaks, a slow river cruise, countryside cycling and a volcanic island — scenery paired with a beach finish.
+](https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/)[
+- 7 days
+
+### Yunnan: Kunming to Shangri-La
+
+One international arrival, three high-speed rail hops, one mountain road climb — the province's four headline stops without backtracking.
+](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/)
 
 How we work: every policy page carries a visible last-verified date and links back to primary sources — mainly the National Immigration Administration and the Ministry of Foreign Affairs. See the [full methodology](https://chinaarrival.xyz/methodology/) and the [change log](https://chinaarrival.xyz/methodology/#changelog), including how to report an error.
 

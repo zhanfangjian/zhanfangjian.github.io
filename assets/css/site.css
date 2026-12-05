@@ -132,6 +132,11 @@ img { max-width: 100%; height: auto; }
 }
 .site-nav a:hover { background: var(--surface-2); color: var(--brand); }
 .site-nav a[aria-current="page"] { color: var(--brand); background: var(--brand-soft); }
+/* language switcher (P2, added 2026-12-05; mirrors turismo) */
+.site-nav a.lang-switch { margin-left: auto; color: var(--brand); font-weight: 700; }
+@media (max-width: 940px) {
+  .site-nav a.lang-switch { margin-left: 0; }
+}
 
 /* ---------- Breadcrumbs ---------- */
 .breadcrumbs { padding-top: 12px; padding-bottom: 2px; }

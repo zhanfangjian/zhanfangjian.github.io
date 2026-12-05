@@ -720,6 +720,8 @@ Scope note: attraction descriptions and time suggestions are editorial judgement
 
 - Practical wall visits are covered in our [Great Wall guide](https://chinaarrival.xyz/guides/great-wall/).
 
+Deeper coverage: the dedicated corridor guide at [Beijing & Shanghai Guide](https://rail.chinaarrival.xyz/) adds rail stations, tickets and city itineraries.
+
 Common questions
 
 ## Questions visitors ask
@@ -790,6 +792,8 @@ Scope note: this page is a starter guide. Attraction descriptions and time sugge
 - [Sichuan Provincial People's Government](http://www.sc.gov.cn) — official notices for the province.
 
 - The [Sichuan and Chongqing starter guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/) links the city to its neighbour.
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers Chengdu in more depth, with history, food and day-trip pages.
 
 Common questions
 
@@ -869,6 +873,8 @@ Scope note: attraction descriptions and time suggestions are editorial judgement
 - [Chongqing Municipal Government](http://www.cq.gov.cn) — official notices on city services and transport.
 
 - See also the [Sichuan and Chongqing starter guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers Chongqing in more depth, with history, food and day-trip pages.
 
 Common questions
 
@@ -1177,6 +1183,8 @@ Scope note: attraction descriptions and time suggestions are editorial judgement
 - [Guangxi Zhuang Autonomous Region government](http://www.gxzf.gov.cn) — official notices for the region.
 
 - Downstream, the [Yangshuo pages](https://chinaarrival.xyz/destinations/yangshuo/) cover the countryside the Li River cruise ends in.
+
+Deeper coverage: the [South China Coast](https://south.chinaarrival.xyz/) guide covers Guilin and Yangshuo in more depth, with river-cruise and countryside pages.
 
 Common questions
 
@@ -1729,6 +1737,8 @@ Scope note: attraction descriptions and time suggestions are editorial judgement
 
 - Arrival logistics are covered in our [arriving at airports guide](https://chinaarrival.xyz/guides/arriving-at-airports/).
 
+Deeper coverage: the dedicated corridor guide at [Beijing & Shanghai Guide](https://rail.chinaarrival.xyz/) adds rail stations, tickets and city itineraries.
+
 Common questions
 
 ## Questions visitors ask
@@ -2113,6 +2123,8 @@ Scope note: attraction descriptions and time suggestions are editorial judgement
 - [Shaanxi Provincial People's Government](https://www.shaanxi.gov.cn) — official notices for the province.
 
 - Onward routes along the rail corridor are covered in the [Sichuan and Chongqing starter guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
+
+Deeper coverage: the [West China Cities Guide](https://west.chinaarrival.xyz/) covers Xi'an in more depth, with history, food and day-trip pages.
 
 Common questions
 
@@ -3837,6 +3849,8 @@ Note on app availability: some services commonly used abroad may behave differen
 
 - Hebi Municipal Government, [report on the "one-stop" SIM-card service for foreign nationals](https://spzwxxj.hebi.gov.cn/ywdt/sjdt/art/2026/art_c7bf7c7c5b344c0d8b96ddf6dfc7ace5.html) — local implementation example.
 
+Deeper coverage: eSIM plans, roaming comparisons and SMS verification notes are expanded on [Pay & Connect China](https://pay.chinaarrival.xyz/).
+
 Common questions
 
 ## Questions visitors ask
@@ -4055,6 +4069,8 @@ Confirm before you rely on it. Visa-free access is an eligibility, not a guarant
 - [National Immigration Administration — regional entry visa-free policies (Hainan 30-day, cruise, ASEAN tour groups)](https://www.nia.gov.cn/n741440/n741577/c1699641/content.html).
 
 - [NIA announcement adding Kyrgyzstan and Vietnam to the 240-hour transit and Hainan 30-day policies](https://www.nia.gov.cn/n794014/n1050181/n1050489/c1796294/content.html), 2026-08-20.
+
+Deeper coverage: Hainan entry rules by nationality, stay length and what the permit covers are expanded on the [China Transit Hub](https://visa.chinaarrival.xyz/).
 
 Common questions
 
@@ -4327,6 +4343,8 @@ This guide summarises publicly published information and is not financial or leg
 - Beijing Chaoyang District Government, ["Overseas bank cards accepted by Weixin Pay and Alipay"](https://english.bjchy.gov.cn/overseas-bank-cards-accepted-weixin-pay-and-alipay) — binding steps and supported card networks.
 
 - State Taxation Administration policy database, departure tax refund notices (see the [tax refund guide](https://chinaarrival.xyz/guides/tax-refund/)).
+
+Deeper coverage: card acceptance by merchant type, ATM limits and wallet setup steps are expanded on [Pay & Connect China](https://pay.chinaarrival.xyz/).
 
 Common questions
 
@@ -4721,6 +4739,8 @@ Rules change frequently. This page renders its figures from our dataset, last ve
 - [National Immigration Administration — 24-hour and 240-hour visa-free transit policy](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html).
 
 - [NIA announcement adding Kyrgyzstan and Vietnam to the 240-hour transit and Hainan 30-day policies](https://www.nia.gov.cn/n794014/n1050181/n1050489/c1796294/content.html), 2026-08-20.
+
+Deeper coverage: country-by-country transit rules, designated port lists and onward-ticket checks live on the [China Transit Hub](https://visa.chinaarrival.xyz/).
 
 Common questions
 

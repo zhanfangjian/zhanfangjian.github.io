@@ -6218,6 +6218,12 @@ Visa and Mastercard work at major hotels, department stores and airport counters
 
 Yes, carry some yuan notes. Mobile payment dominates cities, yet cash remains legal tender and is still the simplest option for market stalls, temples, rural areas, taxis in smaller cities and as a fallback when a phone or network fails.
 
+## Sources
+
+- [People's Bank of China](http://www.pbc.gov.cn/) — central parity rate and currency policy notices.
+
+- How foreign cards and wallets work day to day is covered in the [paying in China guide](https://chinaarrival.xyz/guides/pay-in-china/).
+
 Deeper coverage: the standalone version lives on [China Trip Tools](https://tools.chinaarrival.xyz/): [currency converter](https://tools.chinaarrival.xyz/tools/currency-converter/).
 
 ## China Packing Checklist: Documents and Apps
@@ -6300,6 +6306,12 @@ Offline maps, a translation app with downloaded language packs, your ride-hailin
 
 Enough yuan for a day or two of taxis, stalls and small shops, plus at least one foreign card as backup. Mobile wallets cover most urban spending once an overseas card is linked; see our currency converter for dated reference rates.
 
+## Sources
+
+- [Civil Aviation Administration of China](http://www.caac.gov.cn/) — civil aviation rules, including carry-on allowances and restricted items.
+
+- Rail-specific baggage limits are listed in the [China train luggage rules](https://chinaarrival.xyz/rail/luggage-rules/).
+
 Deeper coverage: the standalone version lives on [China Trip Tools](https://tools.chinaarrival.xyz/): [packing checklist](https://tools.chinaarrival.xyz/tools/packing-checklist/).
 
 ## China Visa Checker 2026 — Can You Enter Visa-Free?
@@ -6361,5 +6373,11 @@ Up to 240 hours (10 days) across 24 provinces, entering through one of 65 design
 **Is Hainan visa-free for foreign tourists?**
 
 Nationals of 61 countries may enter Hainan without a visa for up to 30 days, entering and leaving through Hainan ports and staying within Hainan Province. Work and study are excluded.
+
+## Sources
+
+- [gov.cn](https://www.gov.cn/) — official policy announcements and notices of the State Council portals.
+
+- Eligibility details and port lists are kept up to date in the [240-hour transit guide](https://chinaarrival.xyz/guides/transit-visa/).
 
 Deeper coverage: the standalone version lives on [China Trip Tools](https://tools.chinaarrival.xyz/): [visa eligibility checker](https://tools.chinaarrival.xyz/tools/visa-checker/).

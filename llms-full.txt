@@ -520,6 +520,24 @@ Days and arrival notes are summarised from each city page; season notes generali
 
 Entry permission is national policy with local details: some schemes restrict movement geographically. Check your own passport first with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/), then read [payments](https://chinaarrival.xyz/guides/pay-in-china/), [connectivity](https://chinaarrival.xyz/guides/esim-and-connectivity/), [transport](https://chinaarrival.xyz/guides/getting-around/) and [accommodation registration](https://chinaarrival.xyz/guides/accommodation-registration/).
 
+The wider network
+
+## Specialist sites in this series
+
+- [China Transit Hub](https://visa.chinaarrival.xyz/) — visa-free transit and entry schemes by nationality.
+
+- [Pay & Connect China](https://pay.chinaarrival.xyz/) — foreign cards, wallets, ATMs, eSIM and SIM.
+
+- [Beijing & Shanghai Guide](https://rail.chinaarrival.xyz/) — the high-speed corridor and its two end cities.
+
+- [China Trip Tools](https://tools.chinaarrival.xyz/) — trip builder, budget, currency and rail-time tools.
+
+- [West China Cities Guide](https://west.chinaarrival.xyz/) — Chengdu, Chongqing, Kunming, Xi'an, Urumqi and Lhasa.
+
+- [South China Coast](https://south.chinaarrival.xyz/) — Guilin, Yangshuo, Beihai and Hainan.
+
+- [China Turismo](https://turismo.chinaarrival.xyz/) — the same practical guidance in Spanish and Portuguese.
+
 Common questions
 
 ## Questions visitors ask
@@ -678,6 +696,12 @@ Outline only — opening hours, reservation rules and transport schedules change
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
+## Sources
+
+- [Beijing Municipal Government](https://english.beijing.gov.cn/) — the English-language portal carries official notices on city services, attractions and transport.
+
+- Practical wall visits are covered in our [Great Wall guide](https://chinaarrival.xyz/guides/great-wall/).
+
 Common questions
 
 ## Questions visitors ask
@@ -742,6 +766,12 @@ Policy notes verified 2026-11-26
 - Airport refund counters exist for eligible purchases; see the [tax refund guide](https://chinaarrival.xyz/guides/tax-refund/).
 
 Scope note: this page is a starter guide. Attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are the parts we verify against primary sources.
+
+## Sources
+
+- [Sichuan Provincial People's Government](http://www.sc.gov.cn) — official notices for the province.
+
+- The [Sichuan and Chongqing starter guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/) links the city to its neighbour.
 
 Common questions
 
@@ -815,6 +845,12 @@ Outline only — opening hours, cruise piers and transport schedules change; tre
 - Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+## Sources
+
+- [Chongqing Municipal Government](http://www.cq.gov.cn) — official notices on city services and transport.
+
+- See also the [Sichuan and Chongqing starter guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
 
 Common questions
 
@@ -1037,6 +1073,12 @@ Outline only — opening hours, cruise times and transport schedules change; tre
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
+## Sources
+
+- [Guangdong Provincial People's Government](http://www.gd.gov.cn) — official notices for the province.
+
+- Neighbouring [Shenzhen](https://chinaarrival.xyz/destinations/shenzhen/) is covered as its own page.
+
 Common questions
 
 ## Questions visitors ask
@@ -1111,6 +1153,12 @@ Outline only — cruise schedules and road transfers change seasonally; treat th
 - Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+## Sources
+
+- [Guangxi Zhuang Autonomous Region government](http://www.gxzf.gov.cn) — official notices for the region.
+
+- Downstream, the [Yangshuo pages](https://chinaarrival.xyz/destinations/yangshuo/) cover the countryside the Li River cruise ends in.
 
 Common questions
 
@@ -1263,6 +1311,12 @@ Outline only — opening hours, boat schedules and transport change; treat this 
 - Spring and autumn are peak; holiday weeks crowd the lake shore badly — book accommodation early.
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+## Sources
+
+- [Zhejiang Provincial People's Government](http://www.zj.gov.cn) — official notices for the province.
+
+- Next door, the [Suzhou pages](https://chinaarrival.xyz/destinations/suzhou/) cover the gardens and canals.
 
 Common questions
 
@@ -1651,6 +1705,12 @@ Outline only — opening hours, performance times and transport schedules change
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
+## Sources
+
+- [Shanghai Municipal Government](https://english.shanghai.gov.cn) — the English-language portal carries official notices on city services, attractions and transport.
+
+- Arrival logistics are covered in our [arriving at airports guide](https://chinaarrival.xyz/guides/arriving-at-airports/).
+
 Common questions
 
 ## Questions visitors ask
@@ -1951,6 +2011,12 @@ Outline only — opening hours, performance times and transport schedules change
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
+## Sources
+
+- [Suzhou Municipal Government](https://www.suzhou.gov.cn) — official notices on city services and heritage sites.
+
+- Most visitors arrive from next-door [Shanghai](https://chinaarrival.xyz/destinations/shanghai/), covered as its own page.
+
 Common questions
 
 ## Questions visitors ask
@@ -2023,6 +2089,12 @@ Outline only — opening hours, reservation rules and transport schedules change
 - The Terracotta Army site is large and mostly uncovered; bring water and sun or rain cover depending on season.
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
+
+## Sources
+
+- [Shaanxi Provincial People's Government](https://www.shaanxi.gov.cn) — official notices for the province.
+
+- Onward routes along the rail corridor are covered in the [Sichuan and Chongqing starter guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/).
 
 Common questions
 
@@ -2834,6 +2906,24 @@ Beijing, Shanghai, Chengdu, Xi'an, Hangzhou, Guangzhou, Guilin, Chongqing and Su
 ## Where we get our facts
 
 Each guide links back to the primary source it relies on — the National Immigration Administration, tax and customs authorities, local government portals — and states how recently it was checked. Read the [full methodology](https://chinaarrival.xyz/methodology/) and the [policy change log](https://chinaarrival.xyz/policy-log/).
+
+The wider network
+
+## Specialist sites in this series
+
+- [China Transit Hub](https://visa.chinaarrival.xyz/) — visa-free transit and entry schemes by nationality.
+
+- [Pay & Connect China](https://pay.chinaarrival.xyz/) — foreign cards, wallets, ATMs, eSIM and SIM.
+
+- [Beijing & Shanghai Guide](https://rail.chinaarrival.xyz/) — the high-speed corridor and its two end cities.
+
+- [China Trip Tools](https://tools.chinaarrival.xyz/) — trip builder, budget, currency and rail-time tools.
+
+- [West China Cities Guide](https://west.chinaarrival.xyz/) — Chengdu, Chongqing, Kunming, Xi'an, Urumqi and Lhasa.
+
+- [South China Coast](https://south.chinaarrival.xyz/) — Guilin, Yangshuo, Beihai and Hainan.
+
+- [China Turismo](https://turismo.chinaarrival.xyz/) — the same practical guidance in Spanish and Portuguese.
 
 Common questions
 

@@ -27,6 +27,7 @@
 - [Buying train tickets](/rail/buying-tickets/): 12306 app and counters, accepted documents, payment methods, group limits, refunds and changes.
 - [Rail identity verification](/rail/id-verification/): automatic online passport check, manual photo review, station-counter fallback and the permanent-resident card.
 - [Train luggage rules](/rail/luggage-rules/): 20 kg adult allowance, the 130 cm EMU item limit, power-bank and spray caps, and station consignment for oversize bags.
+- [Train refunds and changes](/rail/refund-change/): refund bands from free over eight days out to 20 percent under 24 hours, one-change rule and missed-train swaps.
 - [China sleeper trains](/rail/sleeper/): hard versus soft sleeper, upper/middle/lower berths, deluxe compartments and the Z/T/K and overnight D/G services that carry them.
 - [Airport rail links](/rail/airport-rail-links/): same-hub HSR stations (Shanghai Hongqiao), terminal rail stations (Beijing Daxing, Chengdu Shuangliu and Tianfu) and express or maglev options where no direct train runs.
 - [Metro cards and payment](/faq/metro-cards/): tapping foreign bank cards at gates in Beijing, Shanghai and Shenzhen, city transit apps, single-journey tickets and fallbacks.

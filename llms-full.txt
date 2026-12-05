@@ -2,85 +2,86 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 73 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 74 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
-- [China Arrival Guide — Practical entry information for foreign visitors](https://chinaarrival.xyz/)
+- [China Arrival Guide — Entry Information for Foreign Visitors](https://chinaarrival.xyz/)
 - [City Guides for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/)
 - [Beihai and Weizhou Island Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/beihai-weizhou/)
-- [Beijing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/beijing/)
-- [Chengdu Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chengdu/)
-- [Chongqing Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/chongqing/)
-- [Dali Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/dali/)
-- [Guangxi Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangxi/)
-- [Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guangzhou/)
-- [Guilin Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/guilin/)
-- [Hainan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hainan/)
-- [Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/hangzhou/)
-- [Jiuzhaigou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/jiuzhaigou/)
-- [Kunming Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/kunming/)
+- [Beijing Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/beijing/)
+- [Chengdu Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/chengdu/)
+- [Chongqing Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/chongqing/)
+- [Dali Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/dali/)
+- [Guangxi Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/guangxi/)
+- [Guangzhou Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/guangzhou/)
+- [Guilin Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/guilin/)
+- [Hainan Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/hainan/)
+- [Hangzhou Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/hangzhou/)
+- [Jiuzhaigou Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/jiuzhaigou/)
+- [Kunming Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/kunming/)
 - [Leshan and Mount Emei Starter Guide | China Arrival Guide](https://chinaarrival.xyz/destinations/leshan-emeishan/)
-- [Lijiang Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/lijiang/)
-- [Shanghai Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shanghai/)
-- [Shangri-La Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shangri-la/)
-- [Shenzhen Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/shenzhen/)
+- [Lijiang Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/lijiang/)
+- [Shanghai Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/shanghai/)
+- [Shangri-La Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/shangri-la/)
+- [Shenzhen Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/shenzhen/)
 - [Sichuan and Chongqing Starter Guide | China Arrival Guide](https://chinaarrival.xyz/destinations/sichuan-chongqing/)
-- [Suzhou Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/suzhou/)
-- [Xi'an Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xian/)
-- [Xishuangbanna Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/xishuangbanna/)
-- [Yangshuo Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yangshuo/)
-- [Yunnan Starter Guide for Foreign Visitors | China Arrival Guide](https://chinaarrival.xyz/destinations/yunnan/)
+- [Suzhou Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/suzhou/)
+- [Xi'an Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/xian/)
+- [Xishuangbanna Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/xishuangbanna/)
+- [Yangshuo Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/yangshuo/)
+- [Yunnan Starter Guide for Foreign Visitors](https://chinaarrival.xyz/destinations/yunnan/)
 - [China Metro Cards and Foreign Bank Cards at the Gate](https://chinaarrival.xyz/faq/metro-cards/)
 - [Using Didi and Taxis in China as a Foreign Visitor](https://chinaarrival.xyz/faq/taxi-didi/)
 - [Extending Your China Tourist Visa or Stay: Rules and Options](https://chinaarrival.xyz/faq/visa-extension/)
 - [Visa on Arrival in China: What Exists and What Does Not](https://chinaarrival.xyz/faq/visa-on-arrival/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
-- [Accommodation Rules in China: 24-Hour Filing | China Arrival Guide](https://chinaarrival.xyz/guides/accommodation-registration/)
-- [Arriving at a Chinese Airport: After Landing | China Arrival Guide](https://chinaarrival.xyz/guides/arriving-at-airports/)
+- [Accommodation Rules in China: 24-Hour Filing](https://chinaarrival.xyz/guides/accommodation-registration/)
+- [Arriving at a Chinese Airport: After Landing](https://chinaarrival.xyz/guides/arriving-at-airports/)
 - [Beijing–Shanghai High-Speed Rail Guide | China Arrival Guide](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/)
-- [Best Time to Visit China: Seasons & Crowds | China Arrival Guide](https://chinaarrival.xyz/guides/best-time-to-visit/)
+- [Best Time to Visit China: Seasons & Crowds](https://chinaarrival.xyz/guides/best-time-to-visit/)
 - [Chengdu Hot Pot Guide: Ordering, Spice Levels and Costs](https://chinaarrival.xyz/guides/chengdu-hotpot/)
 - [Chengdu Panda Base Guide: Tickets, Booking and Hours](https://chinaarrival.xyz/guides/chengdu-panda-base/)
-- [China Customs on Arrival: Red vs Green Channel | China Arrival Guide](https://chinaarrival.xyz/guides/china-customs-declaration/)
-- [China Festival Calendar: Holidays and Travel | China Arrival Guide](https://chinaarrival.xyz/guides/china-festival-calendar/)
+- [China Customs on Arrival: Red vs Green Channel](https://chinaarrival.xyz/guides/china-customs-declaration/)
+- [China Festival Calendar: Holidays and Travel](https://chinaarrival.xyz/guides/china-festival-calendar/)
 - [China Visa Application Guide: Types, Documents and Process](https://chinaarrival.xyz/guides/china-visa-application/)
 - [Travelling in China with Children: Practical Planning Notes](https://chinaarrival.xyz/guides/china-with-kids/)
 - [Chongqing Hongya Cave Guide: Lights, Views and Entry](https://chinaarrival.xyz/guides/chongqing-hongya-cave/)
-- [Getting Connected in China: SIM, eSIM and Data | China Arrival Guide](https://chinaarrival.xyz/guides/esim-and-connectivity/)
-- [Getting Around China: Trains, Metro, Taxis | China Arrival Guide](https://chinaarrival.xyz/guides/getting-around/)
-- [Visiting the Great Wall: Sections and Transport | China Arrival Guide](https://chinaarrival.xyz/guides/great-wall/)
-- [Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide](https://chinaarrival.xyz/guides/hainan-visa-free/)
-- [Health Declaration for China: Current Entry Rules | China Arrival Guide](https://chinaarrival.xyz/guides/health-declaration/)
-- [China Hotels for Foreign Guests: What to Check | China Arrival Guide](https://chinaarrival.xyz/guides/hotels-accepting-foreigners/)
-- [Language and Translation in China: Apps & VPN | China Arrival Guide](https://chinaarrival.xyz/guides/language-and-translation/)
-- [Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide](https://chinaarrival.xyz/guides/pay-in-china/)
-- [The Ancient Silk Road in China: Route and Cities | China Arrival Guide](https://chinaarrival.xyz/guides/silk-road/)
+- [Getting Connected in China: SIM, eSIM and Data](https://chinaarrival.xyz/guides/esim-and-connectivity/)
+- [Getting Around China: Trains, Metro, Taxis](https://chinaarrival.xyz/guides/getting-around/)
+- [Visiting the Great Wall: Sections and Transport](https://chinaarrival.xyz/guides/great-wall/)
+- [Hainan 30-Day Visa-Free Entry: Rules & List](https://chinaarrival.xyz/guides/hainan-visa-free/)
+- [Health Declaration for China: Current Entry Rules](https://chinaarrival.xyz/guides/health-declaration/)
+- [China Hotels for Foreign Guests: What to Check](https://chinaarrival.xyz/guides/hotels-accepting-foreigners/)
+- [Language and Translation in China: Apps & VPN](https://chinaarrival.xyz/guides/language-and-translation/)
+- [Paying in China: Alipay, WeChat Pay, Cards](https://chinaarrival.xyz/guides/pay-in-china/)
+- [The Ancient Silk Road in China: Route and Cities](https://chinaarrival.xyz/guides/silk-road/)
 - [Staying Safe in China: Scams and Emergency Numbers](https://chinaarrival.xyz/guides/staying-safe/)
-- [China Departure Tax Refund: Rules and Rates | China Arrival Guide](https://chinaarrival.xyz/guides/tax-refund/)
-- [Tipping and Everyday Etiquette in China | China Arrival Guide](https://chinaarrival.xyz/guides/tipping-and-etiquette/)
-- [China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide](https://chinaarrival.xyz/guides/transit-visa/)
+- [China Departure Tax Refund: Rules and Rates](https://chinaarrival.xyz/guides/tax-refund/)
+- [Tipping and Everyday Etiquette in China](https://chinaarrival.xyz/guides/tipping-and-etiquette/)
+- [China 240-Hour Visa-Free Transit: Rules & List](https://chinaarrival.xyz/guides/transit-visa/)
 - [Travel Insurance for China: What to Check Before You Buy](https://chinaarrival.xyz/guides/travel-insurance/)
 - [China Travel Budget Guide: Daily Costs by City and Style](https://chinaarrival.xyz/guides/trip-budget/)
 - [Chengdu and Chongqing in 5 Days: Rail, Highlights and Order](https://chinaarrival.xyz/loops/chengdu-chongqing-5d/)
 - [Guilin, Yangshuo and Beihai in 8 Days: River to Coast](https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/)
-- [Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/)
+- [Yunnan Loop: Kunming–Dali–Lijiang–Shangri-La in 7 Days](https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/)
 - [Methodology, sources and change log | China Arrival Guide](https://chinaarrival.xyz/methodology/)
 - [e-CNY in China: Digital Yuan for Foreign Visitors](https://chinaarrival.xyz/pay/ecny/)
-- [Policy Change Log — Entry Rules and Measures | China Arrival Guide](https://chinaarrival.xyz/policy-log/)
+- [Policy Change Log — Entry Rules and Measures](https://chinaarrival.xyz/policy-log/)
 - [When to Visit Yunnan: Month by Month Weather and Seasons](https://chinaarrival.xyz/practical/best-season/)
 - [Airport Rail Links in China: Trains from Major Airports](https://chinaarrival.xyz/rail/airport-rail-links/)
 - [Buying China Train Tickets: 12306, Payment and Changes](https://chinaarrival.xyz/rail/buying-tickets/)
 - [China High-Speed Rail Basics: Trains, Seats and Passports](https://chinaarrival.xyz/rail/high-speed-basics/)
 - [Rail Identity Verification for Foreign Passports in China](https://chinaarrival.xyz/rail/id-verification/)
 - [China Train Luggage Rules: Weight, Size and Forbidden Items](https://chinaarrival.xyz/rail/luggage-rules/)
+- [China Train Refunds and Changes: Fees, Deadlines and Rules](https://chinaarrival.xyz/rail/refund-change/)
 - [China Sleeper Trains: Hard Sleeper, Soft Sleeper and Berths](https://chinaarrival.xyz/rail/sleeper/)
 - [Search | China Arrival Guide](https://chinaarrival.xyz/search/)
-- [China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide](https://chinaarrival.xyz/tools/currency-converter/)
-- [China Packing Checklist: Documents and Apps | China Arrival Guide](https://chinaarrival.xyz/tools/packing-checklist/)
-- [China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide](https://chinaarrival.xyz/tools/visa-checker/)
+- [China Currency Converter 2026 — CNY to USD/EUR/GBP](https://chinaarrival.xyz/tools/currency-converter/)
+- [China Packing Checklist: Documents and Apps](https://chinaarrival.xyz/tools/packing-checklist/)
+- [China Visa Checker 2026 — Can You Enter Visa-Free?](https://chinaarrival.xyz/tools/visa-checker/)
 
-## China Arrival Guide — Practical entry information for foreign visitors
+## China Arrival Guide — Entry Information for Foreign Visitors
 
 URL: https://chinaarrival.xyz/
 
@@ -620,7 +621,7 @@ Indicative published fares: ordinary-class ferry about 150 yuan one-way, busines
 
 October to April is dry and mild with the calmest seas. July to September brings heat, heavy rain and typhoon risk, when ferries can be suspended for days.
 
-## Beijing Starter Guide for Foreign Visitors | China Arrival Guide
+## Beijing Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/beijing/
 
@@ -683,7 +684,7 @@ Badaling is the most famous and best connected by public transport; Mutianyu is 
 
 No. Beijing Capital International (PEK) and Beijing Daxing International (PKX) both operate commercial flights and are linked to the city by express rail and metro. Check your ticket carefully, because transfers between the two take considerable time.
 
-## Chengdu Starter Guide for Foreign Visitors | China Arrival Guide
+## Chengdu Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/chengdu/
 
@@ -748,7 +749,7 @@ Three to four full days covers the panda base, the historic core and one nearby 
 
 Chengdu has two commercial airports: Shuangliu International (CTU), closer to the city, and Tianfu International (TFU), the larger newer hub. Confirm which airport your ticket uses, since transfers differ substantially.
 
-## Chongqing Starter Guide for Foreign Visitors | China Arrival Guide
+## Chongqing Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/chongqing/
 
@@ -811,7 +812,7 @@ Chongqing is the standard upstream departure for Yangtze River cruises through t
 
 Chongqing Jiangbei International Airport (CKG), linked to the city by metro and airport bus, with high-speed rail connections to Chengdu, Guiyang and beyond.
 
-## Dali Starter Guide for Foreign Visitors | China Arrival Guide
+## Dali Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/dali/
 
@@ -888,7 +889,7 @@ If you want a slower contrast to Lijiang's crowds, yes: the old town is compact,
 
 High-speed trains run from Kunming in about two hours; onward buses and private transfers continue to Lijiang and Shangri-La — see our getting around guide for foreign-passport booking.
 
-## Guangxi Starter Guide for Foreign Visitors | China Arrival Guide
+## Guangxi Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/guangxi/
 
@@ -959,7 +960,7 @@ Spring and autumn give the clearest weather and the best river conditions; summe
 
 The scheduled Guilin-to-Yangshuo cruise is the classic way to see the karst scenery; it runs through the year but water levels vary, so confirm current operations before booking.
 
-## Guangzhou Starter Guide for Foreign Visitors | China Arrival Guide
+## Guangzhou Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/guangzhou/
 
@@ -1022,7 +1023,7 @@ High-speed rail links Guangzhou with West Kowloon in Hong Kong, making the two c
 
 Guangzhou Baiyun International Airport (CAN), connected to the city by metro and airport bus. The city is also one of southern China's high-speed rail hubs.
 
-## Guilin Starter Guide for Foreign Visitors | China Arrival Guide
+## Guilin Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/guilin/
 
@@ -1087,7 +1088,7 @@ Guilin is among the open ports for China's 240-hour visa-free transit, so it can
 
 Guilin Liangjiang International Airport (KWL), with high-speed rail connections through the region as well; flights arrive mostly from major Chinese hubs and some international points.
 
-## Hainan Starter Guide for Foreign Visitors | China Arrival Guide
+## Hainan Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/hainan/
 
@@ -1166,7 +1167,7 @@ Ordinary passport holders from 61 listed countries can enter Hainan visa-free fo
 
 October to April brings dry, warm beach weather; May to September is hotter, more humid and prone to typhoons, but prices drop and rain usually comes in short bursts.
 
-## Hangzhou Starter Guide for Foreign Visitors | China Arrival Guide
+## Hangzhou Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/hangzhou/
 
@@ -1229,7 +1230,7 @@ High-speed rail makes it technically possible, but West Lake deserves a slower p
 
 Hangzhou Xiaoshan International Airport (HGH), connected to the city by metro and airport bus. The high-speed rail station links Hangzhou with Shanghai, Nanjing and other Yangtze Delta cities.
 
-## Jiuzhaigou Starter Guide for Foreign Visitors | China Arrival Guide
+## Jiuzhaigou Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/jiuzhaigou/
 
@@ -1308,7 +1309,7 @@ Yes. There is no on-site ticket sales; entry is by real-name reservation through
 
 Late September to mid November brings clear air and autumn colour; winter is quieter with lower off-season prices and some trails closed for ecological rotation, so check current notices.
 
-## Kunming Starter Guide for Foreign Visitors | China Arrival Guide
+## Kunming Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/kunming/
 
@@ -1462,7 +1463,7 @@ It is rushed but possible with a private transfer: Giant Buddha in the morning, 
 
 The classic walking route runs roughly fifty kilometres of steps over two days; most visitors now take sightseeing buses and cable cars between key temples and save their legs for the final climb to the summit.
 
-## Lijiang Starter Guide for Foreign Visitors | China Arrival Guide
+## Lijiang Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/lijiang/
 
@@ -1541,7 +1542,7 @@ The old town sits near 2,400 metres. Take the first afternoon easy, drink more w
 
 High-speed rail runs from Kunming (roughly three hours) and Dali (about two hours); see our getting around guide for foreign-passport booking.
 
-## Shanghai Starter Guide for Foreign Visitors | China Arrival Guide
+## Shanghai Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/shanghai/
 
@@ -1606,7 +1607,7 @@ Pudong International (PVG) handles most long-haul flights and connects to the ci
 
 For many visitors, yes: it has dense international flight connections, an extensive English-friendly metro, and a mix of historic and modern sights that needs no visa-side explanation. It also works well paired with Beijing, Suzhou or Hangzhou on one trip.
 
-## Shangri-La Starter Guide for Foreign Visitors | China Arrival Guide
+## Shangri-La Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/shangri-la/
 
@@ -1683,7 +1684,7 @@ The town sits near 3,300 metres. Take the first day easy, avoid alcohol and heav
 
 Tourist buses and private transfers run the mountain road in roughly three to four hours; Diqing Shangri-La Airport also has domestic links including Kunming — see our getting around guide for booking notes.
 
-## Shenzhen Starter Guide for Foreign Visitors | China Arrival Guide
+## Shenzhen Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/shenzhen/
 
@@ -1835,7 +1836,7 @@ Yes. The Chengdu Research Base of Giant Panda Breeding is one of the city's busi
 
 Very. High-speed trains connect them in roughly one to one and a half hours, so most visitors treat them as one trip; our getting around guide covers foreign-passport rail booking.
 
-## Suzhou Starter Guide for Foreign Visitors | China Arrival Guide
+## Suzhou Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/suzhou/
 
@@ -1896,7 +1897,7 @@ Yes — high-speed rail makes the trip short enough that many visitors base them
 
 Suzhou itself has no major international airport; visitors normally fly into Shanghai or Wuxi and continue by high-speed rail, which is often faster than flying once transfers are counted.
 
-## Xi'an Starter Guide for Foreign Visitors | China Arrival Guide
+## Xi'an Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/xian/
 
@@ -1959,7 +1960,7 @@ No. The mausoleum complex is on the city's northeastern outskirts in Lintong Dis
 
 Xi'an Xianyang International Airport (XIY) serves the city, connected to the urban area by airport express bus and intercity rail. The high-speed rail network also links Xi'an directly with Beijing, Chengdu, Luoyang and Zhengzhou.
 
-## Xishuangbanna Starter Guide for Foreign Visitors | China Arrival Guide
+## Xishuangbanna Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/xishuangbanna/
 
@@ -2038,7 +2039,7 @@ November to April is dry and comfortable; May to October brings heat, heavy afte
 
 Domestic flights from Kunming to Xishuangbanna Gasa Airport (JHG) are the fastest option; overnight buses also run, and foreign-passport booking follows the same rules as elsewhere — see our getting around guide.
 
-## Yangshuo Starter Guide for Foreign Visitors | China Arrival Guide
+## Yangshuo Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/yangshuo/
 
@@ -2115,7 +2116,7 @@ Not by tier-one standards: guesthouses and local meals run well below Guilin cit
 
 High-speed rail reaches Yangshuo station directly, buses run downriver in about an hour, and the classic Li River cruise arrives as part of the trip — see our getting around guide for booking notes.
 
-## Yunnan Starter Guide for Foreign Visitors | China Arrival Guide
+## Yunnan Starter Guide for Foreign Visitors
 
 URL: https://chinaarrival.xyz/destinations/yunnan/
 
@@ -2571,6 +2572,12 @@ Free allowances, the 130 cm high-speed size limit, power banks, sprays, alcohol 
 ](https://chinaarrival.xyz/rail/luggage-rules/)[
 - Transport
 
+### Refunds and changes
+
+Refund bands from free to 20 percent, the one-change rule, missed-train same-day swaps and price-difference logic.
+](https://chinaarrival.xyz/rail/refund-change/)[
+- Transport
+
 ### China sleeper trains
 
 Hard versus soft sleeper, berth levels, deluxe compartments, overnight train letters and booking tips.
@@ -2754,7 +2761,7 @@ Common questions
 
 **Which practical topics do the guides cover?**
 
-Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, e-CNY digital yuan wallets, visa extension and overstay rules, visa on arrival and port visas, Yunnan dry versus rainy season windows, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
+Payments, connectivity, transport, the Beijing–Shanghai high-speed rail corridor, the Chengdu panda base booking rules, ordering Chengdu hot pot and its spice levels, Chongqing's Hongya Cave light times and viewpoints, high-speed rail types and foreign-passport ticket checks, ticket channels and refunds, rail passport verification online or at a counter, train luggage allowances and the 130 cm high-speed size limit, train refund and change fees, hard versus soft sleeper berths on overnight trains, airport rail links and express lines, metro tap-in with foreign bank cards, taxi hailing and ride payment, e-CNY digital yuan wallets, visa extension and overstay rules, visa on arrival and port visas, Yunnan dry versus rainy season windows, accommodation registration, the 240-hour transit visa, Hainan's 30-day waiver, the departure tax refund, arriving at airports, customs channels at arrival, health declaration, language and translation, tipping and etiquette, seasonal planning, public holiday timing, and the Silk Road route. Each guide states what is official rule and what is practical guidance.
 
 **Are the guides updated when the rules change?**
 
@@ -2764,7 +2771,7 @@ Yes. Each guide carries a visible verification date, and anything derived from p
 
 They cover how to enter, pay, move and stay. For places, see the city starter pages, which separate attraction recommendations (editorial) from entry and money rules (sourced).
 
-## Accommodation Rules in China: 24-Hour Filing | China Arrival Guide
+## Accommodation Rules in China: 24-Hour Filing
 
 URL: https://chinaarrival.xyz/guides/accommodation-registration/
 
@@ -2837,7 +2844,7 @@ Yes. The National Immigration Administration has rolled out online registration 
 
 Either the guest or the host can file. Because the host knows the property details best, a first-time registration is normally assisted by the host; a guest may file alone if they previously registered at the same address or live in their own home. Failure to register can lead to a warning and a fine.
 
-## Arriving at a Chinese Airport: After Landing | China Arrival Guide
+## Arriving at a Chinese Airport: After Landing
 
 URL: https://chinaarrival.xyz/guides/arriving-at-airports/
 
@@ -2971,7 +2978,7 @@ Most high-speed trains run between Beijing South (Beijingnan) and Shanghai Hongq
 
 Published second-class fares sit roughly between 550 and 660 yuan depending on the train and booking window; first class is about one and a half times that, business class higher still. Prices are set per train, so confirm on 12306.
 
-## Best Time to Visit China: Seasons & Crowds | China Arrival Guide
+## Best Time to Visit China: Seasons & Crowds
 
 URL: https://chinaarrival.xyz/guides/best-time-to-visit/
 
@@ -3186,7 +3193,7 @@ Yes. Every visitor needs an online real-name reservation, open up to fourteen da
 
 Yes. The official mini-program and authorised booking platforms accept passports, and you enter with the original document used at booking — normally through the manual lane for non-ID-card holders.
 
-## China Customs on Arrival: Red vs Green Channel | China Arrival Guide
+## China Customs on Arrival: Red vs Green Channel
 
 URL: https://chinaarrival.xyz/guides/china-customs-declaration/
 
@@ -3259,7 +3266,7 @@ Travellers may bring foreign currency cash up to USD 5,000 equivalent without a 
 
 Personal effects for your own use in reasonable quantities enter duty-free. In addition, inbound travellers generally benefit from a RMB 5,000 duty-free allowance on imported articles for personal use at ports of entry. Higher-value goods may be assessed duties, so keep receipts for expensive items.
 
-## China Festival Calendar: Holidays and Travel | China Arrival Guide
+## China Festival Calendar: Holidays and Travel
 
 URL: https://chinaarrival.xyz/guides/china-festival-calendar/
 
@@ -3587,7 +3594,7 @@ The facade lighting usually switches on around dusk, commonly between 18:00 and 
 
 Shoot from across the river rather than from inside: the Qiansimen Bridge deck and the riverside below the Jiangbei Grand Theatre give the classic skyline-and-bridge view. Inside the complex you mostly get close-up shots of the stilted facades.
 
-## Getting Connected in China: SIM, eSIM and Data | China Arrival Guide
+## Getting Connected in China: SIM, eSIM and Data
 
 URL: https://chinaarrival.xyz/guides/esim-and-connectivity/
 
@@ -3658,7 +3665,7 @@ Not necessarily. Short visits can run on your home carrier's roaming plan or a t
 
 Alipay, WeChat, rail ticketing and ride-hailing all typically verify accounts by SMS. If your travel eSIM cannot receive mainland SMS, keep a roaming home number active or get a local SIM.
 
-## Getting Around China: Trains, Metro, Taxis | China Arrival Guide
+## Getting Around China: Trains, Metro, Taxis
 
 URL: https://chinaarrival.xyz/guides/getting-around/
 
@@ -3731,7 +3738,7 @@ In an increasing number of cities, yes. Shenzhen rolled out tap entry with inter
 
 Ride-hailing apps work once you have connectivity and a working payment method, and usually accept Alipay or a linked overseas card. Licensed taxis are metered, but card acceptance is inconsistent even in big cities, so carry some cash and agree on payment before you get in.
 
-## Visiting the Great Wall: Sections and Transport | China Arrival Guide
+## Visiting the Great Wall: Sections and Transport
 
 URL: https://chinaarrival.xyz/guides/great-wall/
 
@@ -3808,7 +3815,7 @@ Public bus 877 runs from Deshengmen to Badaling in about an hour and a half; the
 
 Most major sections sell tickets through their own official channels (official WeChat accounts and park websites), and peak dates can sell out. Buy from the official channel for your chosen section; be wary of unofficial resellers and of day tours that bundle unnecessary stops.
 
-## Hainan 30-Day Visa-Free Entry: Rules & List | China Arrival Guide
+## Hainan 30-Day Visa-Free Entry: Rules & List
 
 URL: https://chinaarrival.xyz/guides/hainan-visa-free/
 
@@ -3877,7 +3884,7 @@ No. Entry and exit must be through Hainan Province's open ports, and your stay i
 
 No. Hainan covers 61 countries with entry and exit through Hainan only; the 240-hour transit covers 57 countries, requires an onward ticket to a third country or region, and spans 24 provinces. Some nationalities appear on both lists.
 
-## Health Declaration for China: Current Entry Rules | China Arrival Guide
+## Health Declaration for China: Current Entry Rules
 
 URL: https://chinaarrival.xyz/guides/health-declaration/
 
@@ -3944,7 +3951,7 @@ Symptomatic travellers are screened through temperature checks, epidemiological 
 
 Yes. During specific outbreaks customs issues time-limited announcements requiring travellers from affected countries — for example the Ebola-related notice effective 18 November 2026 — so check the General Administration of Customs notices before flying.
 
-## China Hotels for Foreign Guests: What to Check | China Arrival Guide
+## China Hotels for Foreign Guests: What to Check
 
 URL: https://chinaarrival.xyz/guides/hotels-accepting-foreigners/
 
@@ -4011,7 +4018,7 @@ The hotel must register your passport details and report them to the local publi
 
 Book through platforms that show English service and foreign-guest experience, call ahead asking whether they can register foreign guests, keep confirmation in writing, and for non-hotel stays read our accommodation registration guide — the burden shifts to you or your host.
 
-## Language and Translation in China: Apps & VPN | China Arrival Guide
+## Language and Translation in China: Apps & VPN
 
 URL: https://chinaarrival.xyz/guides/language-and-translation/
 
@@ -4070,7 +4077,7 @@ If you rely on Google, WhatsApp, Instagram, Facebook, X or YouTube, those servic
 
 Domestic apps such as Amap (Gaode) match local addressing and transit data and are generally accurate. Apple Maps also renders China correctly. Google Maps data is unreliable on the mainland because of coordinate-system differences, so treat its pins and directions with caution.
 
-## Paying in China: Alipay, WeChat Pay, Cards | China Arrival Guide
+## Paying in China: Alipay, WeChat Pay, Cards
 
 URL: https://chinaarrival.xyz/guides/pay-in-china/
 
@@ -4149,7 +4156,7 @@ Yes, carry some RMB as backup. ATMs with international network logos dispense ca
 
 Selected Alipay+ partner wallets from other markets can scan mainland Alipay codes directly without downloading anything new. Availability varies by wallet; check the partner list in your wallet app.
 
-## The Ancient Silk Road in China: Route and Cities | China Arrival Guide
+## The Ancient Silk Road in China: Route and Cities
 
 URL: https://chinaarrival.xyz/guides/silk-road/
 
@@ -4304,7 +4311,7 @@ Save 110 for police, 120 for medical emergencies and 119 for fire; the foreign m
 
 Decline firmly, leave the situation and do not hand over your passport or cards. Cons depend on drawing you into a venue or transaction, so walking away ends almost all of them. If money or documents are taken, report to the nearest police station and contact your consulate for the paperwork afterwards.
 
-## China Departure Tax Refund: Rules and Rates | China Arrival Guide
+## China Departure Tax Refund: Rules and Rates
 
 URL: https://chinaarrival.xyz/guides/tax-refund/
 
@@ -4403,7 +4410,7 @@ The minimum purchase is 200 yuan in a single store on the same day. Refund rates
 
 From 1 July 2026, applications under 10,000 yuan are spot-checked rather than physically inspected item by item, and the whole process can be paperless. Instant-refund ('buy now, refund now') approvals allow settlement at a different departure port, with the departure window extended to 28 days.
 
-## Tipping and Everyday Etiquette in China | China Arrival Guide
+## Tipping and Everyday Etiquette in China
 
 URL: https://chinaarrival.xyz/guides/tipping-and-etiquette/
 
@@ -4468,7 +4475,7 @@ For organised tours, tipping the guide and driver is increasingly common in inte
 
 Do not stick chopsticks upright in a bowl of rice, do not point them at people, and let elders or hosts start eating first. Hosts often serve guests' plates as a courtesy; a small return gesture is polite. Sharing dishes is normal, so take modest portions and leave some food on the serving plates.
 
-## China 240-Hour Visa-Free Transit: Rules & List | China Arrival Guide
+## China 240-Hour Visa-Free Transit: Rules & List
 
 URL: https://chinaarrival.xyz/guides/transit-visa/
 
@@ -4841,7 +4848,7 @@ Yes, if weather cooperates: the volcanic coast, Crocodile Hill and basalt cliffs
 
 Eight days is comfortable with two nights in Yangshuo and two to three on the coast. Six to seven days works if you shorten Yangshuo or skip Weizhou; do not cut both the cruise and the island.
 
-## Yunnan Loop: Kunming to Dali, Lijiang and Shangri-La in 7 Days
+## Yunnan Loop: Kunming–Dali–Lijiang–Shangri-La in 7 Days
 
 URL: https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/
 
@@ -5231,7 +5238,7 @@ Download the official e-CNY app from your app store, register with an overseas m
 
 At merchants, ticket machines and transport services that display the e-CNY acceptance mark — covering malls, chain restaurants, attractions and city transport pilots such as Shanghai's metro hard-wallet gate tap-in. Wallet balance and transaction limits depend on the tier you choose, so check the current figures inside the app before relying on it.
 
-## Policy Change Log — Entry Rules and Measures | China Arrival Guide
+## Policy Change Log — Entry Rules and Measures
 
 URL: https://chinaarrival.xyz/policy-log/
 
@@ -5484,7 +5491,7 @@ Scope note: channel, document and payment details reflect widely reported railwa
 
 - [Weihai Human Resources and Social Security Bureau — foreign travellers and rail tickets](https://rsj.weihai.gov.cn/art/2025/7/11/art_45707_5641105.html) (accepted documents and machine limits).
 
-- Related guides: [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
+- Related guides: [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/), [getting around](https://chinaarrival.xyz/guides/getting-around/), [paying in China](https://chinaarrival.xyz/guides/pay-in-china/), [refunds and changes](https://chinaarrival.xyz/rail/refund-change/).
 
 Common questions
 
@@ -5731,6 +5738,83 @@ Yes, within limits. A power bank must show clear rated-energy labelling of 100 w
 
 You will usually be asked to consign the excess through the station's luggage service before boarding rather than carrying it into the carriage. Allow extra time at the station, keep essentials in a small bag, and note that some cross-border services do not offer checked luggage at all.
 
+## China Train Refunds and Changes: Fees, Deadlines and Rules
+
+URL: https://chinaarrival.xyz/rail/refund-change/
+
+# Changing or refunding a China train ticket
+
+Tickets bought on 12306 can be changed once and refunded at any time before travel — the cost depends on how far ahead you act, and missing a train does not automatically kill the ticket.
+
+Guide verified 2026-12-04
+- Act early to keep fees low
+
+## Refund fees by how early you cancel
+
+- More than 8 days before departure: no refund fee.
+
+- 48 hours to 8 days: 5 percent of the fare.
+
+- 24 to 48 hours: 10 percent.
+
+- Under 24 hours: 20 percent.
+
+- The minimum fee is 2 yuan; if the fare itself is under 2 yuan, the fare amount applies. Fees are calculated on the ticket's face price.
+
+- From 28 December 2026, China Railway's updated passenger pricing rules round refund and change fees down to the nearest half yuan — in some cases that trims 0.5 yuan compared with the old rounding.
+
+## Changing a ticket: the one-shot rule
+
+- Each ticket can be changed once. The change itself replaces the original journey; you cannot chain changes.
+
+- Over 48 hours before departure: change free to any train inside the presale window.
+
+- Under 48 hours: change free to a train on the same day or earlier than the original date.
+
+- Changing to a later date: 5 percent of the lower fare between 24 and 48 hours before departure; 15 percent under 24 hours.
+
+- After departure: change once before 24:00 that day to another same-day train free of charge — no change of arrival station and no refund. Moving to the next day or later costs 40 percent of the lower fare.
+
+- Price differences follow the obvious logic: upgrading pays the gap, downgrading refunds the gap minus the applicable fee on that difference.
+
+## Practical notes for foreign travellers
+
+- Do everything in the 12306 app or website where possible — refunds land back on the original payment method, which for overseas cards usually means the linked card or wallet.
+
+- Tickets bought through third-party platforms must be changed or refunded through that platform; the railway rules still set the fee bands, but service charges may apply.
+
+- Electronic tickets mean no paper to hand in; the refund starts processing as soon as you confirm, and the money typically returns within several working days depending on your bank.
+
+- If the railway causes the disruption (delay, cancellation), refunds and changes are handled free of charge regardless of the time bands.
+
+Scope note: the percentage bands come from China Railway's published pricing rules and the official Q&A cited below; the half-yuan rounding change applies from 28 December 2026. Always re-read the fee shown at checkout, since special tickets and promotional fares can carry their own conditions.
+
+## Sources
+
+- [Beijing Municipal Government — official answer on refunds and changes](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261126_4958416.html) (missed-train rules, fee percentages, one-change limit).
+
+- [JRJ Finance — China Railway pricing rules effective 28 December 2026](https://m.jrj.com.cn/madapter/finance/2026/12/03215759373702.shtml) (refund bands unchanged; half-yuan rounding).
+
+- [The Paper — new EMU pricing rules explained](https://www.thepaper.cn/newsDetail_forward_34621397) (minimum 2 yuan fee and rounding comparison).
+
+- Related guides: [buying train tickets](https://chinaarrival.xyz/rail/buying-tickets/), [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/), [luggage rules](https://chinaarrival.xyz/rail/luggage-rules/), [ID verification](https://chinaarrival.xyz/rail/id-verification/).
+
+Common questions
+
+## Questions visitors ask
+
+**How much does it cost to refund a China train ticket?**
+
+By time to departure: more than eight days out is free, 48 hours to eight days costs 5 percent, 24 to 48 hours 10 percent, and under 24 hours 20 percent, with a minimum of 2 yuan. From 28 December 2026 fees are rounded down to the nearest half yuan, which can shave 0.5 yuan in some cases.
+
+**Can I change my ticket for free?**
+
+Yes in several cases. More than 48 hours before departure you may change once to any train in the presale window free of charge; under 48 hours you may still move to an earlier or same-day train free. Changing to a later date costs 5 percent between 24 and 48 hours out and 15 percent under 24 hours; after departure only same-day trains can be changed free.
+
+**I missed my train. Is the ticket wasted?**
+
+Not necessarily. Before 24:00 that day you can change once to another same-day train for free, subject to seat availability; you cannot change the arrival station or get a refund. If the new ticket costs more you pay the difference, and if it costs less the difference comes back minus the applicable fee.
+
 ## China Sleeper Trains: Hard Sleeper, Soft Sleeper and Berths
 
 URL: https://chinaarrival.xyz/rail/sleeper/
@@ -5826,7 +5910,7 @@ What are you looking for?
 
 Search
 
-## China Currency Converter 2026 — CNY to USD/EUR/GBP | China Arrival Guide
+## China Currency Converter 2026 — CNY to USD/EUR/GBP
 
 URL: https://chinaarrival.xyz/tools/currency-converter/
 
@@ -5906,7 +5990,7 @@ Visa and Mastercard work at major hotels, department stores and airport counters
 
 Yes, carry some yuan notes. Mobile payment dominates cities, yet cash remains legal tender and is still the simplest option for market stalls, temples, rural areas, taxis in smaller cities and as a fallback when a phone or network fails.
 
-## China Packing Checklist: Documents and Apps | China Arrival Guide
+## China Packing Checklist: Documents and Apps
 
 URL: https://chinaarrival.xyz/tools/packing-checklist/
 
@@ -5986,7 +6070,7 @@ Offline maps, a translation app with downloaded language packs, your ride-hailin
 
 Enough yuan for a day or two of taxis, stalls and small shops, plus at least one foreign card as backup. Mobile wallets cover most urban spending once an overseas card is linked; see our currency converter for dated reference rates.
 
-## China Visa Checker 2026 — Can You Enter Visa-Free? | China Arrival Guide
+## China Visa Checker 2026 — Can You Enter Visa-Free?
 
 URL: https://chinaarrival.xyz/tools/visa-checker/
 

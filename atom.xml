@@ -85,6 +85,13 @@
     <summary>A dated log of entry-rule and inbound-convenience changes that affect this site's guidance, each linked to its primary source. Baseline verified 2026-11-26.</summary>
   </entry>
   <entry>
+    <title>e-CNY in China: Digital Yuan for Foreign Visitors</title>
+    <id>https://chinaarrival.xyz/pay/ecny/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/pay/ecny/"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Using e-CNY in China: opening a wallet with an overseas number, topping up with Visa or Mastercard, and where the digital yuan works. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
     <title>Methodology, sources and change log | China Arrival Guide</title>
     <id>https://chinaarrival.xyz/methodology/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/methodology/"/>
@@ -97,6 +104,27 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/kunming-dali-lijiang-shangri-la/"/>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>Seven days from Kunming through Dali and Lijiang to Shangri-La: rail legs, road transfers, altitude pacing and where to stay. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
+    <title>Guilin, Yangshuo and Beihai in 8 Days: River to Coast</title>
+    <id>https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Eight days from Guilin's karst peaks through the Li River and Yangshuo to Beihai and Weizhou Island: cruise, cycling and ferries. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
+    <title>Chengdu and Chongqing in 5 Days: Rail, Highlights and Order</title>
+    <id>https://chinaarrival.xyz/loops/chengdu-chongqing-5d/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/chengdu-chongqing-5d/"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Five days in Chengdu and Chongqing by high-speed rail: pandas, old streets, Hongya Cave, hotpot and station choices. Last verified 2026-12-04.</summary>
+  </entry>
+  <entry>
+    <title>China Travel Budget Guide: Daily Costs by City and Style</title>
+    <id>https://chinaarrival.xyz/guides/trip-budget/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/trip-budget/"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Indicative daily budgets for China by travel style and city tier, where the money goes, payment tips and a sample one-week planning envelope.</summary>
   </entry>
   <entry>
     <title>China 240-Hour Visa-Free Transit: Rules &amp; List</title>
@@ -188,6 +216,13 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/chongqing-hongya-cave/"/>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>Chongqing's Hongya Cave: free entry, when the lights come on, the best photo spots from the river and bridge, and what is actually inside.</summary>
+  </entry>
+  <entry>
+    <title>Travelling in China with Children: Practical Planning Notes</title>
+    <id>https://chinaarrival.xyz/guides/china-with-kids/</id>
+    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/china-with-kids/"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Travelling in China with children: documents, tickets, prams on rail and metro, pacing, food and family etiquette.</summary>
   </entry>
   <entry>
     <title>China Visa Application Guide: Types, Documents and Process</title>
@@ -442,27 +477,6 @@
     <summary>China rail passport verification explained: online automatic check, manual photo review, station counters and fixes when it fails. Last verified 2026-12-04.</summary>
   </entry>
   <entry>
-    <title>e-CNY in China: Digital Yuan for Foreign Visitors</title>
-    <id>https://chinaarrival.xyz/pay/ecny/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/pay/ecny/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Using e-CNY in China: opening a wallet with an overseas number, topping up with Visa or Mastercard, and where the digital yuan works. Last verified 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>Guilin, Yangshuo and Beihai in 8 Days: River to Coast</title>
-    <id>https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/guilin-yangshuo-beihai/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Eight days from Guilin's karst peaks through the Li River and Yangshuo to Beihai and Weizhou Island: cruise, cycling and ferries. Last verified 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>Chengdu and Chongqing in 5 Days: Rail, Highlights and Order</title>
-    <id>https://chinaarrival.xyz/loops/chengdu-chongqing-5d/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/loops/chengdu-chongqing-5d/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Five days in Chengdu and Chongqing by high-speed rail: pandas, old streets, Hongya Cave, hotpot and station choices. Last verified 2026-12-04.</summary>
-  </entry>
-  <entry>
     <title>Chengdu Panda Base Guide: Tickets, Booking and Hours</title>
     <id>https://chinaarrival.xyz/guides/chengdu-panda-base/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/chengdu-panda-base/"/>
@@ -498,13 +512,6 @@
     <summary>Beihai and Weizhou Island travel guide: ferry tickets and island pass, volcanic-coast sights, where to stay and the best season. Last verified 2026-12-04.</summary>
   </entry>
   <entry>
-    <title>China Travel Budget Guide: Daily Costs by City and Style</title>
-    <id>https://chinaarrival.xyz/guides/trip-budget/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/trip-budget/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Indicative daily budgets for China by travel style and city tier, where the money goes, payment tips and a sample one-week planning envelope.</summary>
-  </entry>
-  <entry>
     <title>Travel Insurance for China: What to Check Before You Buy</title>
     <id>https://chinaarrival.xyz/guides/travel-insurance/</id>
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/travel-insurance/"/>
@@ -517,12 +524,5 @@
     <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/staying-safe/"/>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Practical safety notes for China: common tourist scams and how to defuse them, emergency phone numbers, document habits, and consular help.</summary>
-  </entry>
-  <entry>
-    <title>Travelling in China with Children: Practical Planning Notes</title>
-    <id>https://chinaarrival.xyz/guides/china-with-kids/</id>
-    <link rel="alternate" type="text/html" href="https://chinaarrival.xyz/guides/china-with-kids/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Travelling in China with children: documents, tickets, prams on rail and metro, pacing, food and family etiquette.</summary>
   </entry>
 </feed>

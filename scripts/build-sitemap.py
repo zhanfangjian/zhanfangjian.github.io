@@ -55,12 +55,33 @@ def discover_pages():
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
+def _find_git():
+    """本机 git.exe 可能失效（WinError 193），与 .tmp-deploy 各审计脚本同口径回退。
+    否则 page_lastmod 全部返回 None，lastmod 会静默退化为 config 兜底值。"""
+    cand = os.environ.get("DEPLOY_GIT_BIN")
+    if cand and os.path.exists(cand):
+        return cand
+    d = ROOT
+    for _ in range(6):
+        local = os.path.join(d, ".tmp-deploy", "PortableGit", "cmd", "git.exe")
+        if os.path.exists(local):
+            return local
+        parent = os.path.dirname(d)
+        if parent == d:
+            break
+        d = parent
+    return "git"
+
+
+GIT_BIN = _find_git()
+
+
 def page_lastmod(url_path):
     """Last commit date (YYYY-MM-DD) for the file behind a pretty URL, or None."""
     rel = "index.html" if url_path == "/" else url_path.strip("/") + "/index.html"
     try:
         out = subprocess.run(
-            ["git", "log", "-1", "--format=%as", "--", rel],
+            [GIT_BIN, "log", "-1", "--format=%as", "--", rel],
             cwd=ROOT, capture_output=True, text=True, timeout=10,
         )
     except (OSError, subprocess.SubprocessError):

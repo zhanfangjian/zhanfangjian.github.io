@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 83 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 84 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -54,6 +54,7 @@ This file is the plain-text edition of all 83 pages of https://chinaarrival.xyz,
 - [The essential apps for a China trip](https://chinaarrival.xyz/guides/essential-apps-for-china/)
 - [Getting Around China: Trains, Metro, Taxis](https://chinaarrival.xyz/guides/getting-around/)
 - [Visiting the Great Wall: Sections and Transport](https://chinaarrival.xyz/guides/great-wall/)
+- [Guangzhou to Hong Kong by High-Speed Rail](https://chinaarrival.xyz/guides/guangzhou-to-hong-kong/)
 - [Hainan 30-Day Visa-Free Entry: Rules & List](https://chinaarrival.xyz/guides/hainan-visa-free/)
 - [Health Declaration for China: Current Entry Rules](https://chinaarrival.xyz/guides/health-declaration/)
 - [Hong Kong and Macao entry from the mainland](https://chinaarrival.xyz/guides/hong-kong-macao-entry/)
@@ -2975,6 +2976,12 @@ SAR crossings, neighbouring-country borders and island ferries sorted by prepara
 
 The West Kowloon rail link, all six land ports with published hours, the Shekou and Fuyong ferries, and how to choose one by arrival point and time.
 ](https://chinaarrival.xyz/guides/hong-kong-to-shenzhen/)[
+- Rail
+
+### Guangzhou to Hong Kong by high-speed rail
+
+Two Guangzhou terminals, daily train frequency, fare classes and monthly HKD adjustment, plus metro connections on arrival.
+](https://chinaarrival.xyz/guides/guangzhou-to-hong-kong/)[
 - Day trip
 
 ### Visiting the Great Wall
@@ -4486,6 +4493,76 @@ Public bus 877 runs from Deshengmen to Badaling in about an hour and a half; the
 
 Most major sections sell tickets through their own official channels (official WeChat accounts and park websites), and peak dates can sell out. Buy from the official channel for your chosen section; be wary of unofficial resellers and of day tours that bundle unnecessary stops.
 
+## Guangzhou to Hong Kong by High-Speed Rail
+
+URL: https://chinaarrival.xyz/guides/guangzhou-to-hong-kong/
+
+# Guangzhou to Hong Kong by high-speed rail
+
+One line, two city terminals and a daily rhythm that makes a same-day hop between Guangzhou and Hong Kong routine. Here is how the service is organised and what to check before you book.
+
+Service facts verified — 2026-12-06
+- Two Guangzhou terminals
+- Cross-border clearances at West Kowloon
+
+## Why the rail link fits this trip
+
+The Guangzhou-Shenzhen-Hong Kong Express Rail Link carries cross-boundary trains between Hong Kong West Kowloon and the mainland network, and the Guangzhou end is served inside the city rather than at a distant airport-style terminal. For travellers already staying in Guangzhou, the train avoids the road crossings entirely and drops them in Tsim Sha Tsui, from where the MTR and Kowloon's hotels are a short ride away. Travelling the other way, it is the fastest surface route from the mainland side into Kowloon, and it connects onward to the rest of the national high-speed network without changing stations in many cases.
+
+## Which Guangzhou station
+
+Short-haul services on the line stop at two Guangzhou terminals: Guangzhou South (Guangzhounan) and Guangzhou East (Guangzhoudong), both listed among the short-haul stations on the operator's destination page. Which one you need depends on the train number printed on your ticket, not on the city alone, so read the ticket before choosing a metro line. MTR's station guide lists the metro interchange at Guangzhou South railway station, where Guangzhou Metro lines serve the surrounding districts; Guangzhou East sits beside its own major rail and metro hub closer to Tianhe. Allow more transfer time at Guangzhou South, which handles far more high-speed services and correspondingly larger crowds.
+
+## Trains and daily frequency
+
+The first and last trains leave Hong Kong West Kowloon at roughly 7 a.m. and 11 p.m. every day. Around 25 pairs of long-haul trains run daily to different mainland destinations, while the Guangzhou-Shenzhen-Hong Kong corridor operates more frequently. Some trips stop at intermediate stations such as Shenzhen North or Futian, so the published journey time to the same Guangzhou terminal varies from train to train; the operator's journey planner is the place to compare specific departures. Two operators run cross-boundary trains: MTR's Vibrant Express and mainland railway services, and both accept the same cross-boundary ticketing rules.
+
+## Fares and tickets
+
+Four classes are offered — second, first, premium and business — with premium and business available only on some mainland trains. Fares are set in renminbi by China State Railway Group, and the Hong Kong dollar price is adjusted monthly with the exchange rate; MTR publishes separate published and implemented fare charts and notes that the implemented fare is the actual selling price. Its worked example shows a West Kowloon to Guangzhou South ticket priced at HK$260 in late January and HK$265 from 1 February after an upward adjustment, which is why an exact fare quoted today may move next month. Tickets are sold through 12306 and through MTR's own cross-boundary channels, and the real-name rule means the passenger name on the booking must match the passport presented at the gate.
+
+## Clearance and documents
+
+This is a cross-boundary route, so a mainland entry or exit applies in addition to Hong Kong immigration. Your eligibility depends on nationality and route: check the [visa checker](https://chinaarrival.xyz/tools/visa-checker/), read the [transit visa guide](https://chinaarrival.xyz/guides/transit-visa/) if you are continuing beyond Guangdong, and confirm the document rules for a Hong Kong side trip in the [Hong Kong and Macao entry guide](https://chinaarrival.xyz/guides/hong-kong-macao-entry/). Carry the passport you will clear with, and keep the booking reference handy, because station staff and automated gates both check identity against the ticket.
+
+## Practical habits
+
+- Read the terminal twice. Guangzhou South and Guangzhou East are far apart; a wrong choice costs most of an hour in the metro.
+
+- Arrive early at West Kowloon. Both boundary inspections, security and gate checks happen in the same station, and peak trains fill quickly.
+
+- Check the monthly fare. If you are price-sensitive, note that HKD fares adjust on the first of each month.
+
+- Split payment options. Mainland and Hong Kong sides lean on different wallets; see [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) before you rely on a single card.
+
+Timetables and fares change. This page summarises the operator's published service and fare information and links the official sources below. Confirm the specific train, terminal and current fare on the operator's booking channel on the day you travel.
+
+## Sources
+
+- [MTR High Speed Rail — Destinations](https://www.highspeed.mtr.com.hk/en/ticket/destination.html), short-haul station list, first/last train times and daily service scale, effective 27 September 2026.
+
+- [MTR High Speed Rail — Fares](https://www.highspeed.mtr.com.hk/en/ticket/fare.html), published versus implemented fares, monthly HKD adjustment and the West Kowloon–Guangzhou South example.
+
+- [MTR High Speed Rail — Connections: Destinations](https://www.highspeed.mtr.com.hk/en/guide/destination.html), metro interchanges at the mainland terminals, updated October 2025.
+
+- [Gov.cn — High-speed rail links HK with new destinations](http://english.www.gov.cn/news/202310/11/content_WS6526030fc6d0868f4e8e0211.html), service enhancements between West Kowloon and Guangzhou East.
+
+Common questions
+
+## Questions visitors ask
+
+**Which Guangzhou station does the high-speed rail use?**
+
+Short-haul trains on the Guangzhou-Shenzhen-Hong Kong line serve two Guangzhou terminals, Guangzhou South (Guangzhounan) and Guangzhou East (Guangzhoudong), both listed among the operator's short-haul stations. MTR's station guide gives the metro interchange for Guangzhou South, so check your ticket for the exact terminal before you set out.
+
+**How much is a high-speed rail ticket from Guangzhou to Hong Kong?**
+
+Second class, first class, premium class and business class are offered, with premium and business available only on some mainland trains. Fares are set in renminbi by China State Railway Group, and the Hong Kong dollar fare is adjusted monthly; MTR's own example shows a West Kowloon to Guangzhou South ticket moving from HK$260 to HK$265 across one monthly adjustment, so always quote the current fare chart.
+
+**When do the first and last trains run between Guangzhou and Hong Kong?**
+
+The first and last trains leave Hong Kong West Kowloon at around 7 a.m. and 11 p.m. each day. Long-haul services run roughly 25 train pairs a day, while the Guangzhou-Shenzhen-Hong Kong corridor is more frequent; because some trips stop at intermediate stations, journey time for the same destination varies by train.
+
 ## Hainan 30-Day Visa-Free Entry: Rules & List
 
 URL: https://chinaarrival.xyz/guides/hainan-visa-free/
@@ -4722,83 +4799,77 @@ No. The 240-hour scheme covers transiting China en route to a third country or r
 
 URL: https://chinaarrival.xyz/guides/hong-kong-to-shenzhen/
 
-# Hong Kong to Shenzhen
+# Hong Kong to Shenzhen: crossing options compared
 
-Two cities, one short trip. Whether you land in Hong Kong and sleep in Shenzhen, or base yourself across the border, the crossing is a choice between rail, road ports and ferries.
+Rail, road and airport-ferry links each suit a different arrival point. Here is how they compare using the official opening hours.
 
-Hours verified — 2026-12-05
-- Six land ports
-- One 24-hour crossing
+Border hours checked 2026-12-06
+- Confirm before travel
+- Not immigration advice
 
-## Why cross here at all
+## Start from your arrival point
 
-Shenzhen is a practical base for the Pearl River Delta: international-standard hotels at mainland prices, fast metro coverage and an airport with its own long-haul network. Many visitors fly into Hong Kong because of cheaper fares or more convenient flight times, then move straight over. Others do the reverse, sleeping in Hong Kong and working or shopping in Shenzhen during the day. Both patterns only work if the border crossing itself is straightforward, and it usually is, as long as you match the option to your arrival point and hour.
+If you land at Hong Kong International Airport, the air-transfer ferry is built around flight connections rather than city-to-city travel. If you arrive through the rail link, Shenzhen North or Futian puts you straight on the mainland high-speed network. If you arrive by road, the land crossings differ mainly in closing time and which part of Shenzhen they serve.
 
-## Option 1 — High-speed rail
+This page is orientation, not a booking service. Treat the hours below as the published baseline and check the official sources shortly before you cross.
 
-The Guangzhou-Shenzhen-Hong Kong Express Rail Link runs from Hong Kong West Kowloon Station, which handles both Hong Kong and mainland exit and entry checks in one building under the co-location arrangement. Short-haul trains on the operator's network stop at Shenzhen North and Futian, both inside Shenzhen, so you can reach the city centre without touching a road border. The station publishes service hours of 6:00 a.m. to midnight, and ticketing is shared between MTR and 12306. Because clearance happens at West Kowloon before departure, plan to arrive well ahead of your train, not minutes before.
+## Rail: West Kowloon to Shenzhen North or Futian
 
-## Option 2 — Land ports
+The high-speed link connects Hong Kong West Kowloon with Shenzhen North and Futian. The official border-control list gives Express Rail Link West Kowloon operating hours of 06:30 to 23:30. Trains are frequent on the corridor, but the exact calling pattern changes, so verify the same-day service before setting out.
 
-Six major land checkpoints connect Shenzhen with Hong Kong. All are reachable by Shenzhen Metro, and their published hours differ enough that the time of day often decides the route for you:
+- Best for: central Kowloon departure points and onward rail travel in Guangdong.
 
-| Checkpoint | Published hours | Metro access | Known for
+- Watch for: the boundary is cleared at West Kowloon under the co-location arrangement, so arrive earlier than you would for an ordinary domestic train.
 
-| Luohu | 6:30 a.m.–11:59 p.m. | Line 1, Luohu Station | Busiest flow, direct MTR connection into Hong Kong
+## Land crossings and their published hours
 
-| Futian | 6:30 a.m.–10:30 p.m. | Lines 4 or 10, Futian Checkpoint Station | Direct link toward Tsim Sha Tsui and east Kowloon
+The official Easy Boundary list gives six passenger land crossings with published hours. Use the closing time first, then the side of the city you are starting from.
 
-| Huanggang | 24 hours | Line 7, Huanggang Checkpoint Station | Late-night and early-morning crossings
+- Huanggang: 24 hours.
 
-| Shenzhen Bay | 6:30 a.m.–11:59 p.m. | Line 13, Shenzhen Bay Checkpoint Station | Co-located inspections; buses toward Tuen Mun and the airport
+- Lo Wu: 06:30 to midnight.
 
-| Wenjindu | 7 a.m.–10 p.m. | Line 9, Wenjin Station, then a short walk | Usually lighter queues; cross-border bus required
+- Shenzhen Bay: 06:30 to midnight for passenger clearance.
 
-| Liantang | 7 a.m.–10 p.m. | Lines 2/8, Liantang Checkpoint Station | Modern facilities, cheaper onward transport
+- Lok Ma Chau Spur Line: 06:30 to 22:30.
 
-Hours and metro references above come from the Shenzhen municipal government's English travel notice and the Pingshan District checkpoints page; reconfirm before you travel, since ports adjust schedules seasonally.
+- Man Kam To: 07:00 to 22:00.
 
-## Option 3 — Ferries
+- Heung Yuen Wai: 07:00 to 22:00.
 
-If you land at Hong Kong International Airport, the fastest path to western Shenzhen can be the sea. Ferries run between Hong Kong and the Shekou Cruise Homeport in Nanshan, and between Hong Kong and the Fuyong ferry terminal attached to Shenzhen Bao'an International Airport. Transfer passengers at Hong Kong airport can use the SkyPier link without clearing Hong Kong immigration first, which makes Shekou an efficient route for a same-day move. Published operating windows are roughly 7 a.m. to 10:30 p.m. at Shekou and 8 a.m. to 9 p.m. at Fuyong; timetables change, so check the operator's booking page on the day.
+Sha Tau Kok clearance is suspended until further notice on the Hong Kong side, according to the Immigration Department. Do not plan around it until the notice changes.
 
-## Picking the right crossing
+Late at night, the practical shortlist narrows quickly: Huanggang stays open 24 hours, while Lo Wu and Shenzhen Bay stop at midnight. If you are already on the wrong side of town when those close, the 24-hour option is the safer default, subject to transport connections still running.
 
-- Arriving at Hong Kong airport after a long flight: compare the ferry to Shekou against crossing into Hong Kong first and taking a taxi or coach east; the ferry wins when your Shenzhen hotel sits in Nanshan or near Qianhai.
+## Ferries: useful only in the air-transfer sense
 
-- Travelling late at night: Huanggang is the only passenger port open around the clock, and it feeds directly into Shenzhen Metro Line 7.
+Hong Kong International Airport's SkyPier lists Shenzhen Shekou and Shenzhen Fuyong among its served ports. These are air-transfer services: passengers must hold the required ferry and air tickets and remain in the airport restricted area. They are not a general ferry that drops ordinary travellers into central Shenzhen or lets them enter Hong Kong.
 
-- Heading to Futian or Shenzhen North stations: the high-speed rail saves the road queue entirely and drops you beside the metro.
+That makes the ferry a strong choice when it fits the journey shape — arrive at the airport, connect to a flight or arrive from one, and move between the airport and Shekou or Fuyong without entering Hong Kong. It is the wrong tool for a Kowloon hotel to Shenzhen day trip.
 
-- Staying in east Hong Kong: Luohu keeps you closest to the East Rail Line and the older crossing infrastructure.
+## How to choose in practice
 
-- With heavy luggage: rail and ferry both avoid lifting bags up the footbridges that connect some land ports.
+- Daytime, city centre to city centre: compare the West Kowloon rail link against the nearest road crossing by closing time and local connections.
 
-## Documents and entry conditions
+- After 22:00: Huanggang is the only listed 24-hour road option; Lo Wu and Shenzhen Bay remain open until midnight, the others have already closed.
 
-The crossing touches two immigration systems. Leaving or entering Hong Kong follows Hong Kong immigration rules; entering the mainland follows Chinese entry rules, which depend on your nationality and route. Confirm your mainland eligibility before you queue — the [visa checker](https://chinaarrival.xyz/tools/visa-checker/), [transit visa guide](https://chinaarrival.xyz/guides/transit-visa/) and [Hong Kong and Macao entry guide](https://chinaarrival.xyz/guides/hong-kong-macao-entry/) explain the schemes we cover. Carry the passport you will clear with, plus any permit your route requires. On the mainland side, duty-free allowance for personal items acquired abroad is set by value; the municipal government publishes the current thresholds, and they are lower than many travellers assume.
+- Flying in or out of Hong Kong: ask whether the SkyPier ferry matches your airline and timing before treating it as your crossing.
 
-## Practical habits
+- Carrying luggage: rail and road both handle bags, but ferry hand-baggage limits are tighter because the service sits inside the airport transfer system.
 
-- Check port hours twice. A crossing that closes at 10:30 p.m. can strand a delayed arrival; Huanggang is the fallback.
-
-- Keep payment options split. Hong Kong still leans on Octopus and HKD cash; Shenzhen leans on mobile payment and RMB. Read [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) before you rely on a single card.
-
-- Use the official channels. Shenzhen publishes crossing guidance through the WeChat account 深圳口岸发布, and ferry operators sell through their own booking sites.
-
-- Mind the clocks at West Kowloon. Arrive with enough time for both inspections, security and gate closure.
-
-Rates and hours change. This page summarises published operating information and links the official sources below. Verify the specific sailing, train or checkpoint on the day of travel, and treat airline and operator pages as authoritative over anything quoted here.
+Scope note: opening hours, service patterns and document rules change. Confirm with the official sources below and the relevant SAR or mainland authority before travel. A mainland visa-free stay does not by itself cover Hong Kong — see [Hong Kong and Macao entry](https://chinaarrival.xyz/guides/hong-kong-macao-entry/).
 
 ## Sources
 
-- [Shenzhen Government Online — Shenzhen-Hong Kong travel guide: six major border crossings & tips](http://www.sz.gov.cn/en_szgov/news/notices/content/post_12593648.html), updated 2026-01-09.
+- Hong Kong Immigration Department — [Control Point Locations and opening hours](https://www.immd.gov.hk/eng/contactus/control_points.html).
 
-- [Pingshan District Government — Ports in Shenzhen (checkpoints, ferry terminals, West Kowloon Station port)](https://www.szpsq.gov.cn/English/SERVICES/Checkpoints/content/post_11122192.html), updated 2026-10-12.
+- Easy Boundary — [current control-point operating hours](https://www.sb.gov.hk/eng/bwt/status.html?type=outbound).
 
-- [MTR Corporation — Hong Kong West Kowloon Station, station service hours and short-haul destinations](https://www.highspeed.mtr.com.hk/en/about/wek.html).
+- Hong Kong International Airport — [SkyPier Terminal ferry transfer rules and served ports](https://www.hongkongairport.com/en/transport/mainland-connection/ferry-transfer.page).
 
-- [Chu Kong Passenger Transport — Shekou and Fuyong ferry booking and routes](https://www.cmskchp.com/transport).
+- MTR Corporation — [operator information for the Hong Kong section of the high-speed rail link](https://www.mtr.com.hk/).
+
+- Site method: [methodology and source grading](https://chinaarrival.xyz/methodology/).
 
 Common questions
 
@@ -4806,15 +4877,15 @@ Common questions
 
 **What is the fastest way from Hong Kong to Shenzhen?**
 
-The high-speed rail from Hong Kong West Kowloon to Shenzhen North or Futian is the quickest city-centre link, with through co-location clearance at West Kowloon. Short-haul destinations on the operator's network include both Shenzhen North and Futian, and the station operates daily from early morning to midnight.
+For most travellers the high-speed rail link is the simplest option: trains run between Hong Kong West Kowloon and Shenzhen North or Futian, and the official border-control list gives West Kowloon operating hours of 06:30 to 23:30. Check the same-day service pattern before you go.
 
-**Which Shenzhen port is open 24 hours?**
+**Which land crossing is open latest?**
 
-Huanggang Checkpoint operates around the clock for passengers, making it the practical choice for very late or very early crossings. It is served by Shenzhen Metro Line 7 at Huanggang Checkpoint Station.
+Huanggang operates 24 hours. Lo Wu and Shenzhen Bay close at midnight, Lok Ma Chau Spur Line at 22:30, and Man Kam To and Heung Yuen Wai at 22:00; Sha Tau Kok clearance is suspended. Hours change, so confirm before travelling.
 
-**Can I take a ferry from Hong Kong to Shenzhen?**
+**Can I use the ferry to enter Shenzhen from Hong Kong?**
 
-Yes. The Shekou Cruise Homeport in Nanshan and the Fuyong ferry terminal next to Shenzhen airport both run ferry connections to Hong Kong, including the airport link. Fuyong operates roughly 8 a.m. to 9 p.m.; Shekou Cruise Homeport roughly 7 a.m. to 10:30 p.m., so check the current timetable before travelling.
+The Shekou and Fuyong ferries at Hong Kong International Airport's SkyPier are air-transfer services for passengers connecting to flights; they are not a general cross-border ferry to Shenzhen and do not admit ordinary arrivals into Hong Kong. Use them only with the required air ticket and stay within the transfer rules.
 
 ## China Hotels for Foreign Guests: What to Check
 

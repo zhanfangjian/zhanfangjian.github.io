@@ -2,7 +2,7 @@
 
 > Independent editorial project compiling publicly announced Chinese entry rules and practical travel information for foreign visitors. It is not a government service and not a travel agency. Entry-rule figures are sourced from official publications and carry verification dates; attraction, food and day-count suggestions are labelled editorial judgement.
 
-This file is the plain-text edition of all 74 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
+This file is the plain-text edition of all 83 pages of https://chinaarrival.xyz, regenerated from the HTML site by `scripts/build-llms-full.py`. Use it when you need the whole site in one place; `https://chinaarrival.xyz/llms.txt` is the shorter reading guide.
 
 ## Contents
 
@@ -37,6 +37,7 @@ This file is the plain-text edition of all 74 pages of https://chinaarrival.xyz,
 - [Visa on Arrival in China: What Exists and What Does Not](https://chinaarrival.xyz/faq/visa-on-arrival/)
 - [Guides for Foreign Visitors to China | China Arrival Guide](https://chinaarrival.xyz/guides/)
 - [Accommodation Rules in China: 24-Hour Filing](https://chinaarrival.xyz/guides/accommodation-registration/)
+- [From China's airports to the city](https://chinaarrival.xyz/guides/airport-to-city/)
 - [Arriving at a Chinese Airport: After Landing](https://chinaarrival.xyz/guides/arriving-at-airports/)
 - [Beijing–Shanghai High-Speed Rail Guide | China Arrival Guide](https://chinaarrival.xyz/guides/beijing-shanghai-high-speed-rail/)
 - [Best Time to Visit China: Seasons & Crowds](https://chinaarrival.xyz/guides/best-time-to-visit/)
@@ -44,17 +45,25 @@ This file is the plain-text edition of all 74 pages of https://chinaarrival.xyz,
 - [Chengdu Panda Base Guide: Tickets, Booking and Hours](https://chinaarrival.xyz/guides/chengdu-panda-base/)
 - [China Customs on Arrival: Red vs Green Channel](https://chinaarrival.xyz/guides/china-customs-declaration/)
 - [China Festival Calendar: Holidays and Travel](https://chinaarrival.xyz/guides/china-festival-calendar/)
+- [Inside China's railway stations](https://chinaarrival.xyz/guides/china-railway-stations/)
 - [China Visa Application Guide: Types, Documents and Process](https://chinaarrival.xyz/guides/china-visa-application/)
 - [Travelling in China with Children: Practical Planning Notes](https://chinaarrival.xyz/guides/china-with-kids/)
 - [Chongqing Hongya Cave Guide: Lights, Views and Entry](https://chinaarrival.xyz/guides/chongqing-hongya-cave/)
+- [Crossing into China with children](https://chinaarrival.xyz/guides/crossing-with-children/)
 - [Getting Connected in China: SIM, eSIM and Data](https://chinaarrival.xyz/guides/esim-and-connectivity/)
+- [The essential apps for a China trip](https://chinaarrival.xyz/guides/essential-apps-for-china/)
 - [Getting Around China: Trains, Metro, Taxis](https://chinaarrival.xyz/guides/getting-around/)
 - [Visiting the Great Wall: Sections and Transport](https://chinaarrival.xyz/guides/great-wall/)
 - [Hainan 30-Day Visa-Free Entry: Rules & List](https://chinaarrival.xyz/guides/hainan-visa-free/)
 - [Health Declaration for China: Current Entry Rules](https://chinaarrival.xyz/guides/health-declaration/)
+- [Hong Kong and Macao entry from the mainland](https://chinaarrival.xyz/guides/hong-kong-macao-entry/)
+- [Hong Kong to Shenzhen: Crossing Options Compared](https://chinaarrival.xyz/guides/hong-kong-to-shenzhen/)
 - [China Hotels for Foreign Guests: What to Check](https://chinaarrival.xyz/guides/hotels-accepting-foreigners/)
 - [Language and Translation in China: Apps & VPN](https://chinaarrival.xyz/guides/language-and-translation/)
+- [Luggage storage and forwarding in China](https://chinaarrival.xyz/guides/luggage-storage-and-forwarding/)
+- [China's land borders and overland crossings](https://chinaarrival.xyz/guides/overland-border-crossings/)
 - [Paying in China: Alipay, WeChat Pay, Cards](https://chinaarrival.xyz/guides/pay-in-china/)
+- [Scams and common problems in China](https://chinaarrival.xyz/guides/scams-and-common-problems/)
 - [The Ancient Silk Road in China: Route and Cities](https://chinaarrival.xyz/guides/silk-road/)
 - [Staying Safe in China: Scams and Emergency Numbers](https://chinaarrival.xyz/guides/staying-safe/)
 - [China Departure Tax Refund: Rules and Rates](https://chinaarrival.xyz/guides/tax-refund/)
@@ -2038,7 +2047,7 @@ URL: https://chinaarrival.xyz/destinations/suzhou/
 
 Classical gardens, canal streets and silk at the heart of the Jiangnan water country — a compact contrast to Shanghai next door.
 
-Policy notes verified 2026-11-26
+Policy notes verified 2026-12-05
 - Starter guide — recommendations are editorial
 
 ## Why people come
@@ -2051,6 +2060,12 @@ Policy notes verified 2026-11-26
 
 - Water towns nearby. Zhouzhuang, Tongli and Luzhi make easy day trips from the city.
 
+## Choosing the gardens
+
+The famous names carry the crowds. Humble Administrator's Garden is the largest and busiest; Lingering Garden is more intricate and often calmer. For a quieter hour, smaller gardens such as Master-of-Nets Garden or the Lion Grove rockery reward a slow walk far more than a rushed circuit of the flagship sites.
+
+A practical rule: enter one major garden as it opens, then spend the rest of the morning somewhere smaller. Two gardens in a day is plenty; three turns the afternoon into a checklist.
+
 ## Arriving
 
 - Rail: frequent high-speed services from Shanghai and Nanjing; see [getting around](https://chinaarrival.xyz/guides/getting-around/) for passport verification.
@@ -2059,11 +2074,25 @@ Policy notes verified 2026-11-26
 
 - In the city: metro plus buses and taxis; canal areas are best on foot or by boat.
 
+## Getting around the city
+
+- Metro: links the old town with the major stations and the newer districts; stations announce in English and accept mobile payment.
+
+- Taxis and ride-hailing: use the ranks at both stations and expect the meter on flagged cabs; unlicensed cars waiting at exits are best declined.
+
+- On foot and by boat: Pingjiang Road and the canal lanes are made for walking, and an evening boat ride gives the water streets a different light.
+
 ## How long to stay
 
 - 2 days: gardens, Pingjiang Road, an evening performance.
 
 - 3 days: adds a water town or the Suzhou Museum and Tiger Hill.
+
+## Seasons and pacing
+
+Spring and autumn are the comfortable windows; summer brings heat and humidity, and the early-summer plum-rain stretch soaks the stone paths. Winter is cold and damp, but the gardens are quietest. Peak holiday weeks fill every famous garden — start at opening time and keep afternoons flexible.
+
+Build each day around one anchor sight rather than a chain: a morning garden, a canal-side lunch, a museum or a small second garden, then an evening performance or a night walk along the water.
 
 ## A suggested two-day shape
 
@@ -2082,6 +2111,14 @@ Outline only — opening hours, performance times and transport schedules change
 - Some schemes restrict movement geographically — confirm scope with the [visa checker](https://chinaarrival.xyz/tools/visa-checker/).
 
 - Accommodation registration applies as elsewhere ([guide](https://chinaarrival.xyz/guides/accommodation-registration/)).
+
+## Pitfalls
+
+- Touts outside stations offering garden tickets or day tours — buy through official channels and decline unsolicited guides.
+
+- Souvenirs priced by weight in market stalls; quality varies, and established shops rarely haggle.
+
+- Fitting Zhouzhuang, Tongli and the major gardens into one day — choose one water town and keep it to half a day.
 
 Scope note: attraction descriptions and time suggestions are editorial judgement, not policy claims; the dated policy notes above are verified against primary sources.
 
@@ -2776,6 +2813,12 @@ Linking overseas cards to Alipay and WeChat Pay, direct card acceptance, cash wi
 
 Local SIM at operator halls, travel eSIMs, roaming, device requirements and the SMS verification trap.
 ](https://chinaarrival.xyz/guides/esim-and-connectivity/)[
+- Data
+
+### The essential apps for a China trip
+
+Maps, wallets, DiDi, city transit apps and translation packs — what to install first and the fallbacks that cover you.
+](https://chinaarrival.xyz/guides/essential-apps-for-china/)[
 - Transport
 
 ### Getting around
@@ -2812,6 +2855,18 @@ Passport checks before booking: automatic online verification, manual photo revi
 
 Free allowances, the 130 cm high-speed size limit, power banks, sprays, alcohol caps and consignment for oversize bags.
 ](https://chinaarrival.xyz/rail/luggage-rules/)[
+- Transport
+
+### Inside China's railway stations
+
+Security screening, the passport gate lane, waiting halls, boarding rhythm and what to do when something goes wrong.
+](https://chinaarrival.xyz/guides/china-railway-stations/)[
+- Transport
+
+### Luggage storage and forwarding
+
+Oversize and overweight bags: station consignment, mail-back, temporary storage and the habits that protect essentials.
+](https://chinaarrival.xyz/guides/luggage-storage-and-forwarding/)[
 - Transport
 
 ### Refunds and changes
@@ -2902,6 +2957,24 @@ Eligibility, the 200-yuan threshold, the 11%/8% bands, instant refund, 2026 proc
 
 The island's own waiver: 61 countries, entry and exit through Hainan only, how it differs from the unilateral and transit schemes.
 ](https://chinaarrival.xyz/guides/hainan-visa-free/)[
+- Entry rules
+
+### Hong Kong and Macao entry
+
+A SAR side trip is a second border: West Kowloon rail, land crossings and the documents each region applies to your passport.
+](https://chinaarrival.xyz/guides/hong-kong-macao-entry/)[
+- Entry rules
+
+### Land borders and overland crossings
+
+SAR crossings, neighbouring-country borders and island ferries sorted by preparation type, with permit caveats and weather stoppages.
+](https://chinaarrival.xyz/guides/overland-border-crossings/)[
+- Crossing
+
+### Hong Kong to Shenzhen
+
+The West Kowloon rail link, all six land ports with published hours, the Shekou and Fuyong ferries, and how to choose one by arrival point and time.
+](https://chinaarrival.xyz/guides/hong-kong-to-shenzhen/)[
 - Day trip
 
 ### Visiting the Great Wall
@@ -2920,6 +2993,12 @@ Xi'an to Kashgar through the Hexi Corridor: which cities to stop at, how many da
 
 The landing sequence end to end: immigration queues, documents, customs channels and getting into the city.
 ](https://chinaarrival.xyz/guides/arriving-at-airports/)[
+- Arrival
+
+### From the airport to the city
+
+Rail, express, metro, taxi and ride-hailing compared across the main gateways, with journey times and late-night caveats.
+](https://chinaarrival.xyz/guides/airport-to-city/)[
 - Language
 
 ### Language and translation
@@ -2974,6 +3053,12 @@ Indicative daily costs by travel style and city tier, where the money goes, paym
 
 Visitor-facing scams and how to defuse them, the emergency numbers worth saving, document habits, and what consulates can do.
 ](https://chinaarrival.xyz/guides/staying-safe/)[
+- Safety
+
+### Scams and common problems
+
+Recognition first: the approach-venue-pressure-payment script, the red flags worth a hard stop, and where to report afterwards.
+](https://chinaarrival.xyz/guides/scams-and-common-problems/)[
 - Money
 
 ### Travel insurance for China
@@ -2986,6 +3071,12 @@ The clauses that actually matter — medical limits, evacuation, exclusions, dir
 
 Documents and child tickets, prams on rail and metro, realistic pacing, food and water basics, and where family logistics work well.
 ](https://chinaarrival.xyz/guides/china-with-kids/)[
+- Family
+
+### Crossing into China with children
+
+Per-child passports and permissions, family customs forms, concession checks and pram-friendly routing at the border.
+](https://chinaarrival.xyz/guides/crossing-with-children/)[
 - Destinations
 
 ### City starter guides
@@ -3103,6 +3194,98 @@ Yes. The National Immigration Administration has rolled out online registration 
 **Who can file the registration?**
 
 Either the guest or the host can file. Because the host knows the property details best, a first-time registration is normally assisted by the host; a guest may file alone if they previously registered at the same address or live in their own home. Failure to register can lead to a warning and a fine.
+
+## From China's airports to the city
+
+URL: https://chinaarrival.xyz/guides/airport-to-city/
+
+# From the airport to the city
+
+The cheapest route and the fastest route are rarely the same one. Compare the main gateways before you land so the first hour does not become a negotiation.
+
+Journey times from operator notices
+- Check terminal and line
+- Plan a late-night fallback
+
+## The main gateways compared
+
+| Airport | Fastest link | Typical time | Good to know
+
+| Beijing Capital (PEK) | Airport Express metro | — | Reaches Dongzhimen in the north-east; no high-speed station on site.
+
+| Beijing Daxing (PKX) | Airport Express + intercity rail | About 19 min to Caoqiao; about 28 min to Beijing West; about 19 min to Xiong'an | Express and intercity share the ground transport centre below the terminal.
+
+| Shanghai Pudong (PVG) | Maglev + Metro Line 2 | Maglev about 8 min for 30 km to Longyang Road | Lines 2, 7, 16 and 18 at the interchange; maglev generally runs to about 21:40.
+
+| Shanghai Hongqiao (SHA) | Walk + metro | Same complex | Airport and high-speed station share one hub; Metro Lines 2, 10 and 17.
+
+| Chengdu Shuangliu (CTU) | Rail below Terminal 2 | About 15 min to Chengdu East; about 10 min to Chengdu South | Connects to the national high-speed network.
+
+| Chengdu Tianfu (TFU) | High-speed station | — | On the Chengdu–Zigong–Yibin line; serves Chengdu East and southern Sichuan cities.
+
+| Guangzhou Baiyun (CAN) | Metro + airport bus | — | Check which terminal your booking uses.
+
+| Shenzhen Bao'an (SZX) | Operator-published transfers | — | Confirm modes and hours before landing; many visitors continue to Hong Kong by rail or land border.
+
+| Chongqing Jiangbei (CKG) | Metro + airport bus | — | High-speed rail connections to Chengdu, Guiyang and beyond.
+
+| Xi'an Xianyang (XIY) | Airport express + intercity rail | — | Express bus and rail both serve the urban area.
+
+| Hangzhou Xiaoshan (HGH) | Metro + airport bus | — | Metro reaches the city; buses cover other districts.
+
+| Kunming Changshui (KMG) | Metro + bus | — | International services plus dense domestic links.
+
+| Sanya / Haikou (SYX/HAK) | Island ring railway + bus | — | Eastern ring line connects Haikou, Wanning, Sanya and the airport towns.
+
+| Guilin Liangjiang (KWL) | Rail connections | — | Many itineraries route through Guangzhou, Shenzhen or Chongqing instead.
+
+Smaller gateways follow the same pattern — metro, airport bus or an express road link — but the line changes with the city, so confirm on the airport's own channels before landing. The underlying detail is in [airport rail links](https://chinaarrival.xyz/rail/airport-rail-links/).
+
+## Choosing the mode
+
+- Metro or airport express: cheapest and immune to traffic outside rush hour; tap-in with foreign bank cards works in an increasing number of systems, with tokens and transit apps as fallbacks — see [metro cards and payment](https://chinaarrival.xyz/faq/metro-cards/).
+
+- Rail: airport stations use the same real-name rules as any other station, so book on 12306 with your passport and carry the original document to the gate.
+
+- Official taxi: use the ranked stand, not touts inside the hall; the meter should run.
+
+- Ride-hailing: apps record the route and driver, show a fare estimate and work once you are connected — see [taxis and ride-hailing](https://chinaarrival.xyz/faq/taxi-didi/).
+
+The wider city picture — stations, tickets, metros and etiquette — is in [getting around](https://chinaarrival.xyz/guides/getting-around/), and the landing sequence itself is in [arriving at airports](https://chinaarrival.xyz/guides/arriving-at-airports/).
+
+## Timing and late nights
+
+Metro and airport express services stop around late evening; posted first and last train times are the reliable source, and airport stations can have thinner timetables late at night. The maglev to Longyang Road generally runs to about 21:40. If you land after the last train, the official taxi queue or a booked car is the realistic option — keep your hotel's Chinese name or booking confirmation on screen for the driver.
+
+Scope note: journey times are typical fastest services from operator notices and official reporting, not guarantees. New lines open frequently; confirm your exact airport, terminal and date on 12306 and the airport's own site.
+
+## Sources
+
+- Beijing Municipal Government — [Daxing Airport's one-hour transport circle](https://www.beijing.gov.cn/ywdt/zwzt/jjjyth/jtxx/202501/t20250109_3984893.html).
+
+- Shanghai Maglev — [line description](https://wx.smtdc.com/wx/DisplayShow.aspx?Id=35).
+
+- Shanghai Airport Group — [maglev operating hours and fares](https://www.shanghaiairport.com/cxf/index.html).
+
+- China Railway 12306 — [station names, timetables and tickets](https://www.12306.cn/).
+
+- Beijing Municipal Government — [foreign-card metro tap-in first anniversary](https://www.beijing.gov.cn/ywdt/gzdt/202510/t20251006_4215897.html).
+
+Common questions
+
+## Questions visitors ask
+
+**Which airport link is usually fastest?**
+
+It depends on the airport: the maglev from Pudong to Longyang Road takes about eight minutes, Daxing's express reaches Caoqiao in about nineteen, and Chengdu Shuangliu's rail station is about fifteen minutes from Chengdu East. Where no direct rail exists, the airport express metro is usually the fastest option.
+
+**Should I take the metro or a taxi from the airport?**
+
+Metro wins on price and predictability outside rush hour; taxis win with heavy luggage, late arrivals or several passengers. Either way, use the official rank or a ride-hailing app rather than approaching kerb touts.
+
+**What if I land after the last train?**
+
+Plan for the official taxi queue or a booked car, keep your hotel's Chinese address on screen, and check first and last train times at the airport before you fly so the connection is not a surprise.
 
 ## Arriving at a Chinese Airport: After Landing
 
@@ -3605,6 +3788,78 @@ Yes. It is one of the three big domestic travel surges, along with National Day 
 
 Independent shops, restaurants, banks and government offices. Supermarkets, convenience stores, pharmacies, hospitals and major transport infrastructure keep running.
 
+## Inside China's railway stations
+
+URL: https://chinaarrival.xyz/guides/china-railway-stations/
+
+# Inside China's railway stations
+
+Security, the document scan, the correct waiting hall, then the platform. A smooth station run is mostly sequencing — here is the order of operations.
+
+Guide verified 2026-12-05
+- Arrive 30–45 minutes early
+- Carry the passport used at booking
+
+## Before you leave for the station
+
+Tickets are tied to a named traveller and document, so finish [identity verification](https://chinaarrival.xyz/rail/id-verification/) first — online through 12306, or in person at a staffed counter — and bring the exact passport used at booking. E-tickets are the norm, so screenshot the booking confirmation and the train number rather than relying on a signal underground. If your city has more than one major station, double-check which one your ticket names; they can be far apart.
+
+## Arrival rhythm
+
+- Arrive 30–45 minutes early; big hub stations add security screening, a document scan and a walk to the correct waiting hall.
+
+- Departure boards show the waiting hall (检票口) for each train. The gate opens 15–30 minutes before departure and closes a few minutes before the train leaves.
+
+- On the platform, cars are numbered and tickets name your car and seat. Boarding the wrong end costs time, not money.
+
+- Allow longer during holiday peaks and at unfamiliar mega-stations; see the [festival calendar](https://chinaarrival.xyz/guides/china-festival-calendar/) for the busiest weeks.
+
+## Documents at the gate
+
+The gate scan matches your document against the booking, so carry the original passport used to buy the ticket. Automated gates accept passports where available; otherwise use the manual lane, staffed by officers who can resolve problems on the spot. Self-service ticket machines generally read only Chinese resident ID cards, so do not rely on them for purchase or collection. Full routes and failure fixes are in [rail identity verification](https://chinaarrival.xyz/rail/id-verification/).
+
+Foreign Permanent Resident ID Card holders can register online and pass station gates self-service like Chinese ID-card users. Travellers using Hong Kong, Macao or Taiwan permits have their own flows at stations and on 12306.
+
+## Luggage at the station
+
+Large suitcases ride in the racks at the carriage ends. If your bag breaks the weight or size limits, the usual answer is the station's [luggage consignment service](https://chinaarrival.xyz/guides/luggage-storage-and-forwarding/) before security; you collect it at the destination station later the same day, so budget time on both ends and keep a small bag with documents, medication and a change of clothes. Cross-border high-speed services do not handle checked luggage at all.
+
+## When something goes wrong
+
+- Refunds and changes are handled in the 12306 app or at staffed counters; the fee is shown before you confirm — see [refunds and changes](https://chinaarrival.xyz/rail/refund-change/).
+
+- Delays happen: watch the departure boards, listen for announcements and keep your ticket reference handy.
+
+- Offline habits pay off — downloaded maps, translated addresses and ticket screenshots work when the network does not.
+
+For the wider picture — train types, seat classes, real-name rules and the full passenger flow — start with [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/) and [buying tickets](https://chinaarrival.xyz/rail/buying-tickets/).
+
+Scope note: station procedures, opening windows and gate technology change. Confirm the current flow at your station and on 12306, and treat staffed counters as the authoritative fallback.
+
+## Sources
+
+- State Council — [online identity verification for foreign passports](https://www.gov.cn/yaowen/liebiao/202311/content_6917541.htm) (National Railway Administration notice, November 2023).
+
+- China Railway 12306 — [timetables, tickets and passenger notices](https://www.12306.cn/).
+
+- China Railway 12306 — [passenger carry-on luggage notice](https://kyfw.12306.cn/otn/gonggao/luggage.html).
+
+Common questions
+
+## Questions visitors ask
+
+**How early should I arrive at a Chinese railway station?**
+
+Aim for 30 to 45 minutes before departure on high-speed routes and longer during holiday peaks or at unfamiliar mega-stations. Gates open 15 to 30 minutes before departure and close a few minutes before the train leaves.
+
+**Which lane do I use at the gate with a foreign passport?**
+
+Use the automated gate with your passport where available, or the manual inspection lane. Self-service ticket machines generally read only Chinese resident ID cards, so keep your passport with you for any counter or gate problem.
+
+**What happens to oversized luggage at the station?**
+
+It normally goes through the station's luggage consignment service before security, and you collect it at the destination station later the same day. Keep essentials in a small carry-on and note that cross-border high-speed trains do not carry checked luggage.
+
 ## China Visa Application Guide: Types, Documents and Process
 
 URL: https://chinaarrival.xyz/guides/china-visa-application/
@@ -3864,6 +4119,72 @@ The facade lighting usually switches on around dusk, commonly between 18:00 and 
 
 Shoot from across the river rather than from inside: the Qiansimen Bridge deck and the riverside below the Jiangbei Grand Theatre give the classic skyline-and-bridge view. Inside the complex you mostly get close-up shots of the stilted facades.
 
+## Crossing into China with children
+
+URL: https://chinaarrival.xyz/guides/crossing-with-children/
+
+# Crossing into China with children
+
+Every child is a separate traveller on paper: own passport, own permission, own place in the queue. Here is the document shape and the border routine for families.
+
+Documents per child
+- Concession rules change
+- Not medical advice
+
+## Documents first
+
+Each child travels on their own passport and needs the same entry permission as the adults — a matching visa-free scheme or a visa issued in their own name. Visa-free schemes apply per passport, so a family can qualify together while still carrying separate documents for each child. Keep every child's passport with yours, because checks happen per person, and store digital scans offline as a back-up.
+
+Use the [visa checker](https://chinaarrival.xyz/tools/visa-checker/) for your nationality and confirm age-related rules with the mission before booking flights — this page cannot replace that step. The wider document picture is in [applying for a Chinese visa](https://chinaarrival.xyz/guides/china-visa-application/).
+
+## At the border
+
+- Have passports ready in one hand; officers may ask about your stay, accommodation and onward plans — answer plainly.
+
+- A customs declaration form can cover a family travelling together, but cash limits apply per person; see [customs declaration](https://chinaarrival.xyz/guides/china-customs-declaration/).
+
+- If your route includes Hong Kong or Macao, remember those are separate immigration systems with their own document rules for children; check both sides before crossing — see [Hong Kong and Macao entry](https://chinaarrival.xyz/guides/hong-kong-macao-entry/).
+
+- Health and quarantine rules are simple for most travellers but can tighten at short notice; see [health declaration](https://chinaarrival.xyz/guides/health-declaration/).
+
+## Concessions, prams and queues
+
+Child concession rules exist on transport and at attractions, but they have changed over time and differ between rail, airlines and venues. Check the current standard on the official ticketing channel for each operator rather than trusting a number quoted online. Add the child as a traveller in the booking app so fares calculate correctly — [high-speed rail basics](https://chinaarrival.xyz/rail/high-speed-basics/) explains the real-name rule.
+
+Plan the physical side: stations provide lifts between concourse and platform, metro wide gates admit folded prams, older lines mean more stairs, and ride-hailing lets you request a larger vehicle. Travel off-peak where possible and ask staff for the accessible route rather than carrying a loaded pram onto an escalator — the family logistics are expanded in [travelling with children](https://chinaarrival.xyz/guides/china-with-kids/).
+
+## Food, water and the first days
+
+Children are more sensitive to unfamiliar food and water, so favour freshly cooked, served-hot dishes, drink bottled or boiled water, and carry familiar snacks for difficult days. For vaccines, medication or dietary restrictions, have a travel-health appointment before departure; this page gives logistics, not medical advice.
+
+Scope note: document, ticket and concession rules change and are enforced per person. Verify through official channels for each operator, and treat this page as orientation for family logistics.
+
+## Sources
+
+- National Immigration Administration — [unilateral visa-free country list](https://www.nia.gov.cn/n741440/n741577/c1731154/content.html).
+
+- National Immigration Administration — [24-hour and 240-hour visa-free transit policy](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html).
+
+- General Administration of Customs of China — [entry rules, allowances and family declarations](http://www.customs.gov.cn/).
+
+- Site method: [methodology and source grading](https://chinaarrival.xyz/methodology/).
+
+Common questions
+
+## Questions visitors ask
+
+**Does my child need their own visa for China?**
+
+Children need the same entry permission as the accompanying adult: visa-free schemes apply per passport, and otherwise each child needs a visa application in their own name with their own documents. Check the visa checker and confirm age rules with the mission.
+
+**Do children get concessions on transport and tickets?**
+
+Concession rules exist, but they differ between rail, airlines and venues and have changed over time. Add the child as a traveller in the official booking channel and check the current standard there rather than relying on quoted numbers.
+
+**Can a family share one customs form?**
+
+One declaration form can cover a family travelling together, but cash limits apply per person, and each child still carries their own passport for the border checks.
+
 ## Getting Connected in China: SIM, eSIM and Data
 
 URL: https://chinaarrival.xyz/guides/esim-and-connectivity/
@@ -3936,6 +4257,82 @@ Not necessarily. Short visits can run on your home carrier's roaming plan or a t
 **Why do verification codes matter?**
 
 Alipay, WeChat, rail ticketing and ride-hailing all typically verify accounts by SMS. If your travel eSIM cannot receive mainland SMS, keep a roaming home number active or get a local SIM.
+
+## The essential apps for a China trip
+
+URL: https://chinaarrival.xyz/guides/essential-apps-for-china/
+
+# The apps that run a China trip
+
+International defaults quietly stop working at the border. The replacements are mature and cheap — set them up before you need them, with one backup for each job.
+
+Install before arrival where possible
+- Carry one backup per job
+- Services change — re-test on arrival
+
+## Maps and addresses
+
+Amap (Gaode) is the default for addresses, transit directions and points of interest, and it matches local addressing conventions. Apple Maps also renders China correctly and is usable for walking and driving. Google Maps data is unreliable on the mainland because of coordinate-system differences, so treat its pins and directions as rough reference. Download offline map packs before entering areas with patchy signal, and save destinations by their Chinese names.
+
+## Money
+
+Link an overseas card to Alipay or WeChat / Weixin Pay and pay by scanning merchant QR codes; linked overseas cards face regulatory caps of US$5,000 per transaction and US$50,000 per year. Direct card acceptance is concentrated in big cities, malls and hotels, and many small vendors remain QR-only. Carry some cash as backup — a typical ATM single withdrawal is around 3,000 yuan. The e-CNY app registers with an overseas mobile number and tops up with Visa or Mastercard; coverage is broad but not universal at small merchants. Setup steps and limits are in [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) and [e-CNY digital yuan](https://chinaarrival.xyz/pay/ecny/).
+
+## Transport
+
+- DiDi runs in English, accepts registration with an overseas mobile number, and pays by Alipay, WeChat or international credit cards; the mini-programs inside Alipay or WeChat work entirely in English too.
+
+- City transit apps vary: Shanghai uses Metro Daduhui for QR travel, while SH MaaS bundles metro, bus, maglev, ferry and one-tap taxi hailing, built into the Easy Go entry-service platform for foreign visitors. Some apps support foreign numbers and passport verification; others need a Chinese number and a linked payment method.
+
+- Gate tap-in: metro gates in an increasing number of cities accept foreign bank cards directly — Beijing, Shanghai and Shenzhen are live, and rollout continues city by city.
+
+Registration usually needs a working phone number for SMS verification codes, so connectivity comes first — see [getting connected](https://chinaarrival.xyz/guides/esim-and-connectivity/) for the SIM and eSIM trade-offs, and [metro cards and payment](https://chinaarrival.xyz/faq/metro-cards/) plus [taxis and ride-hailing](https://chinaarrival.xyz/faq/taxi-didi/) for the transport detail.
+
+## Translation and messaging
+
+Camera translation solves menus and signs; speech input lets you speak English and show the Chinese text; written characters are far easier for staff than spoken words, so save key addresses as characters. Download offline Chinese language packs before arrival. WeChat covers messaging and far more than messaging; some foreign services are not reliably reachable on mainland networks, so arrange any VPN before landing — see [language and translation](https://chinaarrival.xyz/guides/language-and-translation/).
+
+## A sensible setup order
+
+- Offline map packs and translated addresses.
+
+- Any VPN your home services need.
+
+- A wallet with an overseas card linked, tested with a small payment.
+
+- DiDi and the local transit app for your first city.
+
+- A translation app with Chinese offline packs.
+
+- The SIM or eSIM decision, made against your arrival timing and SMS needs.
+
+Scope note: app availability, payment limits and verification rules change. Confirm current terms inside the apps, with your card issuer and with merchants; this page is practical orientation, not financial or legal advice.
+
+## Sources
+
+- Shanghai Municipal Government — [Payment methods for foreigners](https://english.shanghai.gov.cn/en-PaymentMethods/20240313/6f4e58272f1a4cea9aec59c518915bdf.html).
+
+- Beijing Chaoyang District Government — [Overseas bank cards accepted by Weixin Pay and Alipay](https://english.bjchy.gov.cn/overseas-bank-cards-accepted-weixin-pay-and-alipay).
+
+- Guangzhou foreign-affairs office — [three steps to DiDi English](https://mp.weixin.qq.com/s?__biz=MzA4MTc5MzAyNw==&mid=2654378875&idx=2&sn=9260b5fccd1aa801fa6a678cd09d4c98).
+
+- Tianjin Municipal Bureau of Industry and Information Technology — [guidelines for foreign nationals applying for telephone SIM card services](https://tjca.miit.gov.cn/bsfw/bszn/art/2026/art_4cdc69ee883e409990033d44b49e0fab.html).
+
+Common questions
+
+## Questions visitors ask
+
+**Which apps should I install before flying to China?**
+
+Offline map packs, a VPN if you rely on blocked services, a wallet with an overseas card linked, the DiDi app in English, a translation app with Chinese offline packs, and the transit app for your first city.
+
+**Can I keep using Google Maps and WhatsApp?**
+
+Expect unreliability: Google Maps positions can be off on the mainland, and services such as WhatsApp, Google and Instagram are not consistently reachable. Local substitutes cover maps, messaging, transport and payments.
+
+**Do Chinese apps work with an overseas phone number?**
+
+Often yes for registration and basic use — DiDi states inbound users may sign up with their own overseas number. The catch is SMS: many services verify by text message, so keep a number that can receive mainland SMS until registrations settle.
 
 ## Getting Around China: Trains, Metro, Taxis
 
@@ -4168,7 +4565,7 @@ URL: https://chinaarrival.xyz/guides/health-declaration/
 
 No routine health code is needed at Chinese ports — but honesty about symptoms is the one rule that never went away.
 
-Rules verified 2026-12-04
+Rules verified 2026-12-05
 - Epidemic notices can tighten this — check before flying
 
 ## The baseline: no routine declaration
@@ -4184,6 +4581,28 @@ Rules verified 2026-12-04
 - In these cases, declare proactively to customs officers; expect temperature checks, an epidemiological interview and possibly sampling.
 
 - Concealment or evasion is treated seriously: administrative liability, and criminal liability where a quarantinable disease spreads or is put at risk.
+
+## Timing: when the duty arises
+
+- The standing duty applies at the moment of entry. If symptoms start during the flight, tell the cabin crew before landing rather than waiting at the border — ground quarantine arrangements take time to mobilise.
+
+- At the port, go to the quarantine desk or the red channel and state your condition plainly; officers decide whether temperature checks, an epidemiological interview or sampling follow.
+
+- While a time-limited epidemic notice is in force, the duty can extend to travellers who passed through affected countries within a set window before arrival — the current Ebola-related notice uses 21 days.
+
+- If rules change while you are travelling, the notice posted at the port governs. Where this page and a posted notice differ, follow the notice — 以现场公告为准.
+
+## Situations and how they differ
+
+- No symptoms: nothing to declare under the standing regime; proceed through normal immigration and customs channels.
+
+- Symptoms on arrival: frontier quarantine screening — temperature check, epidemiological inquiry and possibly sampling — before you clear the border.
+
+- Diagnosed infectious disease: declare proactively; treatment and isolation follow public-health procedures, and concealment carries liability.
+
+- Outbreak-related notice in force: extra declaration duties for travellers from affected countries, with their own expiry dates; check customs.gov.cn before flying.
+
+- Transit passengers: the same frontier health rules apply at the port of entry, however short the stop.
 
 ## Temporary epidemic notices
 
@@ -4226,6 +4645,176 @@ Symptomatic travellers are screened through temperature checks, epidemiological 
 **Can health declaration rules change again?**
 
 Yes. During specific outbreaks customs issues time-limited announcements requiring travellers from affected countries — for example the Ebola-related notice effective 18 November 2026 — so check the General Administration of Customs notices before flying.
+
+## Hong Kong and Macao entry from the mainland
+
+URL: https://chinaarrival.xyz/guides/hong-kong-macao-entry/
+
+# Hong Kong and Macao entry from the mainland
+
+A mainland stay and an SAR visit are two separate entries with two separate rulebooks. Here is how the crossings work and what to check before you go.
+
+Rules orientation verified 2026-12-05
+- Check both sides before crossing
+- Not legal advice
+
+## Two systems, one trip
+
+China's visa-free arrangements for foreign visitors apply to the mainland. Hong Kong and Macao are special administrative regions with their own immigration rules, and travel documents issued in Hong Kong, Macao and Taiwan follow separate flows rather than the ordinary-passport policy dataset. A visa-free mainland stay does not by itself carry you across either boundary.
+
+Practically that means checking two sets of rules before booking: your mainland eligibility through the [visa checker](https://chinaarrival.xyz/tools/visa-checker/), and the entry requirements each SAR applies to your passport. Both change, so treat this page as orientation and confirm on official channels shortly before travel.
+
+## Getting there
+
+- Rail: high-speed trains run from Futian and Shenzhen North to Hong Kong West Kowloon, and Guangzhou also links to West Kowloon on the same corridor. Service patterns change, so check before travelling.
+
+- Land crossings: several land border crossings connect the mainland with Hong Kong alongside the rail link, and each crossing adds time at both ends.
+
+- Macao: commonly reached via Zhuhai or through Hong Kong; check Macao's document rules separately, since they differ from both the mainland and Hong Kong.
+
+Whatever the mode, the crossing is a real immigration event. Carry the travel document you will use for the SAR side, keep it with your mainland documents, and expect queues at peak periods.
+
+## How this differs from 240-hour transit
+
+The [240-hour transit scheme](https://chinaarrival.xyz/guides/transit-visa/) covers a different situation: flying into China and out again to a third country or region within 240 hours, entering through one of the designated open ports. It is an airport-to-airport routing rule. A Hong Kong or Macao side trip is its own border regime with its own documents, and the transit conditions — onward ticket, permitted provinces, counted hours — do not transfer to it. Keep the two plans separate.
+
+## Documents and habits
+
+- Keep every traveller's documents together; checks happen per person, including children — see [crossing with children](https://chinaarrival.xyz/guides/crossing-with-children/).
+
+- Save your hotel name and address in Chinese characters; drivers and staff read characters faster than pinyin.
+
+- Travellers using Hong Kong, Macao or Taiwan documents have their own permit flows at stations and on 12306 — see [rail identity verification](https://chinaarrival.xyz/rail/id-verification/).
+
+Useful context lives in the [Shenzhen](https://chinaarrival.xyz/destinations/shenzhen/) and [Guangzhou](https://chinaarrival.xyz/destinations/guangzhou/) starter guides, which cover the rail links and the pairing logic.
+
+Scope note: border rules, service patterns and document requirements change. Confirm with the official sources below and the SAR authorities before travel; this page is practical orientation, not immigration advice.
+
+## Sources
+
+- National Immigration Administration — [24-hour and 240-hour visa-free transit policy](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html).
+
+- National Immigration Administration — [regional entry visa-free policies (Hainan 30-day, cruise, ASEAN tour groups)](https://www.nia.gov.cn/n741440/n741577/c1699641/content.html).
+
+- MTR Corporation — [operator information for the Hong Kong section of the high-speed rail link](https://www.mtr.com.hk/).
+
+- Shenzhen Municipal People's Government — [official city notices](https://www.sz.gov.cn/).
+
+- Site method: [methodology and source grading](https://chinaarrival.xyz/methodology/).
+
+Common questions
+
+## Questions visitors ask
+
+**Does my mainland visa-free entry cover Hong Kong and Macao?**
+
+No. The mainland schemes apply to the mainland only. Hong Kong and Macao run their own immigration rules and apply them by passport, so check each SAR's current requirements separately before adding a side trip to a mainland itinerary.
+
+**Can I take the train from Shenzhen to Hong Kong?**
+
+Yes. High-speed trains run from Futian and Shenzhen North to Hong Kong West Kowloon, and Guangzhou also links to West Kowloon on the same corridor. Check current service patterns and make sure you hold the right travel document for the crossing before you travel.
+
+**Is a Hong Kong or Macao side trip the same as 240-hour transit?**
+
+No. The 240-hour scheme covers transiting China en route to a third country or region with an onward ticket; a SAR side trip is a separate border regime with its own entry rules. Plan and document them separately.
+
+## Hong Kong to Shenzhen: Crossing Options Compared
+
+URL: https://chinaarrival.xyz/guides/hong-kong-to-shenzhen/
+
+# Hong Kong to Shenzhen
+
+Two cities, one short trip. Whether you land in Hong Kong and sleep in Shenzhen, or base yourself across the border, the crossing is a choice between rail, road ports and ferries.
+
+Hours verified — 2026-12-05
+- Six land ports
+- One 24-hour crossing
+
+## Why cross here at all
+
+Shenzhen is a practical base for the Pearl River Delta: international-standard hotels at mainland prices, fast metro coverage and an airport with its own long-haul network. Many visitors fly into Hong Kong because of cheaper fares or more convenient flight times, then move straight over. Others do the reverse, sleeping in Hong Kong and working or shopping in Shenzhen during the day. Both patterns only work if the border crossing itself is straightforward, and it usually is, as long as you match the option to your arrival point and hour.
+
+## Option 1 — High-speed rail
+
+The Guangzhou-Shenzhen-Hong Kong Express Rail Link runs from Hong Kong West Kowloon Station, which handles both Hong Kong and mainland exit and entry checks in one building under the co-location arrangement. Short-haul trains on the operator's network stop at Shenzhen North and Futian, both inside Shenzhen, so you can reach the city centre without touching a road border. The station publishes service hours of 6:00 a.m. to midnight, and ticketing is shared between MTR and 12306. Because clearance happens at West Kowloon before departure, plan to arrive well ahead of your train, not minutes before.
+
+## Option 2 — Land ports
+
+Six major land checkpoints connect Shenzhen with Hong Kong. All are reachable by Shenzhen Metro, and their published hours differ enough that the time of day often decides the route for you:
+
+| Checkpoint | Published hours | Metro access | Known for
+
+| Luohu | 6:30 a.m.–11:59 p.m. | Line 1, Luohu Station | Busiest flow, direct MTR connection into Hong Kong
+
+| Futian | 6:30 a.m.–10:30 p.m. | Lines 4 or 10, Futian Checkpoint Station | Direct link toward Tsim Sha Tsui and east Kowloon
+
+| Huanggang | 24 hours | Line 7, Huanggang Checkpoint Station | Late-night and early-morning crossings
+
+| Shenzhen Bay | 6:30 a.m.–11:59 p.m. | Line 13, Shenzhen Bay Checkpoint Station | Co-located inspections; buses toward Tuen Mun and the airport
+
+| Wenjindu | 7 a.m.–10 p.m. | Line 9, Wenjin Station, then a short walk | Usually lighter queues; cross-border bus required
+
+| Liantang | 7 a.m.–10 p.m. | Lines 2/8, Liantang Checkpoint Station | Modern facilities, cheaper onward transport
+
+Hours and metro references above come from the Shenzhen municipal government's English travel notice and the Pingshan District checkpoints page; reconfirm before you travel, since ports adjust schedules seasonally.
+
+## Option 3 — Ferries
+
+If you land at Hong Kong International Airport, the fastest path to western Shenzhen can be the sea. Ferries run between Hong Kong and the Shekou Cruise Homeport in Nanshan, and between Hong Kong and the Fuyong ferry terminal attached to Shenzhen Bao'an International Airport. Transfer passengers at Hong Kong airport can use the SkyPier link without clearing Hong Kong immigration first, which makes Shekou an efficient route for a same-day move. Published operating windows are roughly 7 a.m. to 10:30 p.m. at Shekou and 8 a.m. to 9 p.m. at Fuyong; timetables change, so check the operator's booking page on the day.
+
+## Picking the right crossing
+
+- Arriving at Hong Kong airport after a long flight: compare the ferry to Shekou against crossing into Hong Kong first and taking a taxi or coach east; the ferry wins when your Shenzhen hotel sits in Nanshan or near Qianhai.
+
+- Travelling late at night: Huanggang is the only passenger port open around the clock, and it feeds directly into Shenzhen Metro Line 7.
+
+- Heading to Futian or Shenzhen North stations: the high-speed rail saves the road queue entirely and drops you beside the metro.
+
+- Staying in east Hong Kong: Luohu keeps you closest to the East Rail Line and the older crossing infrastructure.
+
+- With heavy luggage: rail and ferry both avoid lifting bags up the footbridges that connect some land ports.
+
+## Documents and entry conditions
+
+The crossing touches two immigration systems. Leaving or entering Hong Kong follows Hong Kong immigration rules; entering the mainland follows Chinese entry rules, which depend on your nationality and route. Confirm your mainland eligibility before you queue — the [visa checker](https://chinaarrival.xyz/tools/visa-checker/), [transit visa guide](https://chinaarrival.xyz/guides/transit-visa/) and [Hong Kong and Macao entry guide](https://chinaarrival.xyz/guides/hong-kong-macao-entry/) explain the schemes we cover. Carry the passport you will clear with, plus any permit your route requires. On the mainland side, duty-free allowance for personal items acquired abroad is set by value; the municipal government publishes the current thresholds, and they are lower than many travellers assume.
+
+## Practical habits
+
+- Check port hours twice. A crossing that closes at 10:30 p.m. can strand a delayed arrival; Huanggang is the fallback.
+
+- Keep payment options split. Hong Kong still leans on Octopus and HKD cash; Shenzhen leans on mobile payment and RMB. Read [paying in China](https://chinaarrival.xyz/guides/pay-in-china/) before you rely on a single card.
+
+- Use the official channels. Shenzhen publishes crossing guidance through the WeChat account 深圳口岸发布, and ferry operators sell through their own booking sites.
+
+- Mind the clocks at West Kowloon. Arrive with enough time for both inspections, security and gate closure.
+
+Rates and hours change. This page summarises published operating information and links the official sources below. Verify the specific sailing, train or checkpoint on the day of travel, and treat airline and operator pages as authoritative over anything quoted here.
+
+## Sources
+
+- [Shenzhen Government Online — Shenzhen-Hong Kong travel guide: six major border crossings & tips](http://www.sz.gov.cn/en_szgov/news/notices/content/post_12593648.html), updated 2026-01-09.
+
+- [Pingshan District Government — Ports in Shenzhen (checkpoints, ferry terminals, West Kowloon Station port)](https://www.szpsq.gov.cn/English/SERVICES/Checkpoints/content/post_11122192.html), updated 2026-10-12.
+
+- [MTR Corporation — Hong Kong West Kowloon Station, station service hours and short-haul destinations](https://www.highspeed.mtr.com.hk/en/about/wek.html).
+
+- [Chu Kong Passenger Transport — Shekou and Fuyong ferry booking and routes](https://www.cmskchp.com/transport).
+
+Common questions
+
+## Questions visitors ask
+
+**What is the fastest way from Hong Kong to Shenzhen?**
+
+The high-speed rail from Hong Kong West Kowloon to Shenzhen North or Futian is the quickest city-centre link, with through co-location clearance at West Kowloon. Short-haul destinations on the operator's network include both Shenzhen North and Futian, and the station operates daily from early morning to midnight.
+
+**Which Shenzhen port is open 24 hours?**
+
+Huanggang Checkpoint operates around the clock for passengers, making it the practical choice for very late or very early crossings. It is served by Shenzhen Metro Line 7 at Huanggang Checkpoint Station.
+
+**Can I take a ferry from Hong Kong to Shenzhen?**
+
+Yes. The Shekou Cruise Homeport in Nanshan and the Fuyong ferry terminal next to Shenzhen airport both run ferry connections to Hong Kong, including the airport link. Fuyong operates roughly 8 a.m. to 9 p.m.; Shekou Cruise Homeport roughly 7 a.m. to 10:30 p.m., so check the current timetable before travelling.
 
 ## China Hotels for Foreign Guests: What to Check
 
@@ -4353,6 +4942,162 @@ If you rely on Google, WhatsApp, Instagram, Facebook, X or YouTube, those servic
 
 Domestic apps such as Amap (Gaode) match local addressing and transit data and are generally accurate. Apple Maps also renders China correctly. Google Maps data is unreliable on the mainland because of coordinate-system differences, so treat its pins and directions with caution.
 
+## Luggage storage and forwarding in China
+
+URL: https://chinaarrival.xyz/guides/luggage-storage-and-forwarding/
+
+# Luggage storage and forwarding
+
+Oversize, overweight, or simply too much for a narrow staircase — Chinese stations and ports have systems for all three. Know the options before you reach the gate.
+
+Rail limits apply at the gate
+- Keep essentials in a small bag
+- Editorial guidance — confirm at the counter
+
+## The limits in one view
+
+| Item | Limit
+
+| Adult free allowance | 20 kg
+
+| Child free allowance | 10 kg
+
+| Diplomatic passport holders | 35 kg
+
+| Ordinary train, combined size | 160 cm
+
+| High-speed (EMU), combined size | 130 cm
+
+| Rod-like items | up to 200 cm
+
+| Single item maximum | 20 kg
+
+Measure the bag as it will travel — wheels and handles included. A typical 20-inch cabin case sits close to the 130 cm high-speed line once everything is counted. Full detail is in [train luggage rules](https://chinaarrival.xyz/rail/luggage-rules/).
+
+## When a bag breaks the limit
+
+The standard answer is the station's luggage consignment service, often branded as railway express or parcel; the surrounding station flow is covered in [inside China's railway stations](https://chinaarrival.xyz/guides/china-railway-stations/). Hand the bag over before security and collect it at the destination station later the same day. Consignment adds time on both ends, so arrive earlier than the usual station buffer and keep a small carry-on with documents, medication, chargers and a change of clothes.
+
+Not every service offers it: cross-border high-speed trains state that they do not handle checked luggage, so carry everything yourself on those routes. Oversize or overweight items may otherwise be refused at the gate.
+
+## Temporary storage and mail-back
+
+Where a bag is refused at security, stations generally offer temporary storage or a mail-back option — ask staff rather than leaving belongings in the open. Terms and fees are set locally and change, so confirm on the spot before handing anything over.
+
+At airports and hotels the same habit applies — see [arriving at airports](https://chinaarrival.xyz/guides/arriving-at-airports/) for the landing-side picture — ask at the counter about holding a bag before check-in or after check-out, and keep valuables, documents, medication and chargers with you. Power banks stay in carry-on luggage regardless of how the rest of the bag travels — each unit must be 100 Wh or less with a legible label.
+
+## Packing habits that save the day
+
+- Weigh and measure before leaving home; labels lie.
+
+- Split essentials across bags when travelling with others.
+
+- Keep receipts for expensive personal items — officers may ask proof they are personal, not for resale; see [customs declaration](https://chinaarrival.xyz/guides/china-customs-declaration/).
+
+- Download your booking and a photo of your bag; it helps if something is lost or delayed.
+
+- Use the [packing checklist](https://chinaarrival.xyz/tools/packing-checklist/) to shape the bag before you fly.
+
+Scope note: allowances and item limits come from 12306's published luggage notice and the national prohibited and restricted catalogue. Enforcement varies by station and season; check the current notice and ask at the counter.
+
+## Sources
+
+- China Railway 12306 — [passenger carry-on luggage notice](https://kyfw.12306.cn/otn/gonggao/luggage.html) (weight, dimensions and item limits).
+
+- gov.cn — [new prohibited and restricted carry-on and consignment catalogue](https://app.www.gov.cn/govdata/gov/202206/28/486590/article.html), effective 1 July 2022.
+
+- China Railway 12306 — [cross-border high-speed train carry-on rules](https://kyfw.12306.cn/otn/gonggao/gsgxdp.html).
+
+Common questions
+
+## Questions visitors ask
+
+**What happens if my suitcase is overweight or oversized?**
+
+You will usually consign the excess through the station's luggage service before boarding, then collect it at the destination station later the same day. Allow extra time at both ends and keep a small bag with essentials.
+
+**Can I store luggage at a Chinese station?**
+
+Stations generally offer temporary storage or a mail-back option where a bag is refused at security. Terms are local, so ask staff and confirm before handing over belongings.
+
+**Is there checked luggage on cross-border high-speed trains?**
+
+No. Those services state that they do not handle checked luggage, so carry everything yourself and pack within the normal limits.
+
+## China's land borders and overland crossings
+
+URL: https://chinaarrival.xyz/guides/overland-border-crossings/
+
+# China's land borders and overland crossings
+
+A short rail hop, a permit arranged weeks ahead, or a ferry that stops in typhoon weather — overland travel demands a different kind of preparation. Sort your crossing first.
+
+Orientation verified 2026-12-05
+- Permits change — confirm locally
+- Carry your passport
+
+## Three categories, three preparations
+
+- Hong Kong and Macao crossings: separate SAR immigration systems with rail and land options; their own documents and rules — see the dedicated [Hong Kong and Macao entry](https://chinaarrival.xyz/guides/hong-kong-macao-entry/) guide.
+
+- Neighbouring-country land borders: national border regimes where permits may be arranged only through authorised channels; rules vary by border and by your nationality.
+
+- Sea and island crossings: Hainan and offshore islands are reached by ferry, with weather cancellations and separate ticket types.
+
+## Hong Kong and Macao: a special case
+
+These are the most common overland-style hops for visitors, and each is still two immigration events. High-speed trains run from Futian and Shenzhen North to Hong Kong West Kowloon, land crossings connect the mainland with Hong Kong, and Macao is commonly reached via Zhuhai or through Hong Kong. Check SAR document rules separately from your mainland permission.
+
+## Neighbouring-country borders
+
+In Yunnan, [Xishuangbanna](https://chinaarrival.xyz/destinations/xishuangbanna/) borders Laos and Myanmar; border-crossing tours there carry extra permit requirements that change, and areas near international borders require additional permits for foreign travellers. In the north-west, [Silk Road](https://chinaarrival.xyz/guides/silk-road/) itineraries that extend into border areas usually arrange those legs through a travel agency — confirm before booking, because independent crossings are not always possible. Carry your passport at all times in Xinjiang; identity checks at stations, hotels and checkpoints are routine.
+
+Transit-designated ports include land crossings, but participation varies: not every land crossing takes part in the [240-hour transit scheme](https://chinaarrival.xyz/guides/transit-visa/), so check your arrival port against the NIA list rather than assuming the border you want is covered.
+
+## Sea and island crossings
+
+Hainan is an island, not an overland destination: passenger ferries cross the Qiongzhou Strait mainly from Zhanjiang-side ports, and the island's own waiver requires entry and departure through Hainan — see [Hainan 30-day visa-free](https://chinaarrival.xyz/guides/hainan-visa-free/). Offshore islands follow the same pattern: [Weizhou Island](https://chinaarrival.xyz/destinations/beihai-weizhou/) is reached only by sea from Beihai International Passenger Port, about seventy to ninety minutes each way, with a boat ticket and an island entry pass sold separately. Ferries stop in heavy weather and typhoon warnings, so keep a flexible return day.
+
+## Planning checklist
+
+- Identify which border regime your route crosses, then check both sides' current rules.
+
+- Ask about permits early: some border areas require them arranged in advance through authorised channels.
+
+- Build in queue time at the crossing and thinner transport connections on the far side.
+
+- Keep documents per person, and treat published schedules as seasonal rather than guaranteed.
+
+Scope note: border openings, permit requirements and crossing arrangements change frequently and are enforced locally. Confirm with the official sources below and local authorities before adding an overland leg to an itinerary.
+
+## Sources
+
+- National Immigration Administration — [24-hour and 240-hour visa-free transit policy](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html).
+
+- National Immigration Administration — [regional entry visa-free policies](https://www.nia.gov.cn/n741440/n741577/c1699641/content.html).
+
+- Yunnan Provincial People's Government — [official regional notices](https://www.yn.gov.cn/), including border-adjacent travel rules.
+
+- Shenzhen Municipal People's Government — [official city notices](https://www.sz.gov.cn/); MTR Corporation — [Hong Kong rail operator information](https://www.mtr.com.hk/).
+
+- Beihai–Weizhou ferry passenger notice — [routes, documents and ticketing cut-offs](https://www.laiu8.cn/help/detail/id/23).
+
+Common questions
+
+## Questions visitors ask
+
+**Do I need a separate permit to cross a land border into China?**
+
+It depends on the border. Hong Kong and Macao apply their own entry rules by passport, and some border areas with neighbouring countries require additional permits for foreign travellers arranged through authorised channels. Check both sides before planning.
+
+**Are Hainan and offshore islands overland destinations?**
+
+No. Hainan is an island reached by ferry across the Qiongzhou Strait or by air, and Weizhou Island only by ferry from Beihai. Weather can suspend sailings, so plan a flexible return.
+
+**Can I use the 240-hour transit at any land border?**
+
+No. The scheme applies only at designated open ports, and not every land crossing participates. Check the NIA port list before routing your arrival through a land border.
+
 ## Paying in China: Alipay, WeChat Pay, Cards
 
 URL: https://chinaarrival.xyz/guides/pay-in-china/
@@ -4433,6 +5178,78 @@ Yes, carry some RMB as backup. ATMs with international network logos dispense ca
 **Can I pay with my home e-wallet?**
 
 Selected Alipay+ partner wallets from other markets can scan mainland Alipay codes directly without downloading anything new. Availability varies by wallet; check the partner list in your wallet app.
+
+## Scams and common problems in China
+
+URL: https://chinaarrival.xyz/guides/scams-and-common-problems/
+
+# Reading a scam before it closes
+
+Most cons aimed at visitors are sales pressure in disguise, not crime. Once you can name the shape — hook, venue, pressure, payment — the response is short and rehearsed.
+
+Recognition first
+- Never hand over the passport
+- Report and keep records
+
+## The four-beat script
+
+The pattern repeats across cities. A friendly stranger opens a conversation near a tourist site; an invitation follows — tea, an art exhibition, karaoke, a club; the venue has no visible prices or the prices appear late; and pressure mounts to pay before you can compare or leave. Tea-house bills presented as already rung up, gallery print sales pitched as friendship, and inflated private-venue bills all follow this beat.
+
+Other versions are not social. Plain-clothes offenders may flash a badge and ask to see your passport or wallet; distraction teams use commotions or spilled drinks while an accomplice lifts a bag; unofficial resellers promise guaranteed tickets in peak season; and unmetered cars at hubs quote prices no meter would produce.
+
+## Red flags worth a hard stop
+
+- An invitation from a new friend that comes with a destination, especially a venue you cannot research on the spot.
+
+- No menu, no price list, or prices revealed after you sit down.
+
+- Pressure to pay before seeing goods, or a bill described as already rung up.
+
+- Anyone asking for your passport, wallet or cards outside a formal counter.
+
+- A guaranteed scarce ticket, seat or reservation from a channel that is not the railway's own — see [buying train tickets](https://chinaarrival.xyz/rail/buying-tickets/).
+
+- A commotion near your bag, or a stranger offering help with a map while another hand moves toward it.
+
+- Unlicensed touts at transport hubs — use the official rank or a ride-hailing app; see [taxis and ride-hailing](https://chinaarrival.xyz/faq/taxi-didi/) and [visiting the Great Wall](https://chinaarrival.xyz/guides/great-wall/).
+
+## Scripted exits
+
+You do not need to argue. A short, firm refusal works: "No thank you, I am leaving." Then walk away. Cons depend on drawing you into a venue or transaction, so leaving ends almost all of them. Never hand over your passport or bank cards to anyone who approaches you — offer to go to a police station instead, and ask to see identification if someone claims to be an officer.
+
+For transport problems, use the traceable options: ride-hailing apps record the route and driver, licensed street taxis use the meter and ranks, and in-app complaint channels exist for fare or route disputes. Keep the licence plate, receipt and trip record until you have left the vehicle safely.
+
+## After something happens
+
+Report theft or fraud at the nearest police station as soon as you can and get the report in writing — your insurer and consulate will both ask for it. Contact your bank or card issuer about disputed payments as early as possible, since chargeback windows are limited. Your consulate cannot recover money or investigate crimes, but it can list local doctors, interpreters and lawyers and explain the local process. Emergency numbers worth saving: 110 police, 120 medical, 119 fire; operators may not speak English, so keep your hotel's Chinese address on screen and ask staff to call with you.
+
+For general safety habits, document backups and consular help, see [staying safe in China](https://chinaarrival.xyz/guides/staying-safe/); payment-specific failures and chargebacks connect to [paying in China](https://chinaarrival.xyz/guides/pay-in-china/).
+
+Scope note: this page is practical orientation, not legal advice. If you are unsure whether something is legitimate, treat it as not, walk away and verify through official channels or your consulate.
+
+## Sources
+
+- China Consular Affairs (Chinese MFA) — [consular protection notices and emergency guidance](https://cs.mfa.gov.cn/).
+
+- Ministry of Foreign Affairs of China — [traveller advisories and the consular hotline](https://www.mfa.gov.cn/).
+
+- Guangzhou foreign-affairs office — [DiDi English and in-app complaint channels](https://mp.weixin.qq.com/s?__biz=MzA4MTc5MzAyNw==&mid=2654378875&idx=2&sn=9260b5fccd1aa801fa6a678cd09d4c98).
+
+Common questions
+
+## Questions visitors ask
+
+**What is the most common scam reported by visitors?**
+
+The approach-then-venue pattern: a friendly chat that becomes a tea tasting, art exhibition or karaoke room, ending in a large bill. Declining invitations from strangers in tourist zones removes most of these.
+
+**Should I hand over my passport to someone claiming to be police?**
+
+No. Real officers do not collect money on the spot or demand your wallet. Ask for identification and offer to accompany them to a police station; keep your passport in your possession.
+
+**Who do I contact if I am scammed?**
+
+Call 110 for police and report at the nearest station for a written record; contact your card issuer about disputed payments; and reach your consulate for document replacement and local referrals. See staying safe in China for emergency numbers and document habits.
 
 ## The Ancient Silk Road in China: Route and Cities
 
@@ -5542,6 +6359,8 @@ Every material change we know about, newest last, with the primary source attach
 
 Baseline verified 2026-11-26
 
+This log records changes that affect the guidance on this site: entry rules, dataset figures and the practical measures visitors rely on. Entries run newest last, and each one names the pages it affects and the primary source that triggered it. The baseline entry at the top fixes the dataset figures every other page must match.
+
 ## Log
 
 | Date | Change | What it affects | Source
@@ -5560,7 +6379,17 @@ Baseline verified 2026-11-26
 
 | 2025-04-27 | Tax authorities amend the refund management measures: threshold cut from 500 to 200 yuan per store per day; cash refund cap raised to 20,000 yuan; rate bands applied by category. | [Departure tax refund](https://chinaarrival.xyz/guides/tax-refund/) | [STA amendment announcement](http://chongqing.chinatax.gov.cn/cqtax/zt/fzjyjd/zcfg/fgft/202504/t20250427_372268.html)
 
+## How an entry gets here
+
+An entry is added only when a change is confirmed against a dated official publication — an NIA notice, a customs announcement or a tax-authority document. Rumours, forum posts and undated press summaries do not qualify, which is why some widely discussed changes never appear on this page.
+
+The headline figures in the baseline entry — 50 countries on the unilateral visa-free list, 57 countries, 65 ports and 24 provinces for the 240-hour transit policy, and 61 countries for the Hainan waiver — are the same numbers the visa checker renders, so a change to the dataset forces a change to both.
+
+Affected pages carry the same verification date as their entry, so the date in a page header tells you which log entry governs it. Where a reader spots a claim without a matching entry, the correction process on the [methodology page](https://chinaarrival.xyz/methodology/) explains how to flag it.
+
 ## Known gaps
+
+- Entries describe what changed and why; they do not reproduce full policy texts. Follow the source link in each row for the complete document.
 
 - The historical timeline of visa-free expansion (dates on which each country joined the unilateral list or the 240-hour transit list) is not yet compiled here. We will add it once each milestone is tied to a dated NIA or MFA source.
 
@@ -5568,7 +6397,7 @@ Baseline verified 2026-11-26
 
 ## Report a change
 
-If you spot an error or a newer official notice, tell us with a link — see the [methodology page](https://chinaarrival.xyz/methodology/) for the correction process and how entries are added to this log.
+If you spot an error or a newer official notice, tell us with a link — see the [methodology page](https://chinaarrival.xyz/methodology/) for the correction process and how entries are added to this log. Corrections flagged by readers are handled the same way as any other: the fix lands first, then the entry records it.
 
 Common questions
 
@@ -6206,6 +7035,42 @@ Search
 
 Guides on entry rules, transport, payment, SIM cards and tax refunds; destination pages for major cities; and tools such as the visa checker, currency converter and packing checklist.
 
+## How the search works
+
+The index is built into the page when the site is deployed: every guide, destination and tool page contributes its title, meta description and full body text. Matching runs entirely on your device, so queries work offline and nothing you type is sent to a server.
+
+Queries are matched against titles first, then descriptions, then body text. One distinctive word — transit, metro, SIM, refund — usually beats a long phrase, because the matcher looks for whole words rather than fragments.
+
+## Tips for good results
+
+- Use one or two words rather than a full sentence; every extra word narrows the match.
+
+- Prefer the term travellers actually use — visa-free, transit, metro, SIM, refund — since those words run through the body text of most pages.
+
+- If a query returns nothing, drop the least important word instead of rephrasing the whole thing.
+
+- Results are pages, not answers. Open the strongest match and follow its own links to the underlying official sources.
+
+Nothing is uploaded while you type, so searching keeps working on a plane or underground; the only caveat is that the index is exactly as fresh as the last deploy of the site.
+
+## What the index covers
+
+- Every guide in the [guides section](https://chinaarrival.xyz/guides/): entry rules, arrival, transport, payment, SIM cards, tax refunds, accommodation registration and seasonal planning.
+
+- Every city page in [destinations](https://chinaarrival.xyz/destinations/), with arrival routes and local practical notes.
+
+- The three tools — [visa checker](https://chinaarrival.xyz/tools/visa-checker/), [currency converter](https://chinaarrival.xyz/tools/currency-converter/) and [packing checklist](https://chinaarrival.xyz/tools/packing-checklist/) — indexed as pages, not as live results.
+
+- Trust pages such as the [methodology](https://chinaarrival.xyz/methodology/) and the [policy change log](https://chinaarrival.xyz/policy-log/).
+
+## Limits worth knowing
+
+- Search finds pages on this site only. It cannot look inside PDFs, government portals or the external rail and tools sites we link to.
+
+- The index reflects the deployed version. A page edited after the last deploy will not surface until the next build.
+
+- Ranking is keyword-based and identical for everyone; it is not a recommendation of one page over another.
+
 ## China Currency Converter 2026 — CNY to USD/EUR/GBP
 
 URL: https://chinaarrival.xyz/tools/currency-converter/
@@ -6269,6 +7134,36 @@ To
 Convert
 
 Before you rely on this: these are dated European Central Bank reference rates republished by [Frankfurter](https://api.frankfurter.app/), useful for budgeting — not live interbank, airport or merchant rates. Cards and exchange counters add their own margins. See our [paying in China guide](https://chinaarrival.xyz/guides/pay-in-china/) for what actually works on the ground.
+
+## How to read the result
+
+The converter multiplies your amount by the reference rate for the pair. Rates are quoted against the yuan: one CNY buys the amount shown for the target currency, so converting USD into CNY uses the inverse of the published figure. Displayed results are rounded; keep the unrounded scale in mind when checking a large sum.
+
+The base currency is CNY and every pair is routed through it — euro to sterling, for example, is computed as euro to yuan, then yuan to sterling. That keeps the dataset small and auditable, and it means a rare pair inherits any rounding from both legs.
+
+## Where the rates come from
+
+The dataset republishes European Central Bank reference rates via Frankfurter and carries its own date, shown at the top of the page. The ECB publishes these figures once per business day, so the stamp tells you exactly how fresh the numbers are. If the stamp is more than a few days old, treat every result as a budget estimate rather than a quote.
+
+## Estimates and error margins
+
+Reference rates sit near the middle of the market. What you actually pay is worse: banks and exchange counters add a spread, cards add a conversion margin, and ATM operators add fixed fees. Expect a gap of a few percent between the on-screen number and the cash you receive, and a wider gap at airports and hotels.
+
+For budgeting, that gap rarely changes the picture. For a purchase you intend to dispute, or a transfer you need to reconcile to the cent, use the rate your provider quotes on the day.
+
+## Common misuses
+
+- Reading the converter as a live rate. It is dated, and markets move between publications.
+
+- Assuming the displayed number is what a counter will offer. Counter buy and sell rates bracket the reference rate.
+
+- Converting a round trip twice without counting fees. Card schemes charge per conversion; cash exchange charges per transaction.
+
+- Using the figure for anything official — deposits, invoices and refunds follow the rate of the day they are processed.
+
+## When not to rely on it
+
+The tool is built for planning budgets, comparing prices and understanding magnitudes. It is not suitable for accounting, tax declarations, large transfers or any decision where the exact processed rate matters. See the [paying in China guide](https://chinaarrival.xyz/guides/pay-in-china/) for the cards, wallets and cash habits that determine what you really pay.
 
 Common questions
 
@@ -6425,6 +7320,32 @@ Check my eligibility
 Update as I type
 
 Before you rely on this: the checker is an editorial summary, not legal advice. Entry decisions rest with border officers, and policies change. Always confirm with the [National Immigration Administration](https://www.nia.gov.cn/) or your Chinese embassy. Read our [verification methodology](https://chinaarrival.xyz/methodology/).
+
+## What the checker looks at
+
+Three national policies drive most results. The unilateral visa-free list covers 50 countries, with stays of up to 30 days for tourism, business, family visits, exchange visits and transit. The 240-hour transit option covers 57 countries, 24 provinces and 65 designated open ports, and applies only when you continue to a third country or region with a confirmed onward ticket. The Hainan waiver covers 61 countries for up to 30 days and is restricted to Hainan Province.
+
+Ticking the tour-group box adds the regional group-entry schemes, such as cruise groups and ASEAN tour groups. Eligibility there depends on nationality, group size and which agency organises the itinerary, so the checker reports the possibility rather than a promise.
+
+## How to read a result
+
+A match means your passport and purpose fit a published policy; it is not a visa and not a guarantee of entry. Border officers make the final decision and can ask for proof of funds, accommodation bookings and onward travel — for the transit option, have your confirmed onward ticket ready before you reach the counter.
+
+If the checker finds no match, that usually means a visa is required, or that your documents fall outside the scope of the datasets, which cover ordinary passports only.
+
+## What it cannot tell you
+
+- Cases involving work, study or journalism, which are excluded from the visa-free lists.
+
+- Hong Kong SAR, Macao SAR and Taiwan travel documents, which follow separate rules.
+
+- Dual nationals, or travellers whose passport was issued by a different country from the one they hold.
+
+- Policy changes made after the verification date shown at the top of the page.
+
+## Before you travel
+
+Confirm the current rules with the National Immigration Administration or your Chinese embassy, and read the [verification methodology](https://chinaarrival.xyz/methodology/) to see how each figure is sourced and dated. The underlying lists live in the [240-hour transit guide](https://chinaarrival.xyz/guides/transit-visa/) and in the guides section, alongside the Hainan and unilateral pages.
 
 Common questions
 

@@ -13,6 +13,9 @@
 - [240-hour visa-free transit](/guides/transit-visa/): who qualifies, the four conditions, the 57-country list, 65 open ports and the 24-province scope.
 - [China visa application](/guides/china-visa-application/): visa categories at a glance, the core document set, the step-by-step application flow, and common refusal reasons.
 - [Hainan 30-day visa-free](/guides/hainan-visa-free/): the Hainan waiver scheme and its activity limits.
+- [Hong Kong and Macao entry](/guides/hong-kong-macao-entry/): a SAR side trip is a second border — West Kowloon rail, land crossings and the documents each region applies to your passport.
+- [Hong Kong to Shenzhen](/guides/hong-kong-to-shenzhen/): the West Kowloon high-speed rail link, all six land ports with published hours, the Shekou and Fuyong ferries, and how to pick one by arrival point and time.
+- [Land borders and overland crossings](/guides/overland-border-crossings/): SAR, neighbouring-country and island ferry categories, permits that change, and why not every land port joins 240-hour transit.
 - [Accommodation registration](/guides/accommodation-registration/): what hotels register, what travellers must do, and the rules that apply to private stays.
 - [Hotels for foreign guests](/guides/hotels-accepting-foreigners/): which properties can host foreign guests, the 24-hour hotel filing duty and booking checks that prevent refusals.
 - [Visa checker](/tools/visa-checker/): an interactive first-pass check of entry eligibility by nationality, purpose and route.
@@ -21,6 +24,7 @@
 
 - [Arriving at airports](/guides/arriving-at-airports/): the landing sequence, documents to keep handy and getting into the city.
 - [Getting connected](/guides/esim-and-connectivity/): roaming vs travel eSIM vs local SIM, including the mainland-SMS verification-code problem.
+- [The essential apps for a China trip](/guides/essential-apps-for-china/): maps, wallets, DiDi, city transit apps and translation packs — what to install first and the fallback when an app fails.
 - [Paying in China](/guides/pay-in-china/): mobile wallets as the default, card and cash fallbacks, and where payments still go wrong.
 - [Getting around](/guides/getting-around/): high-speed rail formalities, metro tap-entry, taxis and ride-hailing.
 - [High-speed rail basics](/rail/high-speed-basics/): G, D and C trains, real-name tickets, foreign-passport verification, station flow, seats and luggage rules.
@@ -30,6 +34,9 @@
 - [Train refunds and changes](/rail/refund-change/): refund bands from free over eight days out to 20 percent under 24 hours, one-change rule and missed-train swaps.
 - [China sleeper trains](/rail/sleeper/): hard versus soft sleeper, upper/middle/lower berths, deluxe compartments and the Z/T/K and overnight D/G services that carry them.
 - [Airport rail links](/rail/airport-rail-links/): same-hub HSR stations (Shanghai Hongqiao), terminal rail stations (Beijing Daxing, Chengdu Shuangliu and Tianfu) and express or maglev options where no direct train runs.
+- [From the airport to the city](/guides/airport-to-city/): rail, express, metro, taxi and ride-hailing compared across the main gateways, with journey times and late-night caveats.
+- [Inside China's railway stations](/guides/china-railway-stations/): security screening, the passport gate lane, waiting halls, boarding rhythm and what to do when something goes wrong.
+- [Luggage storage and forwarding](/guides/luggage-storage-and-forwarding/): station consignment and mail-back options, temporary storage, and the packing habits that keep essentials safe.
 - [Metro cards and payment](/faq/metro-cards/): tapping foreign bank cards at gates in Beijing, Shanghai and Shenzhen, city transit apps, single-journey tickets and fallbacks.
 - [Taxis and ride-hailing](/faq/taxi-didi/): booking DiDi in English with an overseas number, paying by wallet or overseas card, street-taxi POS terminals and message translation.
 - [e-CNY digital yuan](/pay/ecny/): opening a wallet with an overseas mobile number, topping up with Visa or Mastercard, refunds to your card, and merchant coverage.
@@ -51,6 +58,8 @@
 - [Staying safe in China](/guides/staying-safe/): visitor-targeted scams and how to defuse them, emergency numbers, document habits and consular help.
 - [Travel insurance for China](/guides/travel-insurance/): the clauses that matter (medical limit, evacuation, exclusions) and claim-saving paperwork.
 - [Travelling with children](/guides/china-with-kids/): documents and tickets, prams on rail and metro, pacing, food and family etiquette.
+- [Crossing into China with children](/guides/crossing-with-children/): per-child passports and permissions, family customs forms, concession checks and pram-friendly routing at the border.
+- [Scams and common problems](/guides/scams-and-common-problems/): the approach-venue-pressure-payment script, red flags, exit lines and where to report afterwards.
 - [The Great Wall](/guides/great-wall/): sections near Beijing, how to choose one and how to get there.
 - [The ancient Silk Road](/guides/silk-road/): Xi'an to Kashgar through the Hexi Corridor — cities, days, rail versus flying, and border permits.
 
